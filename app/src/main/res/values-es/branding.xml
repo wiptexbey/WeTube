@@ -1,0 +1,14 @@
+<resources>
+  <string name="branding_title">"Logotipo y lanzamiento"</string>
+  <string name="branding_animation">"Animación de lanzamiento"</string>
+  <string name="branding_logo">Logotipo de inicio</string>
+  <string name="branding_backdrop">"Fondo de lanzamiento"</string>
+  <string name="branding_follow_theme">Usar el morado original</string>
+  <string name="branding_original">"Originales"</string>
+  <string name="branding_play">"Jugar"</string>
+  <string name="branding_wave">"Ola"</string>
+  <string name="branding_export">"Guardar logotipo como SVG"</string>
+  <string name="branding_export_error">"No se pudo guardar el SVG. Elija otra ubicación."</string>
+  <string name="branding_preview">Vista previa de la animación</string>
+  <string name="branding_theme_option">Usar el tema seleccionado al iniciar</string>
+</resources>

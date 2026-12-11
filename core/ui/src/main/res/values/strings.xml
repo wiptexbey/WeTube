@@ -1,0 +1,902 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_fd2025583874" formatted="false">"  Enable notifications"</string>
+    <string name="ui_131f4cbacb1a" formatted="false">"  Creating…"</string>
+    <string name="ui_4032a6bd7c5a" formatted="false">" playlists"</string>
+    <string name="ui_542dfe20e392" formatted="false">" · unsupported on this device"</string>
+    <string name="ui_66b3a569392d" formatted="false">" · Recommended"</string>
+    <string name="ui_ea962e76dd58" formatted="false">"%,d views"</string>
+    <string name="ui_c098c539a6d0" formatted="false">"%.1fB views"</string>
+    <string name="ui_4cb9301588ac" formatted="false">"%.1fM views"</string>
+    <string name="ui_95c5dc2e6f70" formatted="false">"Rewind 10 seconds"</string>
+    <string name="ui_9cd79729d0ba" formatted="false">"Forward 10 seconds"</string>
+    <string name="ui_e11d9b3d772f" formatted="false">"5-second next video countdown"</string>
+    <string name="ui_35395f343e1f" formatted="false">"Under 4 minutes"</string>
+    <string name="ui_36b86b9a93f3" formatted="false">"Your subscriptions"</string>
+    <string name="ui_de9a2833c1d2" formatted="false">"Channels you subscribe to and their new videos appear here."</string>
+    <string name="ui_62e7160f7368" formatted="false">"Could not load subscriptions. Try again."</string>
+    <string name="ui_d28001801251" formatted="false">"Import subscriptions"</string>
+    <string name="ui_59550d876a55" formatted="false">"Invalid subscription file format."</string>
+    <string name="ui_ee14d53a179e" formatted="false">"Subscription removed from your account."</string>
+    <string name="ui_3a4340b0ef25" formatted="false">"Unsubscribe"</string>
+    <string name="ui_bb2b90c93fea" formatted="false">"Unsubscribe from this channel?"</string>
+    <string name="ui_25dda46377cb" formatted="false">"Your subscription is stored on this device."</string>
+    <string name="ui_cb1fee91c731" formatted="false">"Caption background opacity"</string>
+    <string name="ui_134686ca8333" formatted="false">"Caption text size"</string>
+    <string name="ui_bda3a2ed1457" formatted="false">"Captions"</string>
+    <string name="ui_f75f72a6818c" formatted="false">"This is how captions will appear"</string>
+    <string name="ui_bee20183ce63" formatted="false">"Turn captions on"</string>
+    <string name="ui_32a54828da5e" formatted="false">"Download captions too"</string>
+    <string name="ui_01f4c39c1036" formatted="false">"Download captions"</string>
+    <string name="ui_aafee0d12986" formatted="false">"Turn captions off"</string>
+    <string name="ui_272f420f0862" formatted="false">"Manage captions"</string>
+    <string name="ui_9fcbc83cb85e" formatted="false">"Clear search history?"</string>
+    <string name="ui_4a1aab5a7338" formatted="false">"Pause search history"</string>
+    <string name="ui_c2864eadbfed" formatted="false">"Clear search history"</string>
+    <string name="ui_e32d5a47ee9e" formatted="false">"Search session expired. Search again."</string>
+    <string name="ui_62d9d9378527" formatted="false">"Do not save searches or viewing activity in this session"</string>
+    <string name="ui_bff4ec6d951a" formatted="false">"Open a video from search or your library."</string>
+    <string name="ui_0323a9e8302f" formatted="false">"Search, viewing and recommendation preferences"</string>
+    <string name="ui_10b67649efb4" formatted="false">"Remove search from history"</string>
+    <string name="ui_484ea3e53e5f" formatted="false">"Clear search"</string>
+    <string name="ui_c3c2962dcdff" formatted="false">"Background updates"</string>
+    <string name="ui_897ab280be1b" formatted="false">"Background play, autoplay and sponsor skipping"</string>
+    <string name="ui_187c7c0b5176" formatted="false">"Background play"</string>
+    <string name="ui_27134157917b" formatted="false">"Move backward"</string>
+    <string name="ui_e57875cbe1e5" formatted="false">"Archive exceeds 128 MB. Select the subscriptions CSV file inside it."</string>
+    <string name="ui_e5c4b5c7de38" formatted="false">"No subscriptions CSV file found in the archive."</string>
+    <string name="ui_ef1a8331f8f8" formatted="false">"Back to settings"</string>
+    <string name="ui_dcecde777809" formatted="false">"Details"</string>
+    <string name="ui_df65739f4926" formatted="false">"Collapse details"</string>
+    <string name="ui_4ea3aef68186" formatted="false">"Show details"</string>
+    <string name="ui_7715220b0e18" formatted="false">"Network connection lost. Check your connection and try again."</string>
+    <string name="ui_93776f6d308e" formatted="false">"Move down"</string>
+    <string name="ui_617e1d1a67c6" formatted="false">"Could not open link."</string>
+    <string name="ui_d869ae43c9e4" formatted="false">"Connection stopped"</string>
+    <string name="ui_d94756cd53de" formatted="false">"Could not connect"</string>
+    <string name="ui_a38d7bb1f42e" formatted="false">"Could not connect. Check your internet connection and try again."</string>
+    <string name="ui_99cece6c5748" formatted="false">"Connection options"</string>
+    <string name="ui_2efd5294cb8b" formatted="false">"Enable notifications and allow background activity in Android battery settings."</string>
+    <string name="ui_abfa27364f09" formatted="false">"Download and install the official ReVanced microG release from connection options."</string>
+    <string name="ui_9015363d967c" formatted="false">"Connection timed out. Select your account again."</string>
+    <string name="ui_3a7e1a0bce52" formatted="false">"Could not complete connection."</string>
+    <string name="ui_34cf81aa9686" formatted="false">"Cannot connect right now."</string>
+    <string name="ui_eb6d2276b64e" formatted="false">"Connection, buffer and frames"</string>
+    <string name="ui_b61592269be7" formatted="false">"Check your connection and try again. Your playback position is preserved."</string>
+    <string name="ui_76d9a3941f53" formatted="false">"Disconnect account"</string>
+    <string name="ui_f6e851c8ad93" formatted="false">"Connecting…"</string>
+    <string name="ui_47cf3dd429d1" formatted="false">"Your connected library"</string>
+    <string name="ui_d3c0161e203e" formatted="false">"You can choose another caption language."</string>
+    <string name="ui_c256282421e0" formatted="false">"You can choose another video."</string>
+    <string name="ui_92178968bc4e" formatted="false">"Try another song or artist."</string>
+    <string name="ui_abc062c63ac1" formatted="false">"Add or choose another account"</string>
+    <string name="ui_00a505a3968f" formatted="false">"Memory and downloads"</string>
+    <string name="ui_577056f2d9d8" formatted="false">"Choose your preferred highlight color."</string>
+    <string name="ui_bb82d181902e" formatted="false">"Like"</string>
+    <string name="ui_86145fbd1098" formatted="false">"Like or remove like"</string>
+    <string name="ui_5d5a27043d90" formatted="false">"Videos you like appear here."</string>
+    <string name="ui_d032d23b9a27" formatted="false">"Could not save your like to the account. Try again."</string>
+    <string name="ui_663e89567675" formatted="false">"Like removed"</string>
+    <string name="ui_173dda8fd93c" formatted="false">"Liked"</string>
+    <string name="ui_4c817a6ad88a" formatted="false">"No liked videos"</string>
+    <string name="ui_8e10a122ad8c" formatted="false">"Liked videos"</string>
+    <string name="ui_d3287ad9dafe" formatted="false">"Likes"</string>
+    <string name="ui_5fe59210eb18" formatted="false">"Likes, saved videos, playlists and follows are stored on this device. Connect an online account to post comments and replies."</string>
+    <string name="ui_89a1e104f764" formatted="false">"Access your likes, subscriptions and playlists with your account."</string>
+    <string name="ui_0190532b0f40" formatted="false">"Change like"</string>
+    <string name="ui_8fb3959baec1" formatted="false">"Remove like"</string>
+    <string name="ui_944f4ad3abe9" formatted="false">"Connect your account to like videos."</string>
+    <string name="ui_f1458a3c05ad" formatted="false">"Renew account permission to like videos."</string>
+    <string name="ui_fead6c27f1d6" formatted="false">"Notification settings"</string>
+    <string name="ui_bb0ef1c9a958" formatted="false">"Open notification settings"</string>
+    <string name="ui_5066a2c99db9" formatted="false">"Enable notification permissions"</string>
+    <string name="ui_7005e3c32433" formatted="false">"Notifications are disabled. Enable them to receive account verification requests."</string>
+    <string name="ui_b131a174340c" formatted="false">"Notification sound"</string>
+    <string name="ui_96ce43c32e21" formatted="false">"Choose notification sound"</string>
+    <string name="ui_3ebdee914742" formatted="false">"Notification options"</string>
+    <string name="ui_b6f7b8ae3ea8" formatted="false">"Notifications are off"</string>
+    <string name="ui_4e1676a1e71e" formatted="false">"Try a channel’s Shorts tab."</string>
+    <string name="ui_1c7d46e5e587" formatted="false">"Search for a topic, channel or video."</string>
+    <string name="ui_a0029f302f48" formatted="false">"Wait and retry, use another connection, or check verification on the official page."</string>
+    <string name="ui_5ad0439dcb55" formatted="false">"Search for a song and listen to get similar recommendations here."</string>
+    <string name="ui_bd445aecb246" formatted="false">"Share from this time"</string>
+    <string name="ui_7b86c911680d" formatted="false">"This connection does not support playlist editing."</string>
+    <string name="ui_a05479cd5ae9" formatted="false">"Watch Later synchronization is not supported by this connection."</string>
+    <string name="ui_835e2c81bdb8" formatted="false">"Comment replies are not yet supported by this account connection."</string>
+    <string name="ui_01608537c636" formatted="false">"No app available to open this link."</string>
+    <string name="ui_728ae62ee1b2" formatted="false">"Voice search is unavailable on this device."</string>
+    <string name="ui_712216621366" formatted="false">"This issue concerns app registration or account service support; signing in again may not resolve it."</string>
+    <string name="ui_00380227a9a5" formatted="false">"Continue with this account"</string>
+    <string name="ui_50a22864c76a" formatted="false">"No active channel found for this account."</string>
+    <string name="ui_dcf6d9b14709" formatted="false">"This content cannot be opened right now. Try another video."</string>
+    <string name="ui_3b29fe311a68" formatted="false">"This playback format is not supported."</string>
+    <string name="ui_37b7c0251759" formatted="false">"This quality could not play on the device. Retry or choose another video."</string>
+    <string name="ui_ff12bbf5f4a5" formatted="false">"No video available at this quality."</string>
+    <string name="ui_e49e45fd6be6" formatted="false">"Search this channel"</string>
+    <string name="ui_21ff553e7d93" formatted="false">"New video notifications for this channel"</string>
+    <string name="ui_2b666b7fbe9f" formatted="false">"No playable songs in this playlist."</string>
+    <string name="ui_84bc8bd64933" formatted="false">"Only you can view this playlist."</string>
+    <string name="ui_33447a30ff02" formatted="false">"Play from here"</string>
+    <string name="ui_398843452ecc" formatted="false">"Messaging is unavailable in this session"</string>
+    <string name="ui_1acb1a2db939" formatted="false">"Unsupported playback format"</string>
+    <string name="ui_7573b9180ac0" formatted="false">"This audio sample rate is not supported for MP3."</string>
+    <string name="ui_17ad22d80fee" formatted="false">"No videos match this duration"</string>
+    <string name="ui_a967ef425266" formatted="false">"Reset this order"</string>
+    <string name="ui_3b3188cff009" formatted="false">"This video"</string>
+    <string name="ui_e1daaa89bdeb" formatted="false">"When this video ends"</string>
+    <string name="ui_c9819a919cc4" formatted="false">"This video is not available in your region."</string>
+    <string name="ui_30a1a9629843" formatted="false">"No compatible audio or video stream found."</string>
+    <string name="ui_df2e56040a4c" formatted="false">"This video requires membership or purchase."</string>
+    <string name="ui_d223e901b71b" formatted="false">"This video is age-restricted (18+); the source requires age verification."</string>
+    <string name="ui_14c133acde16" formatted="false">"This video is private"</string>
+    <string name="ui_6c4c8688ab42" formatted="false">"This video is private. An account with permission is required."</string>
+    <string name="ui_00e8d4811735" formatted="false">"This audio/video format cannot be merged into MP4."</string>
+    <string name="ui_801e95afcb4d" formatted="false">"Comments may be disabled for this video."</string>
+    <string name="ui_a97910e63131" formatted="false">"Your like will be updated on the connected account."</string>
+    <string name="ui_3469552cbb4b" formatted="false">"This video is unavailable"</string>
+    <string name="ui_57f958e66668" formatted="false">"Live chat is disabled or restricted for this stream."</string>
+    <string name="ui_ea3bb1cfa7fb" formatted="false">"Regional restriction"</string>
+    <string name="ui_bf5b6c26e611" formatted="false">"Segment skipped · Undo"</string>
+    <string name="ui_8a55c431e68f" formatted="false">"Chapters"</string>
+    <string name="ui_72ae697d10cc" formatted="false">"Open chapters"</string>
+    <string name="ui_4bdbc2a805e8" formatted="false">"Live"</string>
+    <string name="ui_fd1ae02c4803" formatted="false">"Live chat"</string>
+    <string name="ui_6b453c29ebbb" formatted="false">"Live chat connection was rejected. Retry or open the stream on its official page."</string>
+    <string name="ui_a4d321393ee9" formatted="false">"Live stream"</string>
+    <string name="ui_ec91e73f95d0" formatted="false">"Live streams cannot be downloaded."</string>
+    <string name="ui_643432e12c2c" formatted="false">"Live · updating automatically"</string>
+    <string name="ui_7272dabb0f86" formatted="false">"Return to live"</string>
+    <string name="ui_46c926c42d1d" formatted="false">"Saved on device"</string>
+    <string name="ui_c4975897e448" formatted="false">"Create a local profile"</string>
+    <string name="ui_6f3175c37074" formatted="false">"Local likes"</string>
+    <string name="ui_4be185ad39d1" formatted="false">"Add to or remove from local favorites"</string>
+    <string name="ui_d85413d9f380" formatted="false">"Clear local history"</string>
+    <string name="ui_8653814c92a2" formatted="false">"Local playlists"</string>
+    <string name="ui_c2de910e94da" formatted="false">"Local profile"</string>
+    <string name="ui_2718312e9a77" formatted="false">"Your local library"</string>
+    <string name="ui_275d98ceca01" formatted="false">"Local playlist"</string>
+    <string name="ui_f0946e47ce91" formatted="false">"Watch Later"</string>
+    <string name="ui_93a71d43a7d3" formatted="false">"Remove from Watch Later"</string>
+    <string name="ui_05fa4daffc06" formatted="false">"Add to Watch Later"</string>
+    <string name="ui_4a97783ed441" formatted="false">"Show more"</string>
+    <string name="ui_e5b991b13053" formatted="false">"More playlists"</string>
+    <string name="ui_20c9145987bf" formatted="false">"Load more results or change the duration filter."</string>
+    <string name="ui_f1ec7829e8e8" formatted="false">"Watch later"</string>
+    <string name="ui_cf057d7c83fd" formatted="false">"Unsupported backup field."</string>
+    <string name="ui_26dbef273b74" formatted="false">"Unsupported backup version."</string>
+    <string name="ui_028b14119ff6" formatted="false">"Your listening history and similar recommendations"</string>
+    <string name="ui_8bcaf6b297ca" formatted="false">"Start listening"</string>
+    <string name="ui_50b9af1d11d3" formatted="false">"More settings"</string>
+    <string name="ui_d1fe6a4ef0ad" formatted="false">"More actions"</string>
+    <string name="ui_b89fb00c97cc" formatted="false">"More video actions"</string>
+    <string name="ui_a45be9812aa9" formatted="false">"File exceeds 4 MB."</string>
+    <string name="ui_4ace5360e013" formatted="false">"File exceeds 5,000 channels."</string>
+    <string name="ui_984df466e147" formatted="false">"File range mismatch."</string>
+    <string name="ui_0957dc8daf45" formatted="false">"Could not open file."</string>
+    <string name="ui_2ffa02e2f881" formatted="false">"File size is unknown or too large."</string>
+    <string name="ui_29cbed498d8c" formatted="false">"File size mismatch."</string>
+    <string name="ui_46f4af23723b" formatted="false">"The file changed. Delete and restart the download."</string>
+    <string name="ui_7b0c9900735b" formatted="false">"Preparing file"</string>
+    <string name="ui_ddc673ef2c20" formatted="false">"Could not save file."</string>
+    <string name="ui_f85c47f0e5b3" formatted="false">"The file may be missing or deleted. Check Downloads and download it again if needed."</string>
+    <string name="ui_1313281414d6" formatted="false">"No valid subscriptions found in the file."</string>
+    <string name="ui_db63f870824f" formatted="false">"No audio data found in the file."</string>
+    <string name="ui_3b2506b02b99" formatted="false">"Channels in the file are already followed."</string>
+    <string name="ui_934a2b45f341" formatted="false">"Save to file"</string>
+    <string name="ui_32042e79ba4b" formatted="false">"Dubbing / Audio language"</string>
+    <string name="ui_0cf0c04e4f84" formatted="false">"Paused"</string>
+    <string name="ui_69da33de898a" formatted="false">"Button layout"</string>
+    <string name="ui_622306c85958" formatted="false">"Button highlight color"</string>
+    <string name="ui_47b547af5a37" formatted="false">"Change button highlight color"</string>
+    <string name="ui_50e1ec7ea16c" formatted="false">"Drag buttons to reorder."</string>
+    <string name="ui_33b86cb079b1" formatted="false">"Export"</string>
+    <string name="ui_5897dcd04998" formatted="false">"Audio continues with the screen off."</string>
+    <string name="ui_732a9a493553" formatted="false">"Unlock screen"</string>
+    <string name="ui_6e9758fd33f0" formatted="false">"Fit to screen"</string>
+    <string name="ui_69f5483821f4" formatted="false">"Fill screen"</string>
+    <string name="ui_b80e770cae21" formatted="false">"Lock screen"</string>
+    <string name="ui_fdb2dfe736fd" formatted="false">"Missing playlist videos"</string>
+    <string name="ui_255862bb8e98" formatted="false">"Handwriting"</string>
+    <string name="ui_aa11cd35a374" formatted="false">"Move to bottom"</string>
+    <string name="ui_983b3ac51993" formatted="false">"Move to top"</string>
+    <string name="ui_ebe71438aae4" formatted="false">"Monospace"</string>
+    <string name="ui_51aec61e247a" formatted="false">"Try another search or filter."</string>
+    <string name="ui_fc6d9f2d5a61" formatted="false">"Favorites playlist is full."</string>
+    <string name="ui_86303bd0f710" formatted="false">"Could not open photo. Choose another photo."</string>
+    <string name="ui_54a85e337ffd" formatted="false">"Choose photo"</string>
+    <string name="ui_77f6bf38fd45" formatted="false">"Drag the photo and pinch to zoom"</string>
+    <string name="ui_13aabc6bb7d7" formatted="false">"Expand"</string>
+    <string name="ui_dc011ebdf6e2" formatted="false">"No valid watch records found. Select the watch history JSON file."</string>
+    <string name="ui_3f988774b0a9" formatted="false">"Invalid MP4 file."</string>
+    <string name="ui_6c6e2ccfcc15" formatted="false">"Invalid link"</string>
+    <string name="ui_cbc40f4d9c1a" formatted="false">"Invalid position"</string>
+    <string name="ui_8321fc84a92c" formatted="false">"Invalid partial response."</string>
+    <string name="ui_af85a297871d" formatted="false">"Invalid backup."</string>
+    <string name="ui_04f5ebfd8105" formatted="false">"Show a 5-second countdown before advancing; cancel if you prefer."</string>
+    <string name="ui_be3bbb54e5af" formatted="false">"History"</string>
+    <string name="ui_a8fe986d53b5" formatted="false">"Import history"</string>
+    <string name="ui_e60208ffcc36" formatted="false">"Clear history?"</string>
+    <string name="ui_aa1bf6cb5976" formatted="false">"History and recommendations"</string>
+    <string name="ui_8f61bb187601" formatted="false">"Clear history"</string>
+    <string name="ui_6860c784ad43" formatted="false">"Your history is empty"</string>
+    <string name="ui_d06716df913e" formatted="false">"Skip intros and outros"</string>
+    <string name="ui_7c95c1306012" formatted="false">"Hidden videos and channels may appear in Home and related recommendations again."</string>
+    <string name="ui_581c316eb126" formatted="false">"Recommend hidden videos and channels again."</string>
+    <string name="ui_33bdf89df966" formatted="false">"Private search · History is not saved"</string>
+    <string name="ui_5696f8c55d72" formatted="false">"GmsCore did not return valid authorization. Account selection finished, but access was not granted."</string>
+    <string name="ui_3d1e6cc075d2" formatted="false">"Could not reach GmsCore. Check your connection and retry."</string>
+    <string name="ui_56e701b389c4" formatted="false">"GmsCore did not finish the account request. Verification, connectivity or app registration may be responsible."</string>
+    <string name="ui_fcce9bd54e03" formatted="false">"GmsCore granted permission, but the account API is not enabled for WeTube. Signing in again will not fix this app registration issue."</string>
+    <string name="ui_750d79e88dd4" formatted="false">"GmsCore authorization was not completed. Select the account again and finish the permission screen."</string>
+    <string name="ui_c88c9331defc" formatted="false">"GmsCore did not respond in time. Try again."</string>
+    <string name="ui_df7489afa350" formatted="false">"GmsCore could not grant account access to WeTube. The service must accept the app identity."</string>
+    <string name="ui_6a23eb2b9de8" formatted="false">"Send"</string>
+    <string name="ui_b687659777a6" formatted="false">"Sending could not be confirmed. Check the chat before sending again."</string>
+    <string name="ui_6576b1721a04" formatted="false">"Views"</string>
+    <string name="ui_3a3b14f75d7b" formatted="false">"Appearance"</string>
+    <string name="ui_d8d79d95d2cb" formatted="false">"Appearance and navigation"</string>
+    <string name="ui_c2f83e1693a1" formatted="false">"Customize appearance"</string>
+    <string name="ui_70ef597fd4ad" formatted="false">"No secure media link found."</string>
+    <string name="ui_4499eb3f5522" formatted="false">"No notifications yet"</string>
+    <string name="ui_ca676c9be673" formatted="false">"No playlists yet. Create one in Your playlists."</string>
+    <string name="ui_6b557e63241f" formatted="false">"Anyone can find and view this playlist."</string>
+    <string name="ui_6608583de414" formatted="false">"Public"</string>
+    <string name="ui_0be5b50b1493" formatted="false">"Select the account again and complete the permission screen on your phone."</string>
+    <string name="ui_e0784beee229" formatted="false">"Could not retrieve account recommendations."</string>
+    <string name="ui_3867b82141b9" formatted="false">"Videos saved to your account appear here."</string>
+    <string name="ui_4293446f6874" formatted="false">"Removed from your account’s Watch Later."</string>
+    <string name="ui_b6cdd11f73c6" formatted="false">"Added to your account’s Watch Later."</string>
+    <string name="ui_1834add3ee42" formatted="false">"Account playlist"</string>
+    <string name="ui_adf2ebba7efb" formatted="false">"Could not load the account playlist. Try again."</string>
+    <string name="ui_6faf8f845a08" formatted="false">"Account playlists"</string>
+    <string name="ui_2d883be0c661" formatted="false">"Your account and local playlists"</string>
+    <string name="ui_df92ad954ae9" formatted="false">"Subscribed with your account."</string>
+    <string name="ui_be0b552ca7cf" formatted="false">"Reconnect your account."</string>
+    <string name="ui_43a3d4f5150f" formatted="false">"Account"</string>
+    <string name="ui_9e7dc70dd1bb" formatted="false">"Connect account"</string>
+    <string name="ui_0d7c287f8905" formatted="false">"Account connected"</string>
+    <string name="ui_36ad97dd7024" formatted="false">"Account connected."</string>
+    <string name="ui_f9221db7c48d" formatted="false">"Account connected. Subscriptions could not be refreshed; you can retry."</string>
+    <string name="ui_dfe6e781c6aa" formatted="false">"Account connection canceled."</string>
+    <string name="ui_066dd92a7fad" formatted="false">"Account disconnected."</string>
+    <string name="ui_71c9bd014aa2" formatted="false">"Disconnect this account?"</string>
+    <string name="ui_e954fbc89eaa" formatted="false">"Could not connect the account."</string>
+    <string name="ui_0923b2ec2fcb" formatted="false">"Connecting account…"</string>
+    <string name="ui_6bb4cb218880" formatted="false">"Check your account connection. Renew permission in the account menu if necessary."</string>
+    <string name="ui_a709f3dbe9c0" formatted="false">"Account changed. Start the operation again."</string>
+    <string name="ui_e5ff514cffcf" formatted="false">"Switch account"</string>
+    <string name="ui_422b7b9545f6" formatted="false">"Account access denied"</string>
+    <string name="ui_bb1644ab9067" formatted="false">"The Android account service is installed separately. WeTube manages the connection here; the service has its own settings screen."</string>
+    <string name="ui_403ef21f2b5b" formatted="false">"The account service rejected WeTube’s package or signing identity. Reinstalling microG will not fix this app registration issue."</string>
+    <string name="ui_8bb7a5ddb6ac" formatted="false">"The account service is not enabled for this app."</string>
+    <string name="ui_6703112aff31" formatted="false">"Account service not found"</string>
+    <string name="ui_536411804bc2" formatted="false">"The service did not verify an active profile. The account was not connected."</string>
+    <string name="ui_1ffb5a30b0b2" formatted="false">"Account service is getting ready. Check setup again."</string>
+    <string name="ui_81c46fc1901f" formatted="false">"Account service installed"</string>
+    <string name="ui_e65a17b6cc4a" formatted="false">"The service rejected the session. Reconnect your account."</string>
+    <string name="ui_dcf2a37cdfb2" formatted="false">"Account service usage limit reached. Try again later."</string>
+    <string name="ui_44444961b897" formatted="false">"Account permission is invalid. Renew it in the account menu."</string>
+    <string name="ui_82a6a6e55d08" formatted="false">"Account permission incomplete"</string>
+    <string name="ui_968c57a74646" formatted="false">"Renewing account permission…"</string>
+    <string name="ui_7868317dc39e" formatted="false">"Renew account permission"</string>
+    <string name="ui_9e925a795c2e" formatted="false">"The server rejected the account operation."</string>
+    <string name="ui_051273f5d566" formatted="false">"Could not complete the account operation. Try again."</string>
+    <string name="ui_722f9180d2b1" formatted="false">"Could not read account playlists."</string>
+    <string name="ui_22b85117efd5" formatted="false">"Could not load account playlists. Try again."</string>
+    <string name="ui_3f8dc059666f" formatted="false">"Refresh account playlists"</string>
+    <string name="ui_cf54773853a7" formatted="false">"Could not retrieve the account list."</string>
+    <string name="ui_5a2a71d0bfe1" formatted="false">"Could not read the account list; existing items are preserved."</string>
+    <string name="ui_8f39d487bda6" formatted="false">"Could not finish loading the account list. Retry."</string>
+    <string name="ui_8297a2e03df4" formatted="false">"Grant permission again in the account menu."</string>
+    <string name="ui_ed54b03049b1" formatted="false">"Could not finish the account page redirect."</string>
+    <string name="ui_22166bda1d43" formatted="false">"Choose account"</string>
+    <string name="ui_e24ef86ae314" formatted="false">"Choose or add an account"</string>
+    <string name="ui_bb5c0d0fadd9" formatted="false">"Could not open the account picker. Check GmsCore setup."</string>
+    <string name="ui_5ff617134fd3" formatted="false">"Account and settings"</string>
+    <string name="ui_a650604cd777" formatted="false">"Account data could not refresh. Existing data is preserved."</string>
+    <string name="ui_94907fb430bd" formatted="false">"Account data is unavailable right now."</string>
+    <string name="ui_b593f9e62209" formatted="false">"Could not open service settings. Check setup."</string>
+    <string name="ui_ed52da8de655" formatted="false">"Permission to access service settings was denied."</string>
+    <string name="ui_7f1fd21dee8a" formatted="false">"Never miss a video"</string>
+    <string name="ui_d38bc7b3ddd2" formatted="false">"Remove"</string>
+    <string name="ui_98f0f4623659" formatted="false">"Continue watching"</string>
+    <string name="ui_8337e7bcc7fa" formatted="false">"Quality and format · tap to change"</string>
+    <string name="ui_2026bbf1d823" formatted="false">"Could not obtain persistent session permission. Reconnect."</string>
+    <string name="ui_f495f0befe68" formatted="false">"Verifying channel…"</string>
+    <string name="ui_03070d93b2e7" formatted="false">"Channel photos: %.1f MB / 16 MB"</string>
+    <string name="ui_36afc8d6786f" formatted="false">"Clear channel photo cache"</string>
+    <string name="ui_df72945452a4" formatted="false">"Channel updates"</string>
+    <string name="ui_152de56baabb" formatted="false">"Channel hidden from recommendations."</string>
+    <string name="ui_262597e915b3" formatted="false">"Channels are checked over Wi-Fi about every two hours."</string>
+    <string name="ui_56d0ec1f40fc" formatted="false">"Follow channels"</string>
+    <string name="ui_061822a9c487" formatted="false">"Artwork RAM usage: %.1f MB"</string>
+    <string name="ui_67866966974e" formatted="false">"Off"</string>
+    <string name="ui_5bb7aae0a356" formatted="false">"Shuffle play"</string>
+    <string name="ui_f6578f1a4097" formatted="false">"Shuffle"</string>
+    <string name="ui_9227194cdc35" formatted="false">"No saved videos"</string>
+    <string name="ui_fde5ae259046" formatted="false">"Could not save this change. Try again."</string>
+    <string name="ui_3cfca6958e41" formatted="false">"Remove saved video"</string>
+    <string name="ui_e96838433ba1" formatted="false">"The source requires paid access. Check your account’s access on the official page."</string>
+    <string name="ui_acf7674359bc" formatted="false">"The source does not offer this video in your region. Check the official page for access details."</string>
+    <string name="ui_58cfcb5a4c2c" formatted="false">"Source requires verification"</string>
+    <string name="ui_b06e9ddb1455" formatted="false">"Source order"</string>
+    <string name="ui_68a807e881c0" formatted="false">"Unexpected source response. Retry; if it persists, WeTube’s extractor may need updating."</string>
+    <string name="ui_ab58ab9de5d2" formatted="false">"The source requires age verification. WeTube cannot complete it automatically. Check the official page with an eligible account."</string>
+    <string name="ui_73a19a5a7302" formatted="false">"The source’s playback format cannot be opened in this version. Try the official page."</string>
+    <string name="ui_716b4ccd7570" formatted="false">"Lock stays fixed and More is always rightmost. Choose other shortcuts here."</string>
+    <string name="ui_ba48ceb5abd8" formatted="false">"Who can view it?"</string>
+    <string name="ui_d8dd0d08f17d" formatted="false">"No transcript lines found"</string>
+    <string name="ui_50d7e64c659b" formatted="false">"Protected content cannot be downloaded."</string>
+    <string name="ui_d765287345d5" formatted="false">"Setup and account connection"</string>
+    <string name="ui_5e1208cfa78c" formatted="false">"Library and account"</string>
+    <string name="ui_befba6c4540a" formatted="false">"Your library"</string>
+    <string name="ui_b67215286211" formatted="false">"Import or export your library"</string>
+    <string name="ui_adb164c7d4ec" formatted="false">"Show mini player"</string>
+    <string name="ui_b277684431e4" formatted="false">"Red"</string>
+    <string name="ui_ff6cc9577155" formatted="false">"Edit shortcuts"</string>
+    <string name="ui_5541b91e3633" formatted="false">"Your shortcuts"</string>
+    <string name="ui_9d2e20af9e76" formatted="false">"Remove shortcut"</string>
+    <string name="ui_85b010ccd37b" formatted="false">"Playlist deleted from your YouTube account."</string>
+    <string name="ui_48d9bb0b14be" formatted="false">"Playlist name"</string>
+    <string name="ui_c045e3e4f608" formatted="false">"Playlist name is required."</string>
+    <string name="ui_35412f4b9a28" formatted="false">"Playlist is empty"</string>
+    <string name="ui_9536e8822667" formatted="false">"Playlist not found."</string>
+    <string name="ui_66ffab382e3e" formatted="false">"Playlist is full."</string>
+    <string name="ui_2a3d75a99663" formatted="false">"Unlisted"</string>
+    <string name="ui_38ceee66b899" formatted="false">"Could not update the playlist. Make sure you can edit it."</string>
+    <string name="ui_ca2b7c8231e6" formatted="false">"The playlist is not ready yet. Retry."</string>
+    <string name="ui_c2b8b38f841d" formatted="false">"Playlist created in your account."</string>
+    <string name="ui_21d550f13195" formatted="false">"Adding playlist to the download queue…"</string>
+    <string name="ui_356cdef10613" formatted="false">"Connect your account for playlists."</string>
+    <string name="ui_99e031714fa9" formatted="false">"Add playlist shortcut"</string>
+    <string name="ui_a547d722e04b" formatted="false">"Create playlist"</string>
+    <string name="ui_32c922d4b06b" formatted="false">"Could not create playlist."</string>
+    <string name="ui_d1c9d759ab9f" formatted="false">"Playlist created, but its order could not be saved."</string>
+    <string name="ui_ea40fccc3f78" formatted="false">"Playlist page repeated. Refresh the playlist and try again."</string>
+    <string name="ui_563766b8deed" formatted="false">"Delete playlist?"</string>
+    <string name="ui_8f6c77c7d8cb" formatted="false">"Playlist is too large for one operation. Download smaller playlists."</string>
+    <string name="ui_9290d28fd5a9" formatted="false">"Could not load playlist. Try again."</string>
+    <string name="ui_83c94c38c22d" formatted="false">"Playlist did not load in time. Retry."</string>
+    <string name="ui_c3010f766199" formatted="false">"Remove from playlist"</string>
+    <string name="ui_df19de30a5ee" formatted="false">"Loading playlists…"</string>
+    <string name="ui_70efc26144cd" formatted="false">"Edit playlists"</string>
+    <string name="ui_6de133b1eb28" formatted="false">"Your playlists and saved videos are preserved."</string>
+    <string name="ui_5c52ee3fc6f7" formatted="false">"Your playlists are loading…"</string>
+    <string name="ui_38e996f0ecfa" formatted="false">"Name your playlist"</string>
+    <string name="ui_b366ba147cb6" formatted="false">"Add to playlist"</string>
+    <string name="ui_2bee546fbc9c" formatted="false">"Added to playlist"</string>
+    <string name="ui_0fff153ad2a7" formatted="false">"Download playlist as MP3"</string>
+    <string name="ui_e26cd7235753" formatted="false">"Download playlist"</string>
+    <string name="ui_91ef0e5ba376" formatted="false">"Create playlist"</string>
+    <string name="ui_cc17b507a590" formatted="false">"Delete playlist"</string>
+    <string name="ui_9586d96a8187" formatted="false">"Rename playlist"</string>
+    <string name="ui_3a45eca928ae" formatted="false">"Converting MP3"</string>
+    <string name="ui_a58ec76786b1" formatted="false">"No suitable audio stream found for MP3."</string>
+    <string name="ui_8b945f777d90" formatted="false">"No compatible AAC audio found for MP3."</string>
+    <string name="ui_41a2b5d607ab" formatted="false">"MP3 supports only mono or stereo audio."</string>
+    <string name="ui_2bad484589ec" formatted="false">"Could not verify MP3 output."</string>
+    <string name="ui_9e7222b6945a" formatted="false">"MP4 video dimensions are unsupported."</string>
+    <string name="ui_5e338fd095be" formatted="false">"Media file is incomplete."</string>
+    <string name="ui_618934a12567" formatted="false">"Media file did not finish."</string>
+    <string name="ui_1b59cca33790" formatted="false">"Media data is missing."</string>
+    <string name="ui_4b2f6e8ce504" formatted="false">"The media server returned an invalid file range."</string>
+    <string name="ui_2d9747aeeb02" formatted="false">"Media timing is unsupported."</string>
+    <string name="ui_a79b44477525" formatted="false">"Media sample is too large."</string>
+    <string name="ui_7083b5c51325" formatted="false">"Connect an online account to send messages."</string>
+    <string name="ui_963e9a514480" formatted="false">"Message rejected. This stream may require a subscription, membership or account verification. Your draft is preserved."</string>
+    <string name="ui_092bd91bdfc9" formatted="false">"Connect an account to write messages"</string>
+    <string name="ui_12a9c6438eb8" formatted="false">"Sending could not be confirmed. Check the chat before sending again."</string>
+    <string name="ui_54e97aa63599" formatted="false">"Merged into your existing library."</string>
+    <string name="ui_867b291d28c3" formatted="false">"Music"</string>
+    <string name="ui_73187581c335" formatted="false">"Search music"</string>
+    <string name="ui_b557fd1b5229" formatted="false">"No music found"</string>
+    <string name="ui_2a4159dd5a94" formatted="false">"Could not get music recommendations."</string>
+    <string name="ui_0d46943f77f5" formatted="false">"Music recommendations are unavailable right now."</string>
+    <string name="ui_45e118d0563e" formatted="false">"Normal"</string>
+    <string name="ui_73bf96ece092" formatted="false">"Auto"</string>
+    <string name="ui_8829919ba2e9" formatted="false">"Autoplay"</string>
+    <string name="ui_8f62f543ca54" formatted="false">"Autoplay"</string>
+    <string name="ui_04a02d1e9541" formatted="false">"Session removed from this device. Remote authorization could not be verified."</string>
+    <string name="ui_e8d68c76c825" formatted="false">"Session removed from this device. Remote authorization could not be revoked."</string>
+    <string name="ui_0d65cf909d86" formatted="false">"Play or pause"</string>
+    <string name="ui_257255282842" formatted="false">"Could not refresh the playback stream."</string>
+    <string name="ui_b3a17664aab9" formatted="false">"Playback settings"</string>
+    <string name="ui_6249d908a81b" formatted="false">"Close playback settings"</string>
+    <string name="ui_167b5efe07b2" formatted="false">"Playback speed"</string>
+    <string name="ui_ca961d39e1fc" formatted="false">"Playback statistics"</string>
+    <string name="ui_8ff62408759c" formatted="false">"Could not apply playback command."</string>
+    <string name="ui_a7f88b4a386d" formatted="false">"Playback position"</string>
+    <string name="ui_872c1fda9c39" formatted="false">"Playlists"</string>
+    <string name="ui_16cf970540a4" formatted="false">"Playlist"</string>
+    <string name="ui_f42ee0b2d3eb" formatted="false">"Save to playlist"</string>
+    <string name="ui_4f1a207de0e6" formatted="false">"Playback queue"</string>
+    <string name="ui_454afdaf61ec" formatted="false">"Playback failed. Retry or choose another video."</string>
+    <string name="ui_8fc7c197ec70" formatted="false">"Waiting for playback data…"</string>
+    <string name="ui_20861cc8eb56" formatted="false">"Stop playback"</string>
+    <string name="ui_ee0dc8144db8" formatted="false">"Follow playback"</string>
+    <string name="ui_ae1d0c7f49d2" formatted="false">"Player connection closed. Try again."</string>
+    <string name="ui_1f47bd2dad2f" formatted="false">"Player shortcuts"</string>
+    <string name="ui_38770a5287ed" formatted="false">"Choose buttons above the player"</string>
+    <string name="ui_28e4aa701d69" formatted="false">"Brightness"</string>
+    <string name="ui_474eee76d12b" formatted="false">"Share"</string>
+    <string name="ui_669fe25a324e" formatted="false">"Profile"</string>
+    <string name="ui_fd00bf3fb970" formatted="false">"Your profile name and photo will be deleted. Your local library and downloads are preserved."</string>
+    <string name="ui_aec14b6b4eb6" formatted="false">"Profile photo"</string>
+    <string name="ui_1a47704ede7e" formatted="false">"Could not save profile. Retry."</string>
+    <string name="ui_76fbbbcd298e" formatted="false">"Create profile"</string>
+    <string name="ui_86a53cdf02de" formatted="false">"Could not delete profile. Retry."</string>
+    <string name="ui_5223c8b39270" formatted="false">"Profile and account connection"</string>
+    <string name="ui_ce55a8772e87" formatted="false">"Profile, likes, follows, playlists and playback progress"</string>
+    <string name="ui_f22314af2726" formatted="false">"Edit profile"</string>
+    <string name="ui_e8c33abad269" formatted="false">"Edit your profile"</string>
+    <string name="ui_872202f0a19a" formatted="false">"RAM usage and download connection"</string>
+    <string name="ui_0b6b93259724" formatted="false">"Clear RAM cache"</string>
+    <string name="ui_38cf38d18959" formatted="false">"ReVanced microG was not found in this Android profile. Install the official version and return to WeTube."</string>
+    <string name="ui_b36ac55de374" formatted="false">"Color wheel"</string>
+    <string name="ui_946207e1b667" formatted="false">"Official download page"</string>
+    <string name="ui_78408d175dbb" formatted="false">"Open official page"</string>
+    <string name="ui_b42274960c4b" formatted="false">"Choose your name and photo."</string>
+    <string name="ui_e436489db9f8" formatted="false">"Yellow"</string>
+    <string name="ui_28d6dded5305" formatted="false">"Move right"</string>
+    <string name="ui_3b08901dbe63" formatted="false">"The service requires verification. Try again later."</string>
+    <string name="ui_e8bff35eaed7" formatted="false">"Audio"</string>
+    <string name="ui_56d3f128304b" formatted="false">"Could not convert audio to MP3."</string>
+    <string name="ui_95f329cf338d" formatted="false">"Converting audio to MP3"</string>
+    <string name="ui_4c67e22f8466" formatted="false">"Audio language"</string>
+    <string name="ui_e7ef51b04899" formatted="false">"The audio decoder did not provide compatible PCM."</string>
+    <string name="ui_470e3807fd75" formatted="false">"Audio decoding timed out."</string>
+    <string name="ui_892ab04add64" formatted="false">"Audio, appearance and playback preferences"</string>
+    <string name="ui_a216f6d425c4" formatted="false">"Search by voice"</string>
+    <string name="ui_eb5c10edf622" formatted="false">"Voice search"</string>
+    <string name="ui_680e1c6a55b2" formatted="false">"Include audio"</string>
+    <string name="ui_79014e85d791" formatted="false">"Silent video preview"</string>
+    <string name="ui_71959a403083" formatted="false">"Selected button color"</string>
+    <string name="ui_d528ff133ae4" formatted="false">"Selected button preview"</string>
+    <string name="ui_e78bea5f895c" formatted="false">"No Shorts found"</string>
+    <string name="ui_98ccbd1b4582" formatted="false">"Deletion could not be confirmed. Refresh to check; you can delete only your own playlists."</string>
+    <string name="ui_b41414cd41b2" formatted="false">"Preparing chat…"</string>
+    <string name="ui_bcf99b3b1808" formatted="false">"Could not start chat. Try again."</string>
+    <string name="ui_7b67cae11d25" formatted="false">"Could not refresh chat. Check your internet connection."</string>
+    <string name="ui_8043a5ca61b6" formatted="false">"Reconnect chat"</string>
+    <string name="ui_3b653c60bac9" formatted="false">"Move left"</string>
+    <string name="ui_4e654c0c34d1" formatted="false">"Next video"</string>
+    <string name="ui_79546ae30738" formatted="false">"Next video countdown"</string>
+    <string name="ui_cdf964e758d0" formatted="false">"No results found"</string>
+    <string name="ui_8d939634449b" formatted="false">"Only video hash prefixes are sent to SponsorBlock. Playback continues normally if no segments are found."</string>
+    <string name="ui_e1dcca94456c" formatted="false">"The server did not return a supported MP4 file."</string>
+    <string name="ui_84795cd6d935" formatted="false">"The server does not support parallel file ranges."</string>
+    <string name="ui_3ee7a710f9d7" formatted="false">"Duration / sorting"</string>
+    <string name="ui_f32ae8114b19" formatted="false">"Duration: shortest first"</string>
+    <string name="ui_6603a0f24f52" formatted="false">"Drag · Pinch to zoom"</string>
+    <string name="ui_8fb7f0b25ed6" formatted="false">"Reset"</string>
+    <string name="ui_cf53d6531579" formatted="false">"Pin your frequently played playlists here."</string>
+    <string name="ui_e667b7ab0cd6" formatted="false">"Queued"</string>
+    <string name="ui_bc5a0322436b" formatted="false">"Move down in queue"</string>
+    <string name="ui_e64a76928040" formatted="false">"Move up in queue"</string>
+    <string name="ui_2b7ce7ba4788" formatted="false">"Could not open the next video. Retry."</string>
+    <string name="ui_ab50de14a03e" formatted="false">"Up next"</string>
+    <string name="ui_727667589e76" formatted="false">"Remove from queue"</string>
+    <string name="ui_7f1ffd97be9e" formatted="false">"The order must contain every video exactly once."</string>
+    <string name="ui_bad5683602eb" formatted="false">"Lock ordering"</string>
+    <string name="ui_8d502ed72e38" formatted="false">"Fit"</string>
+    <string name="ui_a7e98d086b6c" formatted="false">"New video from a followed channel"</string>
+    <string name="ui_68145722534f" formatted="false">"Allow notifications for new videos from followed channels."</string>
+    <string name="ui_fb60947a0870" formatted="false">"Check your followed channels"</string>
+    <string name="ui_75e4f1ced61d" formatted="false">"New videos from followed channels appear here."</string>
+    <string name="ui_462db94dd2b6" formatted="false">"Refresh follows now"</string>
+    <string name="ui_5c1fca99cfda" formatted="false">"Exit full screen"</string>
+    <string name="ui_4907da92ebb5" formatted="false">"Could not verify the complete video and audio file."</string>
+    <string name="ui_fa59e8d4f6e2" formatted="false">"Completed videos are automatically removed from this playlist."</string>
+    <string name="ui_ae447a40bd72" formatted="false">"Could not open browser."</string>
+    <string name="ui_167b44773418" formatted="false">"Theme, colors and button layout"</string>
+    <string name="ui_1b39cdb57714" formatted="false">"Could not load transcript."</string>
+    <string name="ui_b6ed01bfe63d" formatted="false">"Show transcript"</string>
+    <string name="ui_439f1e672573" formatted="false">"All subscriptions"</string>
+    <string name="ui_8e6f59514b39" formatted="false">"All notifications"</string>
+    <string name="ui_97c00a654d04" formatted="false">"Resume all downloads"</string>
+    <string name="ui_f275477f71bc" formatted="false">"Pause all downloads"</string>
+    <string name="ui_6edd167fea20" formatted="false">"Any duration"</string>
+    <string name="ui_7e07d1c309d0" formatted="false">"Entire queue"</string>
+    <string name="ui_8daf748e7123" formatted="false">"All"</string>
+    <string name="ui_ad97ef4b1143" formatted="false">"Turkish music"</string>
+    <string name="ui_eaba0850c049" formatted="false">"About"</string>
+    <string name="ui_7dd1783b2e50" formatted="false">"Sleep timer"</string>
+    <string name="ui_d6c79520c9fa" formatted="false">"Default"</string>
+    <string name="ui_e4f736ad32ce" formatted="false">"Restore default"</string>
+    <string name="ui_03e3511cf822" formatted="false">"Restore defaults"</string>
+    <string name="ui_14d2482077ea" formatted="false">"Cancel"</string>
+    <string name="ui_0e08bcb6209f" formatted="false">"The account permission does not cover this operation."</string>
+    <string name="ui_bc17c1f0179a" formatted="false">"Video"</string>
+    <string name="ui_3c63a43f95b6" formatted="false">"Video and audio transfer"</string>
+    <string name="ui_609c4f5916f2" formatted="false">"Could not open video"</string>
+    <string name="ui_b6b21ab5470d" formatted="false">"Video link"</string>
+    <string name="ui_3e0f4d891b6e" formatted="false">"Could not connect to the video. Try again."</string>
+    <string name="ui_e624a35b38d0" formatted="false">"Could not refresh the video link. Retry."</string>
+    <string name="ui_d6ec65d099b1" formatted="false">"Video like"</string>
+    <string name="ui_a8ed70833bc4" formatted="false">"Could not read video details"</string>
+    <string name="ui_5de88ccc95fb" formatted="false">"Could not read video information. The source format may have changed; the extractor may need updating."</string>
+    <string name="ui_6303046cfdb6" formatted="false">"No video information found."</string>
+    <string name="ui_3a76af38fa4e" formatted="false">"When the video ends"</string>
+    <string name="ui_cfeba36f9a30" formatted="false">"Continue with a related video when playback ends."</string>
+    <string name="ui_1eae19f07508" formatted="false">"Video not found."</string>
+    <string name="ui_25ba8db77230" formatted="false">"Video removed from your account playlist."</string>
+    <string name="ui_57790b071e20" formatted="false">"Video added to your account playlist."</string>
+    <string name="ui_305ebd3e6392" formatted="false">"The video may be deleted, private or unavailable in this session."</string>
+    <string name="ui_f11a64653f2c" formatted="false">"Video quality"</string>
+    <string name="ui_156084410e4f" formatted="false">"Saving video"</string>
+    <string name="ui_aaf2b53f22bc" formatted="false">"No video record found."</string>
+    <string name="ui_f7b39830b592" formatted="false">"Video not found in the playlist. Refresh and retry."</string>
+    <string name="ui_291128c1c584" formatted="false">"Use Watch Later in the video menu."</string>
+    <string name="ui_d1ce5b0dd71b" formatted="false">"Save supported videos offline from the video menu."</string>
+    <string name="ui_5165a3a064e6" formatted="false">"Choose video"</string>
+    <string name="ui_35fd9dc7cafe" formatted="false">"Video options"</string>
+    <string name="ui_008d555ece45" formatted="false">"Video transfer"</string>
+    <string name="ui_914e4b6b4540" formatted="false">"Merging video and audio"</string>
+    <string name="ui_4a6c55a59b7a" formatted="false">"Video or audio data is missing."</string>
+    <string name="ui_1eaf77de68d5" formatted="false">"Loading video"</string>
+    <string name="ui_a98b94fbbf9f" formatted="false">"Video hidden from recommendations."</string>
+    <string name="ui_a87c5ddf5ae6" formatted="false">"Find videos, channels or playlists."</string>
+    <string name="ui_731ba6082eaa" formatted="false">"Videos will remain in your history."</string>
+    <string name="ui_5aa74579f4d3" formatted="false">"Loading videos"</string>
+    <string name="ui_47fccf299d4a" formatted="false">"Share video"</string>
+    <string name="ui_ddc403a76ecf" formatted="false">"WeTube download"</string>
+    <string name="ui_198b73dca92e" formatted="false">"Only HTTPS YouTube links are supported."</string>
+    <string name="ui_3b07684a9c63" formatted="false">"Download over Wi-Fi only"</string>
+    <string name="ui_ea444c82d3d9" formatted="false">"Only people with the link can view it."</string>
+    <string name="ui_6862069aade6" formatted="false">"Reply sent."</string>
+    <string name="ui_154946555e24" formatted="false">"Reply"</string>
+    <string name="ui_efa9d6076178" formatted="false">"Replies"</string>
+    <string name="ui_dd29a980cacb" formatted="false">"Cancel reply"</string>
+    <string name="ui_85e49e2ffac1" formatted="false">"This stream has ended. You can use video comments instead."</string>
+    <string name="ui_1d089d0dd437" formatted="false">"Text color"</string>
+    <string name="ui_47bc88d3ef6d" formatted="false">"Font"</string>
+    <string name="ui_a3dea6d6fdb2" formatted="false">"Age-restricted video (18+)"</string>
+    <string name="ui_4de88c0808c7" formatted="false">"Backup exported"</string>
+    <string name="ui_909593f6908b" formatted="false">"Backup imported"</string>
+    <string name="ui_1cde9eaa3562" formatted="false">"Backup is too large."</string>
+    <string name="ui_2e2cee9dbee3" formatted="false">"Invalid profile photo in backup."</string>
+    <string name="ui_941a0f2dd9e1" formatted="false">"Profile photo in backup is too large."</string>
+    <string name="ui_7a0032c4bb76" formatted="false">"Invalid profile name in backup."</string>
+    <string name="ui_1051addaca83" formatted="false">"Import backup"</string>
+    <string name="ui_74112cd34c88" formatted="false">"New playlist"</string>
+    <string name="ui_ced0a0713fc7" formatted="false">"Create new playlist"</string>
+    <string name="ui_38200c57c7f9" formatted="false">"New playlist"</string>
+    <string name="ui_01d801a96aaf" formatted="false">"New video notifications"</string>
+    <string name="ui_ddc7a2260e85" formatted="false">"New videos"</string>
+    <string name="ui_641025d87062" formatted="false">"New videos and playback progress will not be saved to history."</string>
+    <string name="ui_3a01db22088e" formatted="false">"New videos · Silent"</string>
+    <string name="ui_ea62ecf072a8" formatted="false">"Get notified about new videos."</string>
+    <string name="ui_0efbde1da005" formatted="false">"New offline profile"</string>
+    <string name="ui_274b8d358776" formatted="false">"Refresh for new recommendations"</string>
+    <string name="ui_b1e46a03d9db" formatted="false">"Rename"</string>
+    <string name="ui_fc1374ee8bc4" formatted="false">"Reopen"</string>
+    <string name="ui_d9637448ce4d" formatted="false">"Reconnecting"</string>
+    <string name="ui_d96318a53b01" formatted="false">"Retry or check the details."</string>
+    <string name="ui_fcaa0c2d547b" formatted="false">"Authorization expired. Reconnect your account."</string>
+    <string name="ui_8b21daebf1ca" formatted="false">"Green"</string>
+    <string name="ui_e79f8781b230" formatted="false">"No comments found"</string>
+    <string name="ui_f9caa866d7f2" formatted="false">"Comment sent."</string>
+    <string name="ui_e92b89252a2a" formatted="false">"Renew account permission to comment"</string>
+    <string name="ui_87104e456c7e" formatted="false">"Connect an account to comment"</string>
+    <string name="ui_0edfb9e14730" formatted="false">"Back to comments"</string>
+    <string name="ui_524b9438c944" formatted="false">"Send comment"</string>
+    <string name="ui_d305fcb0fa99" formatted="false">"YouTube subscriptions are empty or inaccessible in this session."</string>
+    <string name="ui_4bb14b747d7e" formatted="false">"Could not load YouTube subscriptions."</string>
+    <string name="ui_6e18b0b71dc8" formatted="false">"YouTube rejected this account operation."</string>
+    <string name="ui_c49efa72e340" formatted="false">"Your YouTube history and subscriptions will load. Restart WeTube?"</string>
+    <string name="ui_00a35916b5b8" formatted="false">"YouTube account"</string>
+    <string name="ui_5698f0aa3d3b" formatted="false">"Your YouTube account data is not deleted. Your local profile and downloads are preserved."</string>
+    <string name="ui_98ed775bf982" formatted="false">"Connect your YouTube account"</string>
+    <string name="ui_05564b4b4d34" formatted="false">"YouTube history is empty or inaccessible in this session."</string>
+    <string name="ui_36c2767b75a6" formatted="false">"Could not load YouTube watch history."</string>
+    <string name="ui_e979daa86a4c" formatted="false">"YouTube did not provide a watch tracking URL."</string>
+    <string name="ui_5dee9d224f99" formatted="false">"YouTube did not confirm this save operation."</string>
+    <string name="ui_d36de83b4f31" formatted="false">"Your YouTube library"</string>
+    <string name="ui_9a7a923cfa36" formatted="false">"YouTube did not confirm playlist creation. Refresh your account to check."</string>
+    <string name="ui_770dc1037320" formatted="false">"YouTube did not confirm the addition. Check the playlist in your account."</string>
+    <string name="ui_59e47510761c" formatted="false">"Move up"</string>
+    <string name="ui_92f7b859ad67" formatted="false">"Loaded results only"</string>
+    <string name="ui_1c91ec8fd045" formatted="false">"connection"</string>
+    <string name="ui_f5d205c1dce6" formatted="false">"not found"</string>
+    <string name="ui_599864895ff0" formatted="false">"disabled"</string>
+    <string name="ui_51dcc6423914" formatted="false">"not enabled"</string>
+    <string name="ui_c02537e8ab29" formatted="false">"not visible"</string>
+    <string name="ui_852eb744f320" formatted="false">"not ready"</string>
+    <string name="ui_39b96b488ade" formatted="false">"could not install"</string>
+    <string name="ui_3d720beb81b0" formatted="false">"Open microG settings"</string>
+    <string name="ui_72761bf31070" formatted="false">"microG connection"</string>
+    <string name="ui_eac0383206c4" formatted="false">"microG connection and settings"</string>
+    <string name="ui_8cd83d947184" formatted="false">"Check your microG connection"</string>
+    <string name="ui_815af108a5e4" formatted="false">"Check microG notifications; additional verification may be required."</string>
+    <string name="ui_f76e48b690b8" formatted="false">"microG is disabled. Enable it in Android app settings and check again."</string>
+    <string name="ui_a70d8cabeeb3" formatted="false">"Your microG account needs verification. Complete it in microG."</string>
+    <string name="ui_1063903f04ae" formatted="false">"The microG account service is not ready. Check connection options."</string>
+    <string name="ui_efba7e8e11b2" formatted="false">"microG cannot send comment replies."</string>
+    <string name="ui_05fdde7c0e71" formatted="false">"Add your account in microG, return to WeTube and check setup again."</string>
+    <string name="ui_6b016d17e9f7" formatted="false">"microG is installed but its account service is not visible. Open microG, check for updates and restart your phone if necessary."</string>
+    <string name="ui_b0efd52df6ca" formatted="false">"Check for an up-to-date microG release compatible with WeTube."</string>
+    <string name="ui_a56baf70e878" formatted="false">"Open microG and check that the account is ready with no pending verification."</string>
+    <string name="ui_ec539b177537" formatted="false">"profile action"</string>
+    <string name="ui_77a7894a268f" formatted="false">"did not finish"</string>
+    <string name="ui_c910c2ec7fc4" formatted="false">"could not complete"</string>
+    <string name="ui_ce635f602341" formatted="false">"not completed"</string>
+    <string name="ui_1c3994004174" formatted="false">"could not finish"</string>
+    <string name="ui_945da7b75d6f" formatted="false">"unreachable"</string>
+    <string name="ui_ab8311d370f5" formatted="false">"app registration"</string>
+    <string name="ui_0e7ffd1a7ca9" formatted="false">"app identity"</string>
+    <string name="ui_2b8dd8d216cb" formatted="false">"response"</string>
+    <string name="ui_33da1aaf91c4" formatted="false">"could not load"</string>
+    <string name="ui_1b237bb3a964" formatted="false">"timeout"</string>
+    <string name="ui_e5af6811a64e" formatted="false">"The local offline copy will be removed."</string>
+    <string name="ui_8d5c8b91fad1" formatted="false">"Your playlists"</string>
+    <string name="ui_cf6cb23c8c18" formatted="false">"Offline"</string>
+    <string name="ui_1168a74b78b2" formatted="false">"Offline file"</string>
+    <string name="ui_7029841baf30" formatted="false">"The offline file was not found in the app’s download folder."</string>
+    <string name="ui_29a6290cbbb6" formatted="false">"Play offline"</string>
+    <string name="ui_531b28d9d88a" formatted="false">"Delete offline profile?"</string>
+    <string name="ui_d61f17a6fbff" formatted="false">"Delete offline profile"</string>
+    <string name="ui_cb0df19f4e4f" formatted="false">"Offline video not found."</string>
+    <string name="ui_06c59df07e09" formatted="false">"Double-tap to seek"</string>
+    <string name="ui_eeee6fe9bd5f" formatted="false">"Too many redirects."</string>
+    <string name="ui_ba2c2eaaf36b" formatted="false">"Downloads wait on metered mobile connections."</string>
+    <string name="ui_cbdd13a92f3a" formatted="false">"Previous"</string>
+    <string name="ui_d24654414297" formatted="false">"Previous video"</string>
+    <string name="ui_226acb583ad6" formatted="false">"Move to front"</string>
+    <string name="ui_ce40287d572a" formatted="false">"Reset recommendation preferences?"</string>
+    <string name="ui_6a412a12a51d" formatted="false">"Reset recommendation preferences"</string>
+    <string name="ui_d992e40237c1" formatted="false">"Recommended · tap to change"</string>
+    <string name="ui_3ca5bbd5e898" formatted="false">"Recommended"</string>
+    <string name="ui_d235cb2047b6" formatted="false">"Could not refresh recommendations."</string>
+    <string name="ui_17a92e342c15" formatted="false">"Let’s build your recommendations"</string>
+    <string name="ui_4aaa9f3d328d" formatted="false">"Private"</string>
+    <string name="ui_7f900525af36" formatted="false">"Custom color palette"</string>
+    <string name="ui_af3acc8066b3" formatted="false">"Create a custom color palette"</string>
+    <string name="ui_7ad6df38b8f1" formatted="false">"Membership or purchase required"</string>
+    <string name="ui_37998e523d05" formatted="false">"Upcoming artwork is cached in RAM. The system may release memory when needed."</string>
+    <string name="ui_70c79ed9e48f" formatted="false">"Download"</string>
+    <string name="ui_f9c5262f71da" formatted="false">"Downloaded"</string>
+    <string name="ui_10e8d35e0d0d" formatted="false">"No downloadable captions found."</string>
+    <string name="ui_bef4e5dee9c5" formatted="false">"Could not read downloaded file"</string>
+    <string name="ui_8982373cf47b" formatted="false">"Downloaded files: %.1f MB"</string>
+    <string name="ui_aedef1a1961a" formatted="false">"Downloads"</string>
+    <string name="ui_205e281d5163" formatted="false">"Downloading"</string>
+    <string name="ui_147ff86fb6b7" formatted="false">"Could not update download connection. Resume again."</string>
+    <string name="ui_03ff63c5d6be" formatted="false">"Could not start download. Retry."</string>
+    <string name="ui_c835f74ab64d" formatted="false">"Download size is currently unavailable."</string>
+    <string name="ui_866b834048ca" formatted="false">"Download saved to file."</string>
+    <string name="ui_53d816895f5c" formatted="false">"Download stopped. Resume from where it left off."</string>
+    <string name="ui_c04bcbd3612c" formatted="false">"Download status"</string>
+    <string name="ui_8f998eaa8630" formatted="false">"Preparing download"</string>
+    <string name="ui_21a1b74bcd15" formatted="false">"The download is not complete yet."</string>
+    <string name="ui_aab571222f39" formatted="false">"No MP4/AAC audio available for download."</string>
+    <string name="ui_9c9d2b207644" formatted="false">"No suitable MP4 video available for download."</string>
+    <string name="ui_95f6e0cb834b" formatted="false">"Download interrupted or unsupported media format. Resume again."</string>
+    <string name="ui_c6a9492da7d7" formatted="false">"Could not queue download. Retry."</string>
+    <string name="ui_60e57f5bc018" formatted="false">"Download options"</string>
+    <string name="ui_ca24bd4987ac" formatted="false">"Could not get download options."</string>
+    <string name="ui_ad912fd7a876" formatted="false">"No download options"</string>
+    <string name="ui_b9877453125b" formatted="false">"Delete download?"</string>
+    <string name="ui_c2aad9627d26" formatted="false">"Download failed"</string>
+    <string name="ui_c9e648f55f46" formatted="false">"Could not save download preferences."</string>
+    <string name="ui_46ba9f8ecad9" formatted="false">"No downloads"</string>
+    <string name="ui_f802a1378ecb" formatted="false">"Downloads"</string>
+    <string name="ui_8807a78242e9" formatted="false">"Delete download"</string>
+    <string name="ui_3b73f1327b60" formatted="false">"Internet settings"</string>
+    <string name="ui_931f4d6f1ca5" formatted="false">"No internet connection. You can watch downloaded videos."</string>
+    <string name="ui_d76885613591" formatted="false">"Check your internet connection and retry. Restart your phone if the service remains unavailable."</string>
+    <string name="ui_85e2d0874200" formatted="false">"Cancel"</string>
+    <string name="ui_192abb051b7f" formatted="false">"Cancel"</string>
+    <string name="ui_d2abd1ed8be7" formatted="false">"Name"</string>
+    <string name="ui_ce3c3fc19e0b" formatted="false">"Your name and photo are stored on this device."</string>
+    <string name="ui_3e565469ded1" formatted="false">"Videos you watch appear here."</string>
+    <string name="ui_80decb5d7859" formatted="false">"Watch activity reported; its appearance in YouTube history has not been confirmed yet."</string>
+    <string name="ui_3542142f887c" formatted="false">"Watch history"</string>
+    <string name="ui_36c377c75e4f" formatted="false">"Pause watch history"</string>
+    <string name="ui_8b84f2935c29" formatted="false">"Watched"</string>
+    <string name="ui_12f60adcb186" formatted="false">"Could not remove the watched video from Watch Later. Try again later."</string>
+    <string name="ui_051d132e4dfd" formatted="false">"Find something to watch"</string>
+    <string name="ui_e726272e3580" formatted="false">"Import"</string>
+    <string name="ui_24dcb0f2a2ee" formatted="false">"Content is unavailable or removed."</string>
+    <string name="ui_e62b497696ce" formatted="false">"The owner restricted access to specific accounts. Check the official page with an authorized account."</string>
+    <string name="ui_08b9bcb4260e" formatted="false">"Content is unavailable right now. Check your connection and retry."</string>
+    <string name="ui_149f860ecd34" formatted="false">"Skip marked sponsor segments."</string>
+    <string name="ui_43ae0014eb2b" formatted="false">"Skip marked intro and outro segments."</string>
+    <string name="ui_6707d3ba4b32" formatted="false">"Operation queue is full. Try again shortly."</string>
+    <string name="ui_6ff95d8bd976" formatted="false">"Could not complete operation."</string>
+    <string name="ui_d969496955e4" formatted="false">"Search for a song or artist"</string>
+    <string name="ui_dc8e5d8dd06a" formatted="false">"Songs"</string>
+    <string name="ui_1017e01c06ec" formatted="false">"Encrypted media samples are unsupported."</string>
+    <string name="ui_da360fb5f799" formatted="false">"Encrypted audio samples are unsupported."</string>
+    <string name="ui_88cedbc53a9b" formatted="false">"Not now"</string>
+    <string name="ui_23da1ad49b1a" formatted="false">"Play now"</string>
+    <string name="ui_7068865da538" formatted="false">"Could not refresh right now. Showing saved content."</string>
+    <string name="ui_d43fd6372d74" formatted="false">" · About %1$s min %2$s sec"</string>
+    <string name="ui_787308d213a0" formatted="false">"%1$s subscriptions · %2$s playlists"</string>
+    <string name="ui_7ebb2bbbc585" formatted="false">"%1$s captions are ready for offline use."</string>
+    <string name="ui_14604c0c6383" formatted="false">"You have been watching Shorts for %1$s minutes."</string>
+    <string name="ui_b450e5116fa7" formatted="false">"%1$s views"</string>
+    <string name="ui_9118a0d38533" formatted="false">"Download %1$s"</string>
+    <string name="ui_455d569a6481" formatted="false">"Processed %1$s watch records."</string>
+    <string name="ui_ac61e7eb1c95" formatted="false">"The offline copy of %1$s will be removed from this device."</string>
+    <string name="ui_2ce5d0a4a2be" formatted="false">"%1$s playlist options"</string>
+    <string name="ui_ec8837b81a1e" formatted="false">"%1$s will also be deleted from your YouTube account. Its videos are preserved."</string>
+    <string name="ui_ec0bf3ff59bb" formatted="false">"Queue %2$s songs from %1$s as MP3. Completed and queued items are skipped."</string>
+    <string name="ui_661d3d099077" formatted="false">"Play %1$s"</string>
+    <string name="ui_335841045456" formatted="false">"%1$s seconds"</string>
+    <string name="ui_c3705539f753" formatted="false">"%1$s options"</string>
+    <string name="ui_48a15ac16353" formatted="false">"%1$s follows · %2$s playlists"</string>
+    <string name="ui_376d655e6714" formatted="false">"%1$s videos"</string>
+    <string name="ui_527407acf521" formatted="false">"%1$s · Playlist"</string>
+    <string name="ui_ea3f7c1df0cf" formatted="false">"%1$s songs queued · %2$s skipped"</string>
+    <string name="ui_a7edeb513502" formatted="false">"%1$sp download option is no longer available."</string>
+    <string name="ui_c6343398a1dd" formatted="false">"%1$sp selected · playing %2$sp"</string>
+    <string name="ui_504b5f17ba68" formatted="false">"Subscriptions"</string>
+    <string name="ui_6f98bb3c701e" formatted="false">"Home"</string>
+    <string name="ui_b07bcee1b971" formatted="false">"Search"</string>
+    <string name="ui_872568a2c611" formatted="false">"Background opacity · %1$s%%"</string>
+    <string name="ui_e3258c515ad0" formatted="false">"Settings"</string>
+    <string name="ui_ef68bc829cbc" formatted="false">"Notifications"</string>
+    <string name="ui_37859c3a549f" formatted="false">"LIVE"</string>
+    <string name="ui_3e1662fd9338" formatted="false">"Live · −%1$s"</string>
+    <string name="ui_8f887bef6ec4" formatted="false">"Return to live · −%1$s"</string>
+    <string name="ui_acc8c9e36f29" formatted="false">"Stop"</string>
+    <string name="ui_350b4bab1e83" formatted="false">"GPL-3.0 • NewPipeExtractor • AndroidX Media3\nUses SponsorBlock community data."</string>
+    <string name="ui_4928cfc92f64" formatted="false">"Back"</string>
+    <string name="ui_7db89ca4b8d2" formatted="false">"Private"</string>
+    <string name="ui_493c80d6aebc" formatted="false">"Incognito"</string>
+    <string name="ui_134dcfa0f5d8" formatted="false">"The account service rejected the operation (%1$s)."</string>
+    <string name="ui_5ccfb11288bd" formatted="false">"Channel"</string>
+    <string name="ui_9e6ecd59558f" formatted="false">"Close"</string>
+    <string name="ui_b809440772a6" formatted="false">"Save"</string>
+    <string name="ui_ff0b311ffb0c" formatted="false">"Installed · Visible account: %1$s"</string>
+    <string name="ui_b03c096b09bd" formatted="false">"Playlists"</string>
+    <string name="ui_c9fa5f3320f9" formatted="false">"The media server rejected the request (%1$s)."</string>
+    <string name="ui_d13ec380628a" formatted="false">"Confirm"</string>
+    <string name="ui_6025c18889fc" formatted="false">"Play"</string>
+    <string name="ui_f422ba85db54" formatted="false">"You"</string>
+    <string name="ui_353ad5e3937a" formatted="false">"Delete"</string>
+    <string name="ui_1e13055a8cb7" formatted="false">"Next video · %1$s"</string>
+    <string name="ui_c92cc824ee72" formatted="false">"SponsorBlock"</string>
+    <string name="ui_43055fe9aa1c" formatted="false">"The server does not support downloading (%1$s)."</string>
+    <string name="ui_617cee8607e1" formatted="false">"Full screen"</string>
+    <string name="ui_f671b4a05a67" formatted="false">"All subscriptions (%1$s channels)"</string>
+    <string name="ui_a0c92de7999c" formatted="false">"Reply to %1$s"</string>
+    <string name="ui_036888411415" formatted="false">"Show replies (%1$s)"</string>
+    <string name="ui_7a86bc46275a" formatted="false">"Published: %1$s"</string>
+    <string name="ui_344453ee9ad1" formatted="false">"Text size · %1$s"</string>
+    <string name="ui_255b90eda4ce" formatted="false">"Refresh"</string>
+    <string name="ui_0360f900b2d8" formatted="false">"network"</string>
+    <string name="ui_6a24bfe3d373" formatted="false">"Could not sync watch activity: %1$s"</string>
+    <string name="ui_9d6dda839dec" formatted="false">"Watch progress: %1$s percent"</string>
+    <string name="ui_a53468ed64a8" formatted="false">"Now playing · %1$s"</string>
+    <string name="ui_246ef60891a0" formatted="false">"Gaming"</string>
+    <string name="ui_e194b235675d" formatted="false">"Language"</string>
+    <string name="ui_699c3720ceae" formatted="false">"Device language"</string>
+    <string name="ui_efaad145ca77" formatted="false">"Türkçe"</string>
+    <string name="ui_9550c2db312f" formatted="false">"English"</string>
+    <string name="ui_649df08a448e" formatted="false">"English"</string>
+    <string name="ui_78c134bfa427" formatted="false">"App language"</string>
+    <string name="ui_c4f6c94c1264" formatted="false">"Use your device language or select a different language for this app."</string>
+    <string name="ui_26a411b0b5a8" formatted="false">"Your playlists"</string>
+    <string name="ui_4c287b4cf04e" formatted="false">"Refresh data"</string>
+    <string name="ui_a92c8ed978c6" formatted="false">"Back up"</string>
+    <string name="ui_ca2f77a3a651" formatted="false">"Check again"</string>
+    <string name="ui_39827b8e4f46" formatted="false">"Check setup again"</string>
+    <string name="ui_34f30fe2ab73" formatted="false">"Top toolbar"</string>
+    <string name="ui_e725336ca7a5" formatted="false">"Search"</string>
+    <string name="ui_9fbbaa090c41" formatted="false">"Video actions"</string>
+    <string name="ui_511be455a84e" formatted="false">"Playback"</string>
+    <string name="ui_eefc4f093dc7" formatted="false">"Player toolbar"</string>
+    <string name="ui_1cc13d57a4e1" formatted="false">"Bottom navigation"</string>
+    <string name="ui_6986069e946a" formatted="false">"Display mode"</string>
+    <string name="ui_22ee62964c14" formatted="false">"Color palette"</string>
+    <string name="ui_167ea57f8619" formatted="false">"Accent"</string>
+    <string name="ui_353e8f4b07e7" formatted="false">"Background"</string>
+    <string name="ui_3dcd206b1876" formatted="false">"Apply"</string>
+    <string name="ui_78f0bc80e2b8" formatted="false">"Undo"</string>
+    <string name="ui_f45ca7193ec9" formatted="false">"Incognito session"</string>
+    <string name="ui_7ba41f54b2fe" formatted="false">"Try again"</string>
+    <string name="ui_6231fcb9a05a" formatted="false">"Subscribed"</string>
+    <string name="ui_be0af096d497" formatted="false">"Subscribe"</string>
+    <string name="ui_9c3e0af68fed" formatted="false">"Videos"</string>
+    <string name="ui_9e1bd9726070" formatted="false">"Channels"</string>
+    <string name="ui_d4c0de2d9200" formatted="false">"Comments"</string>
+    <string name="ui_7de1741be993" formatted="false">"Next"</string>
+    <string name="ui_49626b5fc95a" formatted="false">"Default"</string>
+    <string name="ui_a5c78a86fab1" formatted="false">"Serif"</string>
+    <string name="ui_2bc792f288b7" formatted="false">"Background color"</string>
+    <string name="ui_d0ea5dd4ad8a" formatted="false">"White"</string>
+    <string name="ui_b95ff2a195cb" formatted="false">"Black"</string>
+    <string name="ui_646118440068" formatted="false">"Blue"</string>
+    <string name="ui_d75314803fc0" formatted="false">"Purple"</string>
+    <string name="ui_5153cf9136ca" formatted="false">"Orange"</string>
+    <string name="ui_37568733f25e" formatted="false">"Pause"</string>
+    <string name="ui_ee5b318477ce" formatted="false">"On this device"</string>
+    <string name="ui_ba789d8b04af" formatted="false">"Resume"</string>
+    <string name="ui_98c9c310cc4b" formatted="false">"Your notifications"</string>
+    <string name="ui_95f091674454" formatted="false">"Precise seeking"</string>
+    <string name="ui_d3d6944512d5" formatted="false">"Saved"</string>
+    <string name="ui_9d07dd0f991e" formatted="false">"Enabled"</string>
+    <string name="ui_78aae24cf2c6" formatted="false">"Repeat"</string>
+    <string name="ui_cbadd343b9d2" formatted="false">"Newest"</string>
+    <string name="ui_0cdfd7112d9f" formatted="false">"Backup"</string>
+    <string name="ui_021e6221a5d4" formatted="false">"Clear"</string>
+    <string name="ui_805efe394709" formatted="false">"Collapse"</string>
+    <string name="ui_66f6ad41ffb2" formatted="false">"Allow notifications"</string>
+    <string name="ui_60dc9cf63ed6" formatted="false">"Silent"</string>
+    <string name="ui_67c8c5496672" formatted="false">"Transcript"</string>
+    <string name="ui_b13a76d53b65" formatted="false">"Stop following"</string>
+    <string name="ui_d3cb5b777f6e" formatted="false">"Take a break?"</string>
+    <string name="ui_24249eef42fa" formatted="false">"Try again at 720p"</string>
+    <string name="ui_64b2d350ce46" formatted="false">"+ Add"</string>
+    <string name="ui_e98282ae02a0" formatted="false">"%1$s new messages ↓"</string>
+    <string name="ui_6e18fe5260c0" formatted="false">"%1$s channels · WeTube notifications"</string>
+    <string name="ui_c88d57db936e" formatted="false">"%.1f MB/s"</string>
+    <string name="ui_5345e9de2189" formatted="false">"4–20 minutes"</string>
+    <string name="ui_0695086a5739" formatted="false">"Over 20 minutes"</string>
+    <string name="ui_2b7ced2726d2" formatted="false">"Light"</string>
+    <string name="ui_44ce6e68fefd" formatted="false">"Dark"</string>
+    <string name="ui_625c882b9fbc" formatted="false">"Device setting"</string>
+    <string name="ui_1c04cbe3a641" formatted="false">"Violet"</string>
+    <string name="ui_876c23f798b7" formatted="false">"Graphite"</string>
+    <string name="ui_9ad0d0b8fa28" formatted="false">"Ocean"</string>
+    <string name="ui_cbaeb8d8503a" formatted="false">"Sage"</string>
+    <string name="ui_5e4a594360e3" formatted="false">"Plum"</string>
+    <string name="ui_cf3b20578087" formatted="false">"Pink"</string>
+    <string name="ui_1954efbda60f" formatted="false">"Fuchsia"</string>
+    <string name="ui_d82f31cbf57e" formatted="false">"Cherry"</string>
+    <string name="ui_9de586325f9c" formatted="false">"Terracotta"</string>
+    <string name="ui_671f26e7dec8" formatted="false">"Copper"</string>
+    <string name="ui_71ee8f85d526" formatted="false">"Sand"</string>
+    <string name="ui_86e674e40387" formatted="false">"Lemon"</string>
+    <string name="ui_27fd41f85024" formatted="false">"Pistachio"</string>
+    <string name="ui_a17ea0b75815" formatted="false">"Emerald"</string>
+    <string name="ui_98e786ad9ecf" formatted="false">"Turquoise"</string>
+    <string name="ui_a7332a78ad72" formatted="false">"Ice"</string>
+    <string name="ui_6a15c9b06272" formatted="false">"Cobalt"</string>
+    <string name="ui_691a1d0305a1" formatted="false">"Add to queue"</string>
+    <string name="ui_273fdcd69921" formatted="false">"Remove from this playlist"</string>
+    <string name="ui_087b79dde7e6" formatted="false">"Not interested"</string>
+    <string name="ui_46069433e9a3" formatted="false">"Don\'t recommend channel"</string>
+    <string name="ui_4be05dc4e2d9" formatted="false">"Video"</string>
+    <string name="ui_db09e1243ba7" formatted="false">"Video codec"</string>
+    <string name="ui_48bf3d29f3f0" formatted="false">"Audio codec"</string>
+    <string name="ui_ed1e7c952f6a" formatted="false">"Rendered frames"</string>
+    <string name="ui_50617f12b374" formatted="false">"Estimated bandwidth"</string>
+    <string name="ui_34f47721fc0f" formatted="false">"Time to first frame"</string>
+    <string name="community_tab">Community</string>
+    <string name="community_empty">No public community posts to display.</string>
+    <string name="community_poll_readonly">Poll · read only</string>
+    <string name="channel_tab_videos">Videos</string>
+    <string name="channel_tab_shorts">Short videos</string>
+    <string name="channel_tab_live">Live streams</string>
+    <string name="community_like">Like</string>
+    <string name="community_comments">Comments</string>
+    <string name="community_connect_required">Connect your online account to like or vote.</string>
+    <string name="community_connect">Connect account</string>
+    <string name="community_action_done">Saved to your account.</string>
+    <string name="subscriber_count">%1$s subscribers</string>
+    <string name="comment_options">Comment options</string>
+    <string name="comment_copy">Copy text</string>
+    <string name="comment_share">Share comment link</string>
+    <string name="comment_translate">Translate</string>
+    <string name="comment_edit">Edit comment</string>
+    <string name="comment_delete">Delete comment</string>
+    <string name="comment_delete_confirm">Permanently delete this comment from your account?</string>
+    <string name="comment_save">Save changes</string>
+    <string name="external_link_title">Open link</string>
+    <string name="external_link_message">This link will open in another app. Would you like to continue?</string>
+    <string name="external_link_open">Continue</string>
+    <string name="comment_add">Add a comment…</string>
+    <string name="comment_show_more">Read more</string>
+    <string name="comment_show_less">Show less</string>
+    <string name="download_options">Download options</string>
+    <string name="download_audio">Audio</string>
+    <string name="roulette_empty_title">No new videos available</string>
+    <string name="roulette_empty_body">Spin again to look for another group of videos.</string>
+    <string name="captions_auto" formatted="false">"Automatic (app language)"</string>
+    <string name="offline_home_title" formatted="false">"You are offline"</string>
+    <string name="offline_home_body" formatted="false">"Watch your downloaded videos without internet. Your feed will return when you reconnect."</string>
+    <string name="offline_home_downloads" formatted="false">"Open downloads"</string>
+    <string name="offline_home_settings" formatted="false">"Connection settings"</string>
+</resources>

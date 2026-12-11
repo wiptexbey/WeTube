@@ -1,0 +1,14 @@
+<resources>
+  <string name="branding_title">Logo ve açılış</string>
+  <string name="branding_animation">Açılış animasyonu</string>
+  <string name="branding_logo">Açılış logosu</string>
+  <string name="branding_backdrop">Açılış arka planı</string>
+  <string name="branding_follow_theme">Özgün mor rengi kullan</string>
+  <string name="branding_original">Özgün</string>
+  <string name="branding_play">Oynat</string>
+  <string name="branding_wave">Dalga</string>
+  <string name="branding_export">Logoyu SVG olarak kaydet</string>
+  <string name="branding_export_error">SVG kaydedilemedi. Başka bir konum seç.</string>
+  <string name="branding_preview">Açılış animasyonunu önizle</string>
+  <string name="branding_theme_option">Açılışta seçili temayı kullan</string>
+</resources>

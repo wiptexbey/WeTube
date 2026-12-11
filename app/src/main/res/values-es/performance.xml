@@ -1,0 +1,18 @@
+<resources>
+  <string name="performance_title">"Rendimiento"</string>
+  <string name="potato_title">Modo de rendimiento</string>
+  <string name="potato_summary">"Desactiva las animaciones de la interfaz. Se requiere reinicio."</string>
+  <string name="restart_title">"Reiniciar ahora"</string>
+  <string name="restart_message">"La aplicación se reiniciará para aplicar este cambio."</string>
+  <string name="restart_cancel">Cancelar</string>
+  <string name="weak_connection">Conexión débil. La carga puede tardar más.</string>
+  <string name="restart_failed">No se pudo guardar el ajuste. Inténtalo de nuevo.</string>
+  <string name="network_switched_mobile">Se ha cambiado a datos móviles.</string>
+  <string name="network_switched_wifi">Conexión Wi-Fi activada.</string>
+  <string name="preview_sound">Sonido de la vista previa</string>
+  <string name="preview_sound_summary">Reproducir audio al mantener pulsada una vista previa.</string>
+  <string name="preview_mute">Silenciar vista previa</string>
+  <string name="preview_unmute">Activar sonido de la vista previa</string>
+  <string name="legacy_quality_warning">En esta versión antigua de Android, la reproducción de alta calidad puede sufrir interrupciones.</string>
+  <string name="preview_loading">Cargando vista previa</string>
+</resources>

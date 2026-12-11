@@ -1,0 +1,18 @@
+<resources>
+  <string name="performance_title">Performance</string>
+  <string name="potato_title">Performance mode</string>
+  <string name="potato_summary">Disable interface animations. Restart required.</string>
+  <string name="restart_title">Restart now</string>
+  <string name="restart_message">The app will restart to apply this change.</string>
+  <string name="restart_cancel">Cancel</string>
+  <string name="weak_connection">Weak connection. Loading may take longer.</string>
+  <string name="restart_failed">The setting could not be saved. Please try again.</string>
+  <string name="network_switched_mobile">Switched to mobile data.</string>
+  <string name="network_switched_wifi">Connected to Wi-Fi.</string>
+  <string name="preview_sound">Preview sound</string>
+  <string name="preview_sound_summary">Play audio while holding a video preview.</string>
+  <string name="preview_mute">Mute preview</string>
+  <string name="preview_unmute">Unmute preview</string>
+  <string name="legacy_quality_warning">On this older Android version, high-quality playback may stutter.</string>
+  <string name="preview_loading">Loading preview</string>
+</resources>

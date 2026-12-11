@@ -1,0 +1,902 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="ui_fd2025583874" formatted="false">"Habilitar notificaciones"</string>
+  <string name="ui_131f4cbacb1a" formatted="false">"  Creando…"</string>
+  <string name="ui_4032a6bd7c5a" formatted="false">" listas de reproducción"</string>
+  <string name="ui_542dfe20e392" formatted="false">" · no compatible con este dispositivo"</string>
+  <string name="ui_66b3a569392d" formatted="false">" · Recomendado"</string>
+  <string name="ui_ea962e76dd58" formatted="false">"Vistas %,d"</string>
+  <string name="ui_c098c539a6d0" formatted="false">"Vistas de %.1fB"</string>
+  <string name="ui_4cb9301588ac" formatted="false">"Vistas de %.1fM"</string>
+  <string name="ui_95c5dc2e6f70" formatted="false">"Rebobinar 10 segundos"</string>
+  <string name="ui_9cd79729d0ba" formatted="false">"Adelante 10 segundos"</string>
+  <string name="ui_e11d9b3d772f" formatted="false">"Cuenta atrás de 5 segundos para el siguiente vídeo"</string>
+  <string name="ui_35395f343e1f" formatted="false">"Menos de 4 minutos"</string>
+  <string name="ui_36b86b9a93f3" formatted="false">"Tus suscripciones"</string>
+  <string name="ui_de9a2833c1d2" formatted="false">"Los canales a los que te suscribes y sus nuevos vídeos aparecen aquí."</string>
+  <string name="ui_62e7160f7368" formatted="false">"No se pudieron cargar las suscripciones. Intentar otra vez."</string>
+  <string name="ui_d28001801251" formatted="false">"Importar suscripciones"</string>
+  <string name="ui_59550d876a55" formatted="false">"Formato de archivo de suscripción no válido."</string>
+  <string name="ui_ee14d53a179e" formatted="false">"Suscripción eliminada de su cuenta."</string>
+  <string name="ui_3a4340b0ef25" formatted="false">"Darse de baja"</string>
+  <string name="ui_bb2b90c93fea" formatted="false">"¿Cancelar la suscripción a este canal?"</string>
+  <string name="ui_25dda46377cb" formatted="false">"Su suscripción se almacena en este dispositivo."</string>
+  <string name="ui_cb1fee91c731" formatted="false">"Opacidad del fondo de los subtítulos"</string>
+  <string name="ui_134686ca8333" formatted="false">"Tamaño del texto del título"</string>
+  <string name="ui_bda3a2ed1457" formatted="false">"Subtítulos"</string>
+  <string name="ui_f75f72a6818c" formatted="false">"Así aparecerán los subtítulos"</string>
+  <string name="ui_bee20183ce63" formatted="false">"Activar subtítulos"</string>
+  <string name="ui_32a54828da5e" formatted="false">"Descargar subtítulos también"</string>
+  <string name="ui_01f4c39c1036" formatted="false">"Descargar subtítulos"</string>
+  <string name="ui_aafee0d12986" formatted="false">"Desactivar subtítulos"</string>
+  <string name="ui_272f420f0862" formatted="false">"Administrar subtítulos"</string>
+  <string name="ui_9fcbc83cb85e" formatted="false">"¿Borrar historial de búsqueda?"</string>
+  <string name="ui_4a1aab5a7338" formatted="false">"Pausar el historial de búsqueda"</string>
+  <string name="ui_c2864eadbfed" formatted="false">"Borrar historial de búsqueda"</string>
+  <string name="ui_e32d5a47ee9e" formatted="false">"La sesión de búsqueda expiró. Buscar de nuevo."</string>
+  <string name="ui_62d9d9378527" formatted="false">"No guarde búsquedas ni visualización de actividad en esta sesión"</string>
+  <string name="ui_bff4ec6d951a" formatted="false">"Abra un vídeo desde la búsqueda o desde su biblioteca."</string>
+  <string name="ui_0323a9e8302f" formatted="false">"Preferencias de búsqueda, visualización y recomendación"</string>
+  <string name="ui_10b67649efb4" formatted="false">"Eliminar la búsqueda del historial"</string>
+  <string name="ui_484ea3e53e5f" formatted="false">"Borrar búsqueda"</string>
+  <string name="ui_c3c2962dcdff" formatted="false">"Actualizaciones en segundo plano"</string>
+  <string name="ui_897ab280be1b" formatted="false">"Reproducción en segundo plano, reproducción automática y omisión de patrocinadores"</string>
+  <string name="ui_187c7c0b5176" formatted="false">"Reproducción de fondo"</string>
+  <string name="ui_27134157917b" formatted="false">"retroceder"</string>
+  <string name="ui_e57875cbe1e5" formatted="false">"El archivo supera los 128 MB. Seleccione el archivo CSV de suscripciones que contiene."</string>
+  <string name="ui_e5c4b5c7de38" formatted="false">"No se encontró ningún archivo CSV de suscripciones en el archivo."</string>
+  <string name="ui_ef1a8331f8f8" formatted="false">"Volver a la configuración"</string>
+  <string name="ui_dcecde777809" formatted="false">"Detalles"</string>
+  <string name="ui_df65739f4926" formatted="false">"Contraer detalles"</string>
+  <string name="ui_4ea3aef68186" formatted="false">"Mostrar detalles"</string>
+  <string name="ui_7715220b0e18" formatted="false">"Se perdió la conexión de red. Comprueba tu conexión y vuelve a intentarlo."</string>
+  <string name="ui_93776f6d308e" formatted="false">"Bajar"</string>
+  <string name="ui_617e1d1a67c6" formatted="false">"No se pudo abrir el enlace."</string>
+  <string name="ui_d869ae43c9e4" formatted="false">"Conexión detenida"</string>
+  <string name="ui_d94756cd53de" formatted="false">"No se pudo conectar"</string>
+  <string name="ui_a38d7bb1f42e" formatted="false">"No se pudo conectar. Verifique su conexión a Internet e inténtelo nuevamente."</string>
+  <string name="ui_99cece6c5748" formatted="false">"Opciones de conexión"</string>
+  <string name="ui_2efd5294cb8b" formatted="false">"Habilite las notificaciones y permita la actividad en segundo plano en la configuración de la batería de Android."</string>
+  <string name="ui_abfa27364f09" formatted="false">"Descargue e instale la versión oficial de ReVanced microG desde las opciones de conexión."</string>
+  <string name="ui_9015363d967c" formatted="false">"Se agotó el tiempo de conexión. Seleccione su cuenta nuevamente."</string>
+  <string name="ui_3a7e1a0bce52" formatted="false">"No se pudo completar la conexión."</string>
+  <string name="ui_34cf81aa9686" formatted="false">"No se puede conectar en este momento."</string>
+  <string name="ui_eb6d2276b64e" formatted="false">"Conexión, buffer y marcos."</string>
+  <string name="ui_b61592269be7" formatted="false">"Comprueba tu conexión y vuelve a intentarlo. Su posición de reproducción se conserva."</string>
+  <string name="ui_76d9a3941f53" formatted="false">"Desconectar cuenta"</string>
+  <string name="ui_f6e851c8ad93" formatted="false">"Conectando…"</string>
+  <string name="ui_47cf3dd429d1" formatted="false">"Tu biblioteca conectada"</string>
+  <string name="ui_d3c0161e203e" formatted="false">"Puede elegir otro idioma de subtítulos."</string>
+  <string name="ui_c256282421e0" formatted="false">"Puedes elegir otro vídeo."</string>
+  <string name="ui_92178968bc4e" formatted="false">"Prueba con otra canción o artista."</string>
+  <string name="ui_abc062c63ac1" formatted="false">"Agregar o elegir otra cuenta"</string>
+  <string name="ui_00a505a3968f" formatted="false">"Memoria y descargas"</string>
+  <string name="ui_577056f2d9d8" formatted="false">"Elija su color de resaltado preferido."</string>
+  <string name="ui_bb82d181902e" formatted="false">"Me gusta"</string>
+  <string name="ui_86145fbd1098" formatted="false">"Me gusta o quitar me gusta"</string>
+  <string name="ui_5d5a27043d90" formatted="false">"Los vídeos que te gustan aparecen aquí."</string>
+  <string name="ui_d032d23b9a27" formatted="false">"No se pudo guardar tu Me gusta en la cuenta. Intentar otra vez."</string>
+  <string name="ui_663e89567675" formatted="false">"Me gusta eliminado"</string>
+  <string name="ui_173dda8fd93c" formatted="false">"Me gustó"</string>
+  <string name="ui_4c817a6ad88a" formatted="false">"No hay vídeos que me gusten"</string>
+  <string name="ui_8e10a122ad8c" formatted="false">"Vídeos que me gustan"</string>
+  <string name="ui_d3287ad9dafe" formatted="false">"Me gusta"</string>
+  <string name="ui_5fe59210eb18" formatted="false">"Los me gusta, los vídeos guardados, las listas de reproducción y los seguidores se almacenan en este dispositivo. Conecte una cuenta en línea para publicar comentarios y respuestas."</string>
+  <string name="ui_89a1e104f764" formatted="false">"Accede a tus Me gusta, suscripciones y listas de reproducción con tu cuenta."</string>
+  <string name="ui_0190532b0f40" formatted="false">"cambiar como"</string>
+  <string name="ui_8fb3959baec1" formatted="false">"Quitar me gusta"</string>
+  <string name="ui_944f4ad3abe9" formatted="false">"Conecte su cuenta para que le gusten los videos."</string>
+  <string name="ui_f1458a3c05ad" formatted="false">"Renovar el permiso de la cuenta para dar me gusta a los videos."</string>
+  <string name="ui_fead6c27f1d6" formatted="false">"Configuración de notificaciones"</string>
+  <string name="ui_bb0ef1c9a958" formatted="false">"Abrir configuración de notificaciones"</string>
+  <string name="ui_5066a2c99db9" formatted="false">"Habilitar permisos de notificación"</string>
+  <string name="ui_7005e3c32433" formatted="false">"Las notificaciones están deshabilitadas. Permítales recibir solicitudes de verificación de cuenta."</string>
+  <string name="ui_b131a174340c" formatted="false">"Sonido de notificación"</string>
+  <string name="ui_96ce43c32e21" formatted="false">"Elige sonido de notificación"</string>
+  <string name="ui_3ebdee914742" formatted="false">"Opciones de notificación"</string>
+  <string name="ui_b6f7b8ae3ea8" formatted="false">"Las notificaciones están desactivadas"</string>
+  <string name="ui_4e1676a1e71e" formatted="false">"Pruebe la pestaña Cortos de un canal."</string>
+  <string name="ui_1c7d46e5e587" formatted="false">"Busca un tema, canal o vídeo."</string>
+  <string name="ui_a0029f302f48" formatted="false">"Espere y vuelva a intentarlo, use otra conexión o verifique la verificación en la página oficial."</string>
+  <string name="ui_5ad0439dcb55" formatted="false">"Busque una canción y escúchela para obtener recomendaciones similares aquí."</string>
+  <string name="ui_bd445aecb246" formatted="false">"Comparte desde este momento"</string>
+  <string name="ui_7b86c911680d" formatted="false">"Esta conexión no admite la edición de listas de reproducción."</string>
+  <string name="ui_a05479cd5ae9" formatted="false">"Esta conexión no admite la sincronización Ver más tarde."</string>
+  <string name="ui_835e2c81bdb8" formatted="false">"Las respuestas a comentarios aún no son compatibles con esta conexión de cuenta."</string>
+  <string name="ui_01608537c636" formatted="false">"No hay ninguna aplicación disponible para abrir este enlace."</string>
+  <string name="ui_728ae62ee1b2" formatted="false">"La búsqueda por voz no está disponible en este dispositivo."</string>
+  <string name="ui_712216621366" formatted="false">"Este problema se refiere al registro de la aplicación o al soporte del servicio de cuenta; Es posible que iniciar sesión nuevamente no lo resuelva."</string>
+  <string name="ui_00380227a9a5" formatted="false">"Continuar con esta cuenta"</string>
+  <string name="ui_50a22864c76a" formatted="false">"No se encontró ningún canal activo para esta cuenta."</string>
+  <string name="ui_dcf6d9b14709" formatted="false">"Este contenido no se puede abrir en este momento. Prueba con otro vídeo."</string>
+  <string name="ui_3b29fe311a68" formatted="false">"Este formato de reproducción no es compatible."</string>
+  <string name="ui_37b7c0251759" formatted="false">"Esta cualidad no se pudo reproducir en el dispositivo. Vuelve a intentarlo o elige otro vídeo."</string>
+  <string name="ui_ff12bbf5f4a5" formatted="false">"No hay vídeos disponibles con esta calidad."</string>
+  <string name="ui_e49e45fd6be6" formatted="false">"Buscar este canal"</string>
+  <string name="ui_21ff553e7d93" formatted="false">"Nuevas notificaciones de vídeo para este canal."</string>
+  <string name="ui_2b666b7fbe9f" formatted="false">"No hay canciones reproducibles en esta lista de reproducción."</string>
+  <string name="ui_84bc8bd64933" formatted="false">"Sólo tú puedes ver esta lista de reproducción."</string>
+  <string name="ui_33447a30ff02" formatted="false">"Juega desde aquí"</string>
+  <string name="ui_398843452ecc" formatted="false">"La mensajería no está disponible en esta sesión"</string>
+  <string name="ui_1acb1a2db939" formatted="false">"Formato de reproducción no compatible"</string>
+  <string name="ui_7573b9180ac0" formatted="false">"Esta frecuencia de muestreo de audio no es compatible con MP3."</string>
+  <string name="ui_17ad22d80fee" formatted="false">"Ningún vídeo coincide con esta duración."</string>
+  <string name="ui_a967ef425266" formatted="false">"Restablecer este pedido"</string>
+  <string name="ui_3b3188cff009" formatted="false">"este vídeo"</string>
+  <string name="ui_e1daaa89bdeb" formatted="false">"Cuando termine este vídeo"</string>
+  <string name="ui_c9819a919cc4" formatted="false">"Este vídeo no está disponible en su región."</string>
+  <string name="ui_30a1a9629843" formatted="false">"No se encontró ninguna transmisión de audio o video compatible."</string>
+  <string name="ui_df2e56040a4c" formatted="false">"Este video requiere membresía o compra."</string>
+  <string name="ui_d223e901b71b" formatted="false">"Este video tiene restricción de edad (mayores de 18 años); la fuente requiere verificación de edad."</string>
+  <string name="ui_14c133acde16" formatted="false">"Este vídeo es privado."</string>
+  <string name="ui_6c4c8688ab42" formatted="false">"Este vídeo es privado. Se requiere una cuenta con permiso."</string>
+  <string name="ui_00e8d4811735" formatted="false">"Este formato de audio/vídeo no se puede fusionar en MP4."</string>
+  <string name="ui_801e95afcb4d" formatted="false">"Es posible que los comentarios estén desactivados para este vídeo."</string>
+  <string name="ui_a97910e63131" formatted="false">"Su Me gusta se actualizará en la cuenta conectada."</string>
+  <string name="ui_3469552cbb4b" formatted="false">"Este vídeo no está disponible"</string>
+  <string name="ui_57f958e66668" formatted="false">"El chat en vivo está deshabilitado o restringido para esta transmisión."</string>
+  <string name="ui_ea3bb1cfa7fb" formatted="false">"Restricción regional"</string>
+  <string name="ui_bf5b6c26e611" formatted="false">"Segmento omitido · Deshacer"</string>
+  <string name="ui_8a55c431e68f" formatted="false">"Capítulos"</string>
+  <string name="ui_72ae697d10cc" formatted="false">"capitulos abiertos"</string>
+  <string name="ui_4bdbc2a805e8" formatted="false">"en vivo"</string>
+  <string name="ui_fd1ae02c4803" formatted="false">"chat en vivo"</string>
+  <string name="ui_6b453c29ebbb" formatted="false">"La conexión al chat en vivo fue rechazada. Vuelve a intentarlo o abre la transmisión en su página oficial."</string>
+  <string name="ui_a4d321393ee9" formatted="false">"Transmisión en vivo"</string>
+  <string name="ui_ec91e73f95d0" formatted="false">"Las transmisiones en vivo no se pueden descargar."</string>
+  <string name="ui_643432e12c2c" formatted="false">"En vivo · actualizando automáticamente"</string>
+  <string name="ui_7272dabb0f86" formatted="false">"volver a vivir"</string>
+  <string name="ui_46c926c42d1d" formatted="false">"Guardado en el dispositivo"</string>
+  <string name="ui_c4975897e448" formatted="false">"Crear un perfil local"</string>
+  <string name="ui_6f3175c37074" formatted="false">"Me gusta locales"</string>
+  <string name="ui_4be185ad39d1" formatted="false">"Agregar o eliminar de favoritos locales"</string>
+  <string name="ui_d85413d9f380" formatted="false">"Borrar historial local"</string>
+  <string name="ui_8653814c92a2" formatted="false">"Listas de reproducción locales"</string>
+  <string name="ui_c2de910e94da" formatted="false">"perfil local"</string>
+  <string name="ui_2718312e9a77" formatted="false">"Tu biblioteca local"</string>
+  <string name="ui_275d98ceca01" formatted="false">"Lista de reproducción local"</string>
+  <string name="ui_f0946e47ce91" formatted="false">"Ver más tarde"</string>
+  <string name="ui_93a71d43a7d3" formatted="false">"Quitar de Ver más tarde"</string>
+  <string name="ui_05fa4daffc06" formatted="false">"Añadir para ver más tarde"</string>
+  <string name="ui_4a97783ed441" formatted="false">"Mostrar más"</string>
+  <string name="ui_e5b991b13053" formatted="false">"Más listas de reproducción"</string>
+  <string name="ui_20c9145987bf" formatted="false">"Cargue más resultados o cambie el filtro de duración."</string>
+  <string name="ui_f1ec7829e8e8" formatted="false">"Ver más tarde"</string>
+  <string name="ui_cf057d7c83fd" formatted="false">"Campo de copia de seguridad no admitido."</string>
+  <string name="ui_26dbef273b74" formatted="false">"Versión de copia de seguridad no compatible."</string>
+  <string name="ui_028b14119ff6" formatted="false">"Tu historial de escucha y recomendaciones similares"</string>
+  <string name="ui_8bcaf6b297ca" formatted="false">"Empezar a escuchar"</string>
+  <string name="ui_50b9af1d11d3" formatted="false">"Más configuraciones"</string>
+  <string name="ui_d1fe6a4ef0ad" formatted="false">"Más acciones"</string>
+  <string name="ui_b89fb00c97cc" formatted="false">"Más acciones de vídeo"</string>
+  <string name="ui_a45be9812aa9" formatted="false">"El archivo supera los 4 MB."</string>
+  <string name="ui_4ace5360e013" formatted="false">"El archivo supera los 5.000 canales."</string>
+  <string name="ui_984df466e147" formatted="false">"El rango de archivos no coincide."</string>
+  <string name="ui_0957dc8daf45" formatted="false">"No se pudo abrir el archivo."</string>
+  <string name="ui_2ffa02e2f881" formatted="false">"El tamaño del archivo es desconocido o demasiado grande."</string>
+  <string name="ui_29cbed498d8c" formatted="false">"El tamaño del archivo no coincide."</string>
+  <string name="ui_46f4af23723b" formatted="false">"El archivo cambió. Elimina y reinicia la descarga."</string>
+  <string name="ui_7b0c9900735b" formatted="false">"Preparando archivo"</string>
+  <string name="ui_ddc673ef2c20" formatted="false">"No se pudo guardar el archivo."</string>
+  <string name="ui_f85c47f0e5b3" formatted="false">"Es posible que el archivo falte o se haya eliminado. Verifique Descargas y descárguelo nuevamente si es necesario."</string>
+  <string name="ui_1313281414d6" formatted="false">"No se encontraron suscripciones válidas en el archivo."</string>
+  <string name="ui_db63f870824f" formatted="false">"No se encontraron datos de audio en el archivo."</string>
+  <string name="ui_3b2506b02b99" formatted="false">"Los canales del archivo ya se siguen."</string>
+  <string name="ui_934a2b45f341" formatted="false">"Guardar en archivo"</string>
+  <string name="ui_32042e79ba4b" formatted="false">"Doblaje / Idioma de audio"</string>
+  <string name="ui_0cf0c04e4f84" formatted="false">"En pausa"</string>
+  <string name="ui_69da33de898a" formatted="false">"Diseño de botones"</string>
+  <string name="ui_622306c85958" formatted="false">"Color de resaltado del botón"</string>
+  <string name="ui_47b547af5a37" formatted="false">"Cambiar color de resaltado del botón"</string>
+  <string name="ui_50e1ec7ea16c" formatted="false">"Arrastra los botones para reordenarlos."</string>
+  <string name="ui_33b86cb079b1" formatted="false">"Exportar"</string>
+  <string name="ui_5897dcd04998" formatted="false">"El audio continúa con la pantalla apagada."</string>
+  <string name="ui_732a9a493553" formatted="false">"Desbloquear pantalla"</string>
+  <string name="ui_6e9758fd33f0" formatted="false">"Ajustar a la pantalla"</string>
+  <string name="ui_69f5483821f4" formatted="false">"Llenar pantalla"</string>
+  <string name="ui_b80e770cae21" formatted="false">"Pantalla de bloqueo"</string>
+  <string name="ui_fdb2dfe736fd" formatted="false">"Faltan vídeos de la lista de reproducción"</string>
+  <string name="ui_255862bb8e98" formatted="false">"escritura a mano"</string>
+  <string name="ui_aa11cd35a374" formatted="false">"Mover hacia abajo"</string>
+  <string name="ui_983b3ac51993" formatted="false">"Mover hacia arriba"</string>
+  <string name="ui_ebe71438aae4" formatted="false">"monoespacio"</string>
+  <string name="ui_51aec61e247a" formatted="false">"Pruebe con otra búsqueda o filtro."</string>
+  <string name="ui_fc6d9f2d5a61" formatted="false">"La lista de reproducción de favoritos está llena."</string>
+  <string name="ui_86303bd0f710" formatted="false">"No se pudo abrir la foto. Elige otra foto."</string>
+  <string name="ui_54a85e337ffd" formatted="false">"Elige foto"</string>
+  <string name="ui_77f6bf38fd45" formatted="false">"Arrastra la foto y pellizca para hacer zoom."</string>
+  <string name="ui_13aabc6bb7d7" formatted="false">"Expandir"</string>
+  <string name="ui_dc011ebdf6e2" formatted="false">"No se encontraron registros de vigilancia válidos. Seleccione el archivo JSON del historial de reproducciones."</string>
+  <string name="ui_3f988774b0a9" formatted="false">"Archivo MP4 no válido."</string>
+  <string name="ui_6c6e2ccfcc15" formatted="false">"Enlace no válido"</string>
+  <string name="ui_cbc40f4d9c1a" formatted="false">"Posición no válida"</string>
+  <string name="ui_8321fc84a92c" formatted="false">"Respuesta parcial no válida."</string>
+  <string name="ui_af85a297871d" formatted="false">"Copia de seguridad no válida."</string>
+  <string name="ui_04f5ebfd8105" formatted="false">"Muestra una cuenta regresiva de 5 segundos antes de avanzar; cancelar si lo prefieres."</string>
+  <string name="ui_be3bbb54e5af" formatted="false">"Historia"</string>
+  <string name="ui_a8fe986d53b5" formatted="false">"Historial de importación"</string>
+  <string name="ui_e60208ffcc36" formatted="false">"¿Borrar historial?"</string>
+  <string name="ui_aa1bf6cb5976" formatted="false">"Historia y recomendaciones"</string>
+  <string name="ui_8f61bb187601" formatted="false">"Borrar historial"</string>
+  <string name="ui_6860c784ad43" formatted="false">"Tu historia esta vacia"</string>
+  <string name="ui_d06716df913e" formatted="false">"Saltar introducciones y cierres"</string>
+  <string name="ui_7c95c1306012" formatted="false">"Es posible que los vídeos y canales ocultos vuelvan a aparecer en Inicio y en las recomendaciones relacionadas."</string>
+  <string name="ui_581c316eb126" formatted="false">"Recomendar videos y canales ocultos nuevamente."</string>
+  <string name="ui_33bdf89df966" formatted="false">"Búsqueda privada · El historial no se guarda"</string>
+  <string name="ui_5696f8c55d72" formatted="false">"GmsCore no devolvió una autorización válida. La selección de cuenta finalizó, pero no se concedió el acceso."</string>
+  <string name="ui_3d1e6cc075d2" formatted="false">"No se pudo acceder a GmsCore. Verifique su conexión y vuelva a intentarlo."</string>
+  <string name="ui_56e701b389c4" formatted="false">"GmsCore no finalizó la solicitud de cuenta. La verificación, la conectividad o el registro de la aplicación pueden ser responsables."</string>
+  <string name="ui_fcce9bd54e03" formatted="false">"GmsCore otorgó permiso, pero la API de la cuenta no está habilitada para WeTube. Iniciar sesión nuevamente no solucionará este problema de registro de la aplicación."</string>
+  <string name="ui_750d79e88dd4" formatted="false">"La autorización de GmsCore no se completó. Seleccione la cuenta nuevamente y finalice la pantalla de permiso."</string>
+  <string name="ui_c88c9331defc" formatted="false">"GmsCore no respondió a tiempo. Intentar otra vez."</string>
+  <string name="ui_df7489afa350" formatted="false">"GmsCore no pudo otorgar acceso a la cuenta a WeTube. El servicio debe aceptar la identidad de la aplicación."</string>
+  <string name="ui_6a23eb2b9de8" formatted="false">"enviar"</string>
+  <string name="ui_b687659777a6" formatted="false">"No se pudo confirmar el envío. Revisa el chat antes de volver a enviar."</string>
+  <string name="ui_6576b1721a04" formatted="false">"Vistas"</string>
+  <string name="ui_3a3b14f75d7b" formatted="false">"Apariencia"</string>
+  <string name="ui_d8d79d95d2cb" formatted="false">"Apariencia y navegación"</string>
+  <string name="ui_c2f83e1693a1" formatted="false">"Personalizar la apariencia"</string>
+  <string name="ui_70ef597fd4ad" formatted="false">"No se encontró ningún enlace de medios seguro."</string>
+  <string name="ui_4499eb3f5522" formatted="false">"Aún no hay notificaciones"</string>
+  <string name="ui_ca676c9be673" formatted="false">"Aún no hay listas de reproducción. Crea uno en tus listas de reproducción."</string>
+  <string name="ui_6b557e63241f" formatted="false">"Cualquiera puede encontrar y ver esta lista de reproducción."</string>
+  <string name="ui_6608583de414" formatted="false">"Público"</string>
+  <string name="ui_0be5b50b1493" formatted="false">"Seleccione la cuenta nuevamente y complete la pantalla de permiso en su teléfono."</string>
+  <string name="ui_e0784beee229" formatted="false">"No se pudieron recuperar las recomendaciones de la cuenta."</string>
+  <string name="ui_3867b82141b9" formatted="false">"Los vídeos guardados en su cuenta aparecen aquí."</string>
+  <string name="ui_4293446f6874" formatted="false">"Eliminado de Ver más tarde de su cuenta."</string>
+  <string name="ui_b6cdd11f73c6" formatted="false">"Agregado a Ver más tarde de su cuenta."</string>
+  <string name="ui_1834add3ee42" formatted="false">"Lista de reproducción de la cuenta"</string>
+  <string name="ui_adf2ebba7efb" formatted="false">"No se pudo cargar la lista de reproducción de la cuenta. Intentar otra vez."</string>
+  <string name="ui_6faf8f845a08" formatted="false">"Listas de reproducción de cuentas"</string>
+  <string name="ui_2d883be0c661" formatted="false">"Tu cuenta y listas de reproducción locales"</string>
+  <string name="ui_df92ad954ae9" formatted="false">"Suscríbete con tu cuenta."</string>
+  <string name="ui_be0b552ca7cf" formatted="false">"Vuelva a conectar su cuenta."</string>
+  <string name="ui_43a3d4f5150f" formatted="false">"cuenta"</string>
+  <string name="ui_9e7dc70dd1bb" formatted="false">"Conectar cuenta"</string>
+  <string name="ui_0d7c287f8905" formatted="false">"Cuenta conectada"</string>
+  <string name="ui_36ad97dd7024" formatted="false">"Cuenta conectada."</string>
+  <string name="ui_f9221db7c48d" formatted="false">"Cuenta conectada. No se pudieron actualizar las suscripciones; puedes volver a intentarlo."</string>
+  <string name="ui_dfe6e781c6aa" formatted="false">"Conexión de cuenta cancelada."</string>
+  <string name="ui_066dd92a7fad" formatted="false">"Cuenta desconectada."</string>
+  <string name="ui_71c9bd014aa2" formatted="false">"¿Desconectar esta cuenta?"</string>
+  <string name="ui_e954fbc89eaa" formatted="false">"No se pudo conectar la cuenta."</string>
+  <string name="ui_0923b2ec2fcb" formatted="false">"Conectando cuenta…"</string>
+  <string name="ui_6bb4cb218880" formatted="false">"Verifique la conexión de su cuenta. Renovar el permiso en el menú de la cuenta si es necesario."</string>
+  <string name="ui_a709f3dbe9c0" formatted="false">"Cuenta cambiada. Inicie la operación nuevamente."</string>
+  <string name="ui_e5ff514cffcf" formatted="false">"Cambiar de cuenta"</string>
+  <string name="ui_422b7b9545f6" formatted="false">"Acceso a la cuenta denegado"</string>
+  <string name="ui_bb1644ab9067" formatted="false">"El servicio de cuenta de Android se instala por separado. WeTube gestiona la conexión aquí; el servicio tiene su propia pantalla de configuración."</string>
+  <string name="ui_403ef21f2b5b" formatted="false">"El servicio de cuenta rechazó el paquete de WeTube o la identidad de firma. Reinstalar microG no solucionará este problema de registro de la aplicación."</string>
+  <string name="ui_8bb7a5ddb6ac" formatted="false">"El servicio de cuenta no está habilitado para esta aplicación."</string>
+  <string name="ui_6703112aff31" formatted="false">"Servicio de cuenta no encontrado"</string>
+  <string name="ui_536411804bc2" formatted="false">"El servicio no verificó un perfil activo. La cuenta no estaba conectada."</string>
+  <string name="ui_1ffb5a30b0b2" formatted="false">"El servicio de cuentas se está preparando. Verifique la configuración nuevamente."</string>
+  <string name="ui_81c46fc1901f" formatted="false">"Servicio de cuenta instalado"</string>
+  <string name="ui_e65a17b6cc4a" formatted="false">"El servicio rechazó la sesión. Vuelva a conectar su cuenta."</string>
+  <string name="ui_dcf2a37cdfb2" formatted="false">"Se alcanzó el límite de uso del servicio de cuenta. Vuelve a intentarlo más tarde."</string>
+  <string name="ui_44444961b897" formatted="false">"El permiso de la cuenta no es válido. Renovarlo en el menú de cuenta."</string>
+  <string name="ui_82a6a6e55d08" formatted="false">"Permiso de cuenta incompleto"</string>
+  <string name="ui_968c57a74646" formatted="false">"Renovando el permiso de la cuenta..."</string>
+  <string name="ui_7868317dc39e" formatted="false">"Renovar permiso de cuenta"</string>
+  <string name="ui_9e925a795c2e" formatted="false">"El servidor rechazó la operación de la cuenta."</string>
+  <string name="ui_051273f5d566" formatted="false">"No se pudo completar la operación de la cuenta. Intentar otra vez."</string>
+  <string name="ui_722f9180d2b1" formatted="false">"No se pudieron leer las listas de reproducción de la cuenta."</string>
+  <string name="ui_22b85117efd5" formatted="false">"No se pudieron cargar las listas de reproducción de la cuenta. Intentar otra vez."</string>
+  <string name="ui_3f8dc059666f" formatted="false">"Actualizar listas de reproducción de la cuenta"</string>
+  <string name="ui_cf54773853a7" formatted="false">"No se pudo recuperar la lista de cuentas."</string>
+  <string name="ui_5a2a71d0bfe1" formatted="false">"No se pudo leer la lista de cuentas; Se conservan los elementos existentes."</string>
+  <string name="ui_8f39d487bda6" formatted="false">"No se pudo terminar de cargar la lista de cuentas. Rever."</string>
+  <string name="ui_8297a2e03df4" formatted="false">"Conceda permiso nuevamente en el menú de la cuenta."</string>
+  <string name="ui_ed54b03049b1" formatted="false">"No se pudo finalizar la redirección de la página de la cuenta."</string>
+  <string name="ui_22166bda1d43" formatted="false">"Elige cuenta"</string>
+  <string name="ui_e24ef86ae314" formatted="false">"Elija o agregue una cuenta"</string>
+  <string name="ui_bb5c0d0fadd9" formatted="false">"No se pudo abrir el selector de cuentas. Verifique la configuración de GmsCore."</string>
+  <string name="ui_5ff617134fd3" formatted="false">"Cuenta y configuración"</string>
+  <string name="ui_a650604cd777" formatted="false">"Los datos de la cuenta no se pudieron actualizar. Se conservan los datos existentes."</string>
+  <string name="ui_94907fb430bd" formatted="false">"Los datos de la cuenta no están disponibles en este momento."</string>
+  <string name="ui_b593f9e62209" formatted="false">"No se pudo abrir la configuración del servicio. Verifique la configuración."</string>
+  <string name="ui_ed52da8de655" formatted="false">"Se denegó el permiso para acceder a la configuración del servicio."</string>
+  <string name="ui_7f1fd21dee8a" formatted="false">"No te pierdas nunca un vídeo"</string>
+  <string name="ui_d38bc7b3ddd2" formatted="false">"Quitar"</string>
+  <string name="ui_98f0f4623659" formatted="false">"seguir viendo"</string>
+  <string name="ui_8337e7bcc7fa" formatted="false">"Calidad y formato · toque para cambiar"</string>
+  <string name="ui_2026bbf1d823" formatted="false">"No se pudo obtener el permiso de sesión persistente. Vuelva a conectarse."</string>
+  <string name="ui_f495f0befe68" formatted="false">"Verificando canal…"</string>
+  <string name="ui_03070d93b2e7" formatted="false">"Fotos del canal: %.1f MB / 16 MB"</string>
+  <string name="ui_36afc8d6786f" formatted="false">"Borrar caché de fotos del canal"</string>
+  <string name="ui_df72945452a4" formatted="false">"Actualizaciones del canal"</string>
+  <string name="ui_152de56baabb" formatted="false">"Canal oculto de recomendaciones."</string>
+  <string name="ui_262597e915b3" formatted="false">"Los canales se revisan a través de Wi-Fi aproximadamente cada dos horas."</string>
+  <string name="ui_56d0ec1f40fc" formatted="false">"Seguir canales"</string>
+  <string name="ui_061822a9c487" formatted="false">"Uso de RAM de ilustraciones: %.1f MB"</string>
+  <string name="ui_67866966974e" formatted="false">"Apagado"</string>
+  <string name="ui_5bb7aae0a356" formatted="false">"Juego aleatorio"</string>
+  <string name="ui_f6578f1a4097" formatted="false">"barajar"</string>
+  <string name="ui_9227194cdc35" formatted="false">"No hay vídeos guardados"</string>
+  <string name="ui_fde5ae259046" formatted="false">"No se pudo guardar este cambio. Intentar otra vez."</string>
+  <string name="ui_3cfca6958e41" formatted="false">"Eliminar video guardado"</string>
+  <string name="ui_e96838433ba1" formatted="false">"La fuente requiere acceso pago. Consulta el acceso a tu cuenta en la página oficial."</string>
+  <string name="ui_acf7674359bc" formatted="false">"La fuente no ofrece este video en su región. Consulta la página oficial para conocer los detalles de acceso."</string>
+  <string name="ui_58cfcb5a4c2c" formatted="false">"La fuente requiere verificación"</string>
+  <string name="ui_b06e9ddb1455" formatted="false">"Orden de origen"</string>
+  <string name="ui_68a807e881c0" formatted="false">"Respuesta inesperada de la fuente. Rever; Si persiste, es posible que sea necesario actualizar el extractor de WeTube."</string>
+  <string name="ui_ab58ab9de5d2" formatted="false">"La fuente requiere verificación de edad. WeTube no puede completarlo automáticamente. Consulte la página oficial con una cuenta elegible."</string>
+  <string name="ui_73a19a5a7302" formatted="false">"El formato de reproducción de la fuente no se puede abrir en esta versión. Prueba la página oficial."</string>
+  <string name="ui_716b4ccd7570" formatted="false">"El bloqueo permanece fijo y Más siempre está en el extremo derecho. Elija otros atajos aquí."</string>
+  <string name="ui_ba48ceb5abd8" formatted="false">"¿Quién puede verlo?"</string>
+  <string name="ui_d8dd0d08f17d" formatted="false">"No se encontraron líneas de transcripción"</string>
+  <string name="ui_50d7e64c659b" formatted="false">"El contenido protegido no se puede descargar."</string>
+  <string name="ui_d765287345d5" formatted="false">"Configuración y conexión de cuenta"</string>
+  <string name="ui_5e1208cfa78c" formatted="false">"Biblioteca y cuenta"</string>
+  <string name="ui_befba6c4540a" formatted="false">"Tu biblioteca"</string>
+  <string name="ui_b67215286211" formatted="false">"Importa o exporta tu biblioteca"</string>
+  <string name="ui_adb164c7d4ec" formatted="false">"Mostrar mini reproductor"</string>
+  <string name="ui_b277684431e4" formatted="false">"rojo"</string>
+  <string name="ui_ff6cc9577155" formatted="false">"Editar atajos"</string>
+  <string name="ui_5541b91e3633" formatted="false">"Tus atajos"</string>
+  <string name="ui_9d2e20af9e76" formatted="false">"Eliminar acceso directo"</string>
+  <string name="ui_85b010ccd37b" formatted="false">"Lista de reproducción eliminada de tu cuenta de YouTube."</string>
+  <string name="ui_48d9bb0b14be" formatted="false">"Nombre de la lista de reproducción"</string>
+  <string name="ui_c045e3e4f608" formatted="false">"El nombre de la lista de reproducción es obligatorio."</string>
+  <string name="ui_35412f4b9a28" formatted="false">"La lista de reproducción está vacía"</string>
+  <string name="ui_9536e8822667" formatted="false">"Lista de reproducción no encontrada."</string>
+  <string name="ui_66ffab382e3e" formatted="false">"La lista de reproducción está llena."</string>
+  <string name="ui_2a3d75a99663" formatted="false">"No listado"</string>
+  <string name="ui_38ceee66b899" formatted="false">"No se pudo actualizar la lista de reproducción. Asegúrate de poder editarlo."</string>
+  <string name="ui_ca2b7c8231e6" formatted="false">"La lista de reproducción aún no está lista. Rever."</string>
+  <string name="ui_c2b8b38f841d" formatted="false">"Lista de reproducción creada en tu cuenta."</string>
+  <string name="ui_21d550f13195" formatted="false">"Agregando lista de reproducción a la cola de descarga..."</string>
+  <string name="ui_356cdef10613" formatted="false">"Conecte su cuenta para listas de reproducción."</string>
+  <string name="ui_99e031714fa9" formatted="false">"Agregar acceso directo a la lista de reproducción"</string>
+  <string name="ui_a547d722e04b" formatted="false">"Crear lista de reproducción"</string>
+  <string name="ui_32c922d4b06b" formatted="false">"No se pudo crear la lista de reproducción."</string>
+  <string name="ui_d1c9d759ab9f" formatted="false">"Lista de reproducción creada, pero no se pudo guardar su orden."</string>
+  <string name="ui_ea40fccc3f78" formatted="false">"Se repite la página de la lista de reproducción. Actualiza la lista de reproducción e inténtalo de nuevo."</string>
+  <string name="ui_563766b8deed" formatted="false">"¿Eliminar lista de reproducción?"</string>
+  <string name="ui_8f6c77c7d8cb" formatted="false">"La lista de reproducción es demasiado grande para una sola operación. Descarga listas de reproducción más pequeñas."</string>
+  <string name="ui_9290d28fd5a9" formatted="false">"No se pudo cargar la lista de reproducción. Intentar otra vez."</string>
+  <string name="ui_83c94c38c22d" formatted="false">"La lista de reproducción no se cargó a tiempo. Rever."</string>
+  <string name="ui_c3010f766199" formatted="false">"Eliminar de la lista de reproducción"</string>
+  <string name="ui_df19de30a5ee" formatted="false">"Cargando listas de reproducción…"</string>
+  <string name="ui_70efc26144cd" formatted="false">"Editar listas de reproducción"</string>
+  <string name="ui_6de133b1eb28" formatted="false">"Tus listas de reproducción y vídeos guardados se conservan."</string>
+  <string name="ui_5c52ee3fc6f7" formatted="false">"Tus listas de reproducción se están cargando..."</string>
+  <string name="ui_38e996f0ecfa" formatted="false">"Nombra tu lista de reproducción"</string>
+  <string name="ui_b366ba147cb6" formatted="false">"Agregar a la lista de reproducción"</string>
+  <string name="ui_2bee546fbc9c" formatted="false">"Agregado a la lista de reproducción"</string>
+  <string name="ui_0fff153ad2a7" formatted="false">"Descargar lista de reproducción como MP3"</string>
+  <string name="ui_e26cd7235753" formatted="false">"Descargar lista de reproducción"</string>
+  <string name="ui_91ef0e5ba376" formatted="false">"Crear lista de reproducción"</string>
+  <string name="ui_cc17b507a590" formatted="false">"Eliminar lista de reproducción"</string>
+  <string name="ui_9586d96a8187" formatted="false">"Cambiar nombre de lista de reproducción"</string>
+  <string name="ui_3a45eca928ae" formatted="false">"Convertir MP3"</string>
+  <string name="ui_a58ec76786b1" formatted="false">"No se encontró ninguna transmisión de audio adecuada para MP3."</string>
+  <string name="ui_8b945f777d90" formatted="false">"No se encontró audio AAC compatible para MP3."</string>
+  <string name="ui_41a2b5d607ab" formatted="false">"MP3 sólo admite audio mono o estéreo."</string>
+  <string name="ui_2bad484589ec" formatted="false">"No se pudo verificar la salida MP3."</string>
+  <string name="ui_9e7222b6945a" formatted="false">"Las dimensiones de vídeo MP4 no son compatibles."</string>
+  <string name="ui_5e338fd095be" formatted="false">"El archivo multimedia está incompleto."</string>
+  <string name="ui_618934a12567" formatted="false">"El archivo multimedia no finalizó."</string>
+  <string name="ui_1b59cca33790" formatted="false">"Faltan datos multimedia."</string>
+  <string name="ui_4b2f6e8ce504" formatted="false">"El servidor de medios devolvió un rango de archivos no válido."</string>
+  <string name="ui_2d9747aeeb02" formatted="false">"La sincronización de los medios no es compatible."</string>
+  <string name="ui_a79b44477525" formatted="false">"La muestra de medios es demasiado grande."</string>
+  <string name="ui_7083b5c51325" formatted="false">"Conecte una cuenta en línea para enviar mensajes."</string>
+  <string name="ui_963e9a514480" formatted="false">"Mensaje rechazado. Esta transmisión puede requerir una suscripción, membresía o verificación de cuenta. Su borrador se conserva."</string>
+  <string name="ui_092bd91bdfc9" formatted="false">"Conectar una cuenta para escribir mensajes"</string>
+  <string name="ui_12a9c6438eb8" formatted="false">"No se pudo confirmar el envío. Revisa el chat antes de volver a enviar."</string>
+  <string name="ui_54e97aa63599" formatted="false">"Combinado con su biblioteca existente."</string>
+  <string name="ui_867b291d28c3" formatted="false">"musica"</string>
+  <string name="ui_73187581c335" formatted="false">"buscar musica"</string>
+  <string name="ui_b557fd1b5229" formatted="false">"No se encontró música"</string>
+  <string name="ui_2a4159dd5a94" formatted="false">"No se pudieron obtener recomendaciones musicales."</string>
+  <string name="ui_0d46943f77f5" formatted="false">"Las recomendaciones de música no están disponibles en este momento."</string>
+  <string name="ui_45e118d0563e" formatted="false">"normales"</string>
+  <string name="ui_73bf96ece092" formatted="false">"Automático"</string>
+  <string name="ui_8829919ba2e9" formatted="false">"Reproducción automática"</string>
+  <string name="ui_8f62f543ca54" formatted="false">"Reproducción automática"</string>
+  <string name="ui_04a02d1e9541" formatted="false">"Sesión eliminada de este dispositivo. No se pudo verificar la autorización remota."</string>
+  <string name="ui_e8d68c76c825" formatted="false">"Sesión eliminada de este dispositivo. La autorización remota no se pudo revocar."</string>
+  <string name="ui_0d65cf909d86" formatted="false">"Reproducir o pausar"</string>
+  <string name="ui_257255282842" formatted="false">"No se pudo actualizar la secuencia de reproducción."</string>
+  <string name="ui_b3a17664aab9" formatted="false">"Configuración de reproducción"</string>
+  <string name="ui_6249d908a81b" formatted="false">"Cerrar la configuración de reproducción"</string>
+  <string name="ui_167b5efe07b2" formatted="false">"Velocidad de reproducción"</string>
+  <string name="ui_ca961d39e1fc" formatted="false">"Estadísticas de reproducción"</string>
+  <string name="ui_8ff62408759c" formatted="false">"No se pudo aplicar el comando de reproducción."</string>
+  <string name="ui_a7f88b4a386d" formatted="false">"Posición de reproducción"</string>
+  <string name="ui_872c1fda9c39" formatted="false">"Listas de reproducción"</string>
+  <string name="ui_16cf970540a4" formatted="false">"Lista de reproducción"</string>
+  <string name="ui_f42ee0b2d3eb" formatted="false">"Guardar en lista de reproducción"</string>
+  <string name="ui_4f1a207de0e6" formatted="false">"Cola de reproducción"</string>
+  <string name="ui_454afdaf61ec" formatted="false">"La reproducción falló. Vuelve a intentarlo o elige otro vídeo."</string>
+  <string name="ui_8fc7c197ec70" formatted="false">"Esperando datos de reproducción..."</string>
+  <string name="ui_20861cc8eb56" formatted="false">"Detener la reproducción"</string>
+  <string name="ui_ee0dc8144db8" formatted="false">"Seguir la reproducción"</string>
+  <string name="ui_ae1d0c7f49d2" formatted="false">"Conexión del jugador cerrada. Intentar otra vez."</string>
+  <string name="ui_1f47bd2dad2f" formatted="false">"Atajos de jugador"</string>
+  <string name="ui_38770a5287ed" formatted="false">"Elige los botones encima del reproductor."</string>
+  <string name="ui_28e4aa701d69" formatted="false">"Brillo"</string>
+  <string name="ui_474eee76d12b" formatted="false">"Compartir"</string>
+  <string name="ui_669fe25a324e" formatted="false">"Perfil"</string>
+  <string name="ui_fd00bf3fb970" formatted="false">"Se eliminarán tu nombre de perfil y tu foto. Se conservan su biblioteca local y sus descargas."</string>
+  <string name="ui_aec14b6b4eb6" formatted="false">"Foto de perfil"</string>
+  <string name="ui_1a47704ede7e" formatted="false">"No se pudo guardar el perfil. Rever."</string>
+  <string name="ui_76fbbbcd298e" formatted="false">"Crear perfil"</string>
+  <string name="ui_86a53cdf02de" formatted="false">"No se pudo eliminar el perfil. Rever."</string>
+  <string name="ui_5223c8b39270" formatted="false">"Conexión de perfil y cuenta"</string>
+  <string name="ui_ce55a8772e87" formatted="false">"Perfil, me gusta, seguimientos, listas de reproducción y progreso de reproducción"</string>
+  <string name="ui_f22314af2726" formatted="false">"Editar perfil"</string>
+  <string name="ui_e8c33abad269" formatted="false">"Edita tu perfil"</string>
+  <string name="ui_872202f0a19a" formatted="false">"Uso de RAM y conexión de descarga"</string>
+  <string name="ui_0b6b93259724" formatted="false">"Borrar caché de RAM"</string>
+  <string name="ui_38cf38d18959" formatted="false">"ReVanced microG no se encontró en este perfil de Android. Instala la versión oficial y regresa a WeTube."</string>
+  <string name="ui_b36ac55de374" formatted="false">"rueda de color"</string>
+  <string name="ui_946207e1b667" formatted="false">"Pagina de descarga oficial"</string>
+  <string name="ui_78408d175dbb" formatted="false">"Abrir página oficial"</string>
+  <string name="ui_b42274960c4b" formatted="false">"Elige tu nombre y foto."</string>
+  <string name="ui_e436489db9f8" formatted="false">"amarillo"</string>
+  <string name="ui_28d6dded5305" formatted="false">"moverse a la derecha"</string>
+  <string name="ui_3b08901dbe63" formatted="false">"El servicio requiere verificación. Vuelve a intentarlo más tarde."</string>
+  <string name="ui_e8bff35eaed7" formatted="false">"Audio"</string>
+  <string name="ui_56d3f128304b" formatted="false">"No se pudo convertir audio a MP3."</string>
+  <string name="ui_95f329cf338d" formatted="false">"Convertir audio a MP3"</string>
+  <string name="ui_4c67e22f8466" formatted="false">"Idioma de audio"</string>
+  <string name="ui_e7ef51b04899" formatted="false">"El decodificador de audio no proporcionaba PCM compatible."</string>
+  <string name="ui_470e3807fd75" formatted="false">"Se agotó el tiempo de decodificación de audio."</string>
+  <string name="ui_892ab04add64" formatted="false">"Preferencias de audio, apariencia y reproducción"</string>
+  <string name="ui_a216f6d425c4" formatted="false">"Buscar por voz"</string>
+  <string name="ui_eb5c10edf622" formatted="false">"Búsqueda por voz"</string>
+  <string name="ui_680e1c6a55b2" formatted="false">"incluir audio"</string>
+  <string name="ui_79014e85d791" formatted="false">"Vista previa de vídeo silencioso"</string>
+  <string name="ui_71959a403083" formatted="false">"Color del botón seleccionado"</string>
+  <string name="ui_d528ff133ae4" formatted="false">"Vista previa del botón seleccionado"</string>
+  <string name="ui_e78bea5f895c" formatted="false">"No se encontraron pantalones cortos"</string>
+  <string name="ui_98ccbd1b4582" formatted="false">"No se pudo confirmar la eliminación. Actualizar para comprobar; solo puedes eliminar tus propias listas de reproducción."</string>
+  <string name="ui_b41414cd41b2" formatted="false">"Preparando charla…"</string>
+  <string name="ui_bcf99b3b1808" formatted="false">"No se pudo iniciar el chat. Intentar otra vez."</string>
+  <string name="ui_7b67cae11d25" formatted="false">"No se pudo actualizar el chat. Verifique su conexión a Internet."</string>
+  <string name="ui_8043a5ca61b6" formatted="false">"Reconectar el chat"</string>
+  <string name="ui_3b653c60bac9" formatted="false">"Mover a la izquierda"</string>
+  <string name="ui_4e654c0c34d1" formatted="false">"Siguiente vídeo"</string>
+  <string name="ui_79546ae30738" formatted="false">"Cuenta regresiva del próximo vídeo"</string>
+  <string name="ui_cdf964e758d0" formatted="false">"No se encontraron resultados"</string>
+  <string name="ui_8d939634449b" formatted="false">"Solo se envían prefijos hash de vídeo a SponsorBlock. La reproducción continúa normalmente si no se encuentran segmentos."</string>
+  <string name="ui_e1dcca94456c" formatted="false">"El servidor no devolvió ningún archivo MP4 compatible."</string>
+  <string name="ui_84795cd6d935" formatted="false">"El servidor no admite rangos de archivos paralelos."</string>
+  <string name="ui_3ee7a710f9d7" formatted="false">"Duración / clasificación"</string>
+  <string name="ui_f32ae8114b19" formatted="false">"Duración: la más corta primero"</string>
+  <string name="ui_6603a0f24f52" formatted="false">"Arrastrar · Pellizcar para hacer zoom"</string>
+  <string name="ui_8fb7f0b25ed6" formatted="false">"Reiniciar"</string>
+  <string name="ui_cf53d6531579" formatted="false">"Fija aquí tus listas de reproducción reproducidas con frecuencia."</string>
+  <string name="ui_e667b7ab0cd6" formatted="false">"En cola"</string>
+  <string name="ui_bc5a0322436b" formatted="false">"Bajar en la cola"</string>
+  <string name="ui_e64a76928040" formatted="false">"Subir en la cola"</string>
+  <string name="ui_2b7ce7ba4788" formatted="false">"No se pudo abrir el siguiente video. Rever."</string>
+  <string name="ui_ab50de14a03e" formatted="false">"A continuación"</string>
+  <string name="ui_727667589e76" formatted="false">"Quitar de la cola"</string>
+  <string name="ui_7f1ffd97be9e" formatted="false">"El pedido debe contener cada vídeo exactamente una vez."</string>
+  <string name="ui_bad5683602eb" formatted="false">"Orden de bloqueo"</string>
+  <string name="ui_8d502ed72e38" formatted="false">"Encajar"</string>
+  <string name="ui_a7e98d086b6c" formatted="false">"Nuevo vídeo de un canal seguido"</string>
+  <string name="ui_68145722534f" formatted="false">"Permitir notificaciones de nuevos videos de los canales seguidos."</string>
+  <string name="ui_fb60947a0870" formatted="false">"Consulta tus canales seguidos"</string>
+  <string name="ui_75e4f1ced61d" formatted="false">"Aquí aparecen nuevos vídeos de los canales seguidos."</string>
+  <string name="ui_462db94dd2b6" formatted="false">"Actualizar sigue ahora"</string>
+  <string name="ui_5c1fca99cfda" formatted="false">"Salir de pantalla completa"</string>
+  <string name="ui_4907da92ebb5" formatted="false">"No se pudo verificar el archivo completo de video y audio."</string>
+  <string name="ui_fa59e8d4f6e2" formatted="false">"Los videos completos se eliminan automáticamente de esta lista de reproducción."</string>
+  <string name="ui_ae447a40bd72" formatted="false">"No se pudo abrir el navegador."</string>
+  <string name="ui_167b44773418" formatted="false">"Tema, colores y diseño de botones."</string>
+  <string name="ui_1b39cdb57714" formatted="false">"No se pudo cargar la transcripción."</string>
+  <string name="ui_b6ed01bfe63d" formatted="false">"Mostrar transcripción"</string>
+  <string name="ui_439f1e672573" formatted="false">"Todas las suscripciones"</string>
+  <string name="ui_8e6f59514b39" formatted="false">"Todas las notificaciones"</string>
+  <string name="ui_97c00a654d04" formatted="false">"Reanudar todas las descargas"</string>
+  <string name="ui_f275477f71bc" formatted="false">"Pausar todas las descargas"</string>
+  <string name="ui_6edd167fea20" formatted="false">"Cualquier duración"</string>
+  <string name="ui_7e07d1c309d0" formatted="false">"Cola entera"</string>
+  <string name="ui_8daf748e7123" formatted="false">"Todos"</string>
+  <string name="ui_ad97ef4b1143" formatted="false">"musica turca"</string>
+  <string name="ui_eaba0850c049" formatted="false">"Acerca de"</string>
+  <string name="ui_7dd1783b2e50" formatted="false">"Temporizador de sueño"</string>
+  <string name="ui_d6c79520c9fa" formatted="false">"Predeterminado"</string>
+  <string name="ui_e4f736ad32ce" formatted="false">"Restaurar valor predeterminado"</string>
+  <string name="ui_03e3511cf822" formatted="false">"Restaurar valores predeterminados"</string>
+  <string name="ui_14d2482077ea" formatted="false">"Cancelar"</string>
+  <string name="ui_0e08bcb6209f" formatted="false">"El permiso de cuenta no cubre esta operación."</string>
+  <string name="ui_bc17c1f0179a" formatted="false">"Vídeo"</string>
+  <string name="ui_3c63a43f95b6" formatted="false">"Transferencia de vídeo y audio."</string>
+  <string name="ui_609c4f5916f2" formatted="false">"No se pudo abrir el video"</string>
+  <string name="ui_b6b21ab5470d" formatted="false">"Enlace de vídeo"</string>
+  <string name="ui_3e0f4d891b6e" formatted="false">"No se pudo conectar al video. Intentar otra vez."</string>
+  <string name="ui_e624a35b38d0" formatted="false">"No se pudo actualizar el enlace del video. Rever."</string>
+  <string name="ui_d6ec65d099b1" formatted="false">"Vídeo como"</string>
+  <string name="ui_a8ed70833bc4" formatted="false">"No se pudieron leer los detalles del video"</string>
+  <string name="ui_5de88ccc95fb" formatted="false">"No se pudo leer la información del video. Es posible que el formato fuente haya cambiado; Es posible que sea necesario actualizar el extractor."</string>
+  <string name="ui_6303046cfdb6" formatted="false">"No se encontró información del vídeo."</string>
+  <string name="ui_3a76af38fa4e" formatted="false">"Cuando termina el video"</string>
+  <string name="ui_cfeba36f9a30" formatted="false">"Continúe con un vídeo relacionado cuando finalice la reproducción."</string>
+  <string name="ui_1eae19f07508" formatted="false">"Vídeo no encontrado."</string>
+  <string name="ui_25ba8db77230" formatted="false">"Vídeo eliminado de la lista de reproducción de tu cuenta."</string>
+  <string name="ui_57790b071e20" formatted="false">"Vídeo añadido a la lista de reproducción de tu cuenta."</string>
+  <string name="ui_305ebd3e6392" formatted="false">"El vídeo puede ser eliminado, privado o no disponible en esta sesión."</string>
+  <string name="ui_f11a64653f2c" formatted="false">"Calidad de vídeo"</string>
+  <string name="ui_156084410e4f" formatted="false">"Guardando vídeo"</string>
+  <string name="ui_aaf2b53f22bc" formatted="false">"No se encontró ningún registro de vídeo."</string>
+  <string name="ui_f7b39830b592" formatted="false">"Vídeo no encontrado en la lista de reproducción. Actualiza y vuelve a intentarlo."</string>
+  <string name="ui_291128c1c584" formatted="false">"Utilice Ver más tarde en el menú de vídeo."</string>
+  <string name="ui_d1ce5b0dd71b" formatted="false">"Guarde videos compatibles sin conexión desde el menú de videos."</string>
+  <string name="ui_5165a3a064e6" formatted="false">"Elige vídeo"</string>
+  <string name="ui_35fd9dc7cafe" formatted="false">"Opciones de vídeo"</string>
+  <string name="ui_008d555ece45" formatted="false">"Transferencia de vídeo"</string>
+  <string name="ui_914e4b6b4540" formatted="false">"Fusionando vídeo y audio"</string>
+  <string name="ui_4a6c55a59b7a" formatted="false">"Faltan datos de vídeo o audio."</string>
+  <string name="ui_1eaf77de68d5" formatted="false">"Cargando vídeo"</string>
+  <string name="ui_a98b94fbbf9f" formatted="false">"Vídeo oculto de recomendaciones."</string>
+  <string name="ui_a87c5ddf5ae6" formatted="false">"Encuentra vídeos, canales o listas de reproducción."</string>
+  <string name="ui_731ba6082eaa" formatted="false">"Los vídeos permanecerán en tu historial."</string>
+  <string name="ui_5aa74579f4d3" formatted="false">"Cargando vídeos"</string>
+  <string name="ui_47fccf299d4a" formatted="false">"compartir vídeo"</string>
+  <string name="ui_ddc403a76ecf" formatted="false">"descargar wetube"</string>
+  <string name="ui_198b73dca92e" formatted="false">"Solo se admiten enlaces HTTPS de YouTube."</string>
+  <string name="ui_3b07684a9c63" formatted="false">"Descarga solo a través de Wi-Fi"</string>
+  <string name="ui_ea444c82d3d9" formatted="false">"Sólo las personas con el enlace podrán verlo."</string>
+  <string name="ui_6862069aade6" formatted="false">"Respuesta enviada."</string>
+  <string name="ui_154946555e24" formatted="false">"Responder"</string>
+  <string name="ui_efa9d6076178" formatted="false">"Respuestas"</string>
+  <string name="ui_dd29a980cacb" formatted="false">"Cancelar respuesta"</string>
+  <string name="ui_85e49e2ffac1" formatted="false">"Esta transmisión ha terminado. Puedes utilizar comentarios de vídeo en su lugar."</string>
+  <string name="ui_1d089d0dd437" formatted="false">"Color del texto"</string>
+  <string name="ui_47bc88d3ef6d" formatted="false">"fuente"</string>
+  <string name="ui_a3dea6d6fdb2" formatted="false">"Vídeo con restricción de edad (18+)"</string>
+  <string name="ui_4de88c0808c7" formatted="false">"Copia de seguridad exportada"</string>
+  <string name="ui_909593f6908b" formatted="false">"Copia de seguridad importada"</string>
+  <string name="ui_1cde9eaa3562" formatted="false">"La copia de seguridad es demasiado grande."</string>
+  <string name="ui_2e2cee9dbee3" formatted="false">"Foto de perfil no válida en la copia de seguridad."</string>
+  <string name="ui_941a0f2dd9e1" formatted="false">"La foto de perfil en la copia de seguridad es demasiado grande."</string>
+  <string name="ui_7a0032c4bb76" formatted="false">"Nombre de perfil no válido en la copia de seguridad."</string>
+  <string name="ui_1051addaca83" formatted="false">"Importar copia de seguridad"</string>
+  <string name="ui_74112cd34c88" formatted="false">"Nueva lista de reproducción"</string>
+  <string name="ui_ced0a0713fc7" formatted="false">"Crear nueva lista de reproducción"</string>
+  <string name="ui_38200c57c7f9" formatted="false">"Nueva lista de reproducción"</string>
+  <string name="ui_01d801a96aaf" formatted="false">"Nuevas notificaciones de vídeo"</string>
+  <string name="ui_ddc7a2260e85" formatted="false">"Nuevos vídeos"</string>
+  <string name="ui_641025d87062" formatted="false">"Los videos nuevos y el progreso de la reproducción no se guardarán en el historial."</string>
+  <string name="ui_3a01db22088e" formatted="false">"Nuevos vídeos · Silencio"</string>
+  <string name="ui_ea62ecf072a8" formatted="false">"Recibe notificaciones sobre nuevos videos."</string>
+  <string name="ui_0efbde1da005" formatted="false">"Nuevo perfil sin conexión"</string>
+  <string name="ui_274b8d358776" formatted="false">"Actualizar para nuevas recomendaciones"</string>
+  <string name="ui_b1e46a03d9db" formatted="false">"Cambiar nombre"</string>
+  <string name="ui_fc1374ee8bc4" formatted="false">"Reabrir"</string>
+  <string name="ui_d9637448ce4d" formatted="false">"Reconectando"</string>
+  <string name="ui_d96318a53b01" formatted="false">"Vuelva a intentarlo o verifique los detalles."</string>
+  <string name="ui_fcaa0c2d547b" formatted="false">"La autorización expiró. Vuelva a conectar su cuenta."</string>
+  <string name="ui_8b21daebf1ca" formatted="false">"Verde"</string>
+  <string name="ui_e79f8781b230" formatted="false">"No se encontraron comentarios"</string>
+  <string name="ui_f9caa866d7f2" formatted="false">"Comentario enviado."</string>
+  <string name="ui_e92b89252a2a" formatted="false">"Renovar el permiso de la cuenta para comentar"</string>
+  <string name="ui_87104e456c7e" formatted="false">"Conecta una cuenta para comentar"</string>
+  <string name="ui_0edfb9e14730" formatted="false">"Volver a los comentarios"</string>
+  <string name="ui_524b9438c944" formatted="false">"Enviar comentario"</string>
+  <string name="ui_d305fcb0fa99" formatted="false">"Las suscripciones de YouTube están vacías o son inaccesibles en esta sesión."</string>
+  <string name="ui_4bb14b747d7e" formatted="false">"No se pudieron cargar las suscripciones de YouTube."</string>
+  <string name="ui_6e18b0b71dc8" formatted="false">"YouTube rechazó esta operación de cuenta."</string>
+  <string name="ui_c49efa72e340" formatted="false">"Se cargarán tu historial y tus suscripciones de YouTube. ¿Reiniciar WeTube?"</string>
+  <string name="ui_00a35916b5b8" formatted="false">"cuenta de youtube"</string>
+  <string name="ui_5698f0aa3d3b" formatted="false">"Los datos de su cuenta de YouTube no se eliminan. Su perfil local y sus descargas se conservan."</string>
+  <string name="ui_98ed775bf982" formatted="false">"Conecta tu cuenta de YouTube"</string>
+  <string name="ui_05564b4b4d34" formatted="false">"El historial de YouTube está vacío o es inaccesible en esta sesión."</string>
+  <string name="ui_36c2767b75a6" formatted="false">"No se pudo cargar el historial de reproducciones de YouTube."</string>
+  <string name="ui_e979daa86a4c" formatted="false">"YouTube no proporcionó una URL de seguimiento de reproducciones."</string>
+  <string name="ui_5dee9d224f99" formatted="false">"YouTube no confirmó esta operación de guardado."</string>
+  <string name="ui_d36de83b4f31" formatted="false">"Tu biblioteca de YouTube"</string>
+  <string name="ui_9a7a923cfa36" formatted="false">"YouTube no confirmó la creación de la lista de reproducción. Actualiza tu cuenta para comprobarlo."</string>
+  <string name="ui_770dc1037320" formatted="false">"YouTube no confirmó la adición. Consulta la lista de reproducción en tu cuenta."</string>
+  <string name="ui_59e47510761c" formatted="false">"Subir"</string>
+  <string name="ui_92f7b859ad67" formatted="false">"Solo resultados cargados"</string>
+  <string name="ui_1c91ec8fd045" formatted="false">"conexión"</string>
+  <string name="ui_f5d205c1dce6" formatted="false">"no encontrado"</string>
+  <string name="ui_599864895ff0" formatted="false">"discapacitado"</string>
+  <string name="ui_51dcc6423914" formatted="false">"no habilitado"</string>
+  <string name="ui_c02537e8ab29" formatted="false">"no visible"</string>
+  <string name="ui_852eb744f320" formatted="false">"no listo"</string>
+  <string name="ui_39b96b488ade" formatted="false">"no se pudo instalar"</string>
+  <string name="ui_3d720beb81b0" formatted="false">"Abrir configuración de microG"</string>
+  <string name="ui_72761bf31070" formatted="false">"conexión microG"</string>
+  <string name="ui_eac0383206c4" formatted="false">"Conexión y configuración microG"</string>
+  <string name="ui_8cd83d947184" formatted="false">"Comprueba tu conexión microG"</string>
+  <string name="ui_815af108a5e4" formatted="false">"Consulta las notificaciones de microG; Es posible que se requiera verificación adicional."</string>
+  <string name="ui_f76e48b690b8" formatted="false">"microG está deshabilitado. Habilítelo en la configuración de la aplicación de Android y verifique nuevamente."</string>
+  <string name="ui_a70d8cabeeb3" formatted="false">"Su cuenta microG necesita verificación. Complétalo en microG."</string>
+  <string name="ui_1063903f04ae" formatted="false">"El servicio de cuenta microG no está listo. Verifique las opciones de conexión."</string>
+  <string name="ui_efba7e8e11b2" formatted="false">"microG no puede enviar respuestas a comentarios."</string>
+  <string name="ui_05fdde7c0e71" formatted="false">"Agrega tu cuenta en microG, regresa a WeTube y verifica la configuración nuevamente."</string>
+  <string name="ui_6b016d17e9f7" formatted="false">"microG está instalado pero su servicio de cuenta no es visible. Abra microG, busque actualizaciones y reinicie su teléfono si es necesario."</string>
+  <string name="ui_b0efd52df6ca" formatted="false">"Busque una versión microG actualizada compatible con WeTube."</string>
+  <string name="ui_a56baf70e878" formatted="false">"Abre microG y comprueba que la cuenta esté lista y sin verificación pendiente."</string>
+  <string name="ui_ec539b177537" formatted="false">"acción de perfil"</string>
+  <string name="ui_77a7894a268f" formatted="false">"no termino"</string>
+  <string name="ui_c910c2ec7fc4" formatted="false">"no se pudo completar"</string>
+  <string name="ui_ce635f602341" formatted="false">"no completado"</string>
+  <string name="ui_1c3994004174" formatted="false">"no pude terminar"</string>
+  <string name="ui_945da7b75d6f" formatted="false">"inalcanzable"</string>
+  <string name="ui_ab8311d370f5" formatted="false">"registro de aplicación"</string>
+  <string name="ui_0e7ffd1a7ca9" formatted="false">"identidad de la aplicación"</string>
+  <string name="ui_2b8dd8d216cb" formatted="false">"respuesta"</string>
+  <string name="ui_33da1aaf91c4" formatted="false">"no se pudo cargar"</string>
+  <string name="ui_1b237bb3a964" formatted="false">"tiempo de espera"</string>
+  <string name="ui_e5af6811a64e" formatted="false">"Se eliminará la copia local sin conexión."</string>
+  <string name="ui_8d5c8b91fad1" formatted="false">"Tus listas de reproducción"</string>
+  <string name="ui_cf6cb23c8c18" formatted="false">"Sin conexión"</string>
+  <string name="ui_1168a74b78b2" formatted="false">"Archivo sin conexión"</string>
+  <string name="ui_7029841baf30" formatted="false">"El archivo sin conexión no se encontró en la carpeta de descargas de la aplicación."</string>
+  <string name="ui_29a6290cbbb6" formatted="false">"Juega sin conexión"</string>
+  <string name="ui_531b28d9d88a" formatted="false">"¿Eliminar perfil sin conexión?"</string>
+  <string name="ui_d61f17a6fbff" formatted="false">"Eliminar perfil sin conexión"</string>
+  <string name="ui_cb0df19f4e4f" formatted="false">"Vídeo sin conexión no encontrado."</string>
+  <string name="ui_06c59df07e09" formatted="false">"Toca dos veces para buscar"</string>
+  <string name="ui_eeee6fe9bd5f" formatted="false">"Demasiadas redirecciones."</string>
+  <string name="ui_ba2c2eaaf36b" formatted="false">"Las descargas esperan en conexiones móviles medidas."</string>
+  <string name="ui_cbdd13a92f3a" formatted="false">"Anterior"</string>
+  <string name="ui_d24654414297" formatted="false">"Vídeo anterior"</string>
+  <string name="ui_226acb583ad6" formatted="false">"pasar al frente"</string>
+  <string name="ui_ce40287d572a" formatted="false">"¿Restablecer preferencias de recomendación?"</string>
+  <string name="ui_6a412a12a51d" formatted="false">"Restablecer preferencias de recomendación"</string>
+  <string name="ui_d992e40237c1" formatted="false">"Recomendado · toca para cambiar"</string>
+  <string name="ui_3ca5bbd5e898" formatted="false">"Recomendado"</string>
+  <string name="ui_d235cb2047b6" formatted="false">"No se pudieron actualizar las recomendaciones."</string>
+  <string name="ui_17a92e342c15" formatted="false">"Construyamos tus recomendaciones"</string>
+  <string name="ui_4aaa9f3d328d" formatted="false">"Privado"</string>
+  <string name="ui_7f900525af36" formatted="false">"Paleta de colores personalizada"</string>
+  <string name="ui_af3acc8066b3" formatted="false">"Crea una paleta de colores personalizada"</string>
+  <string name="ui_7ad6df38b8f1" formatted="false">"Se requiere membresía o compra"</string>
+  <string name="ui_37998e523d05" formatted="false">"Las próximas ilustraciones se almacenan en caché en la RAM. El sistema puede liberar memoria cuando sea necesario."</string>
+  <string name="ui_70c79ed9e48f" formatted="false">"Descargar"</string>
+  <string name="ui_f9c5262f71da" formatted="false">"Descargado"</string>
+  <string name="ui_10e8d35e0d0d" formatted="false">"No se encontraron subtítulos descargables."</string>
+  <string name="ui_bef4e5dee9c5" formatted="false">"No se pudo leer el archivo descargado"</string>
+  <string name="ui_8982373cf47b" formatted="false">"Archivos descargados: %.1f MB"</string>
+  <string name="ui_aedef1a1961a" formatted="false">"Descargas"</string>
+  <string name="ui_205e281d5163" formatted="false">"Descargando"</string>
+  <string name="ui_147ff86fb6b7" formatted="false">"No se pudo actualizar la conexión de descarga. Reanudar de nuevo."</string>
+  <string name="ui_03ff63c5d6be" formatted="false">"No se pudo iniciar la descarga. Rever."</string>
+  <string name="ui_c835f74ab64d" formatted="false">"El tamaño de descarga no está disponible actualmente."</string>
+  <string name="ui_866b834048ca" formatted="false">"Descargar guardado en un archivo."</string>
+  <string name="ui_53d816895f5c" formatted="false">"Descarga detenida. Continuar desde donde lo dejó."</string>
+  <string name="ui_c04bcbd3612c" formatted="false">"Estado de descarga"</string>
+  <string name="ui_8f998eaa8630" formatted="false">"Preparando la descarga"</string>
+  <string name="ui_21a1b74bcd15" formatted="false">"La descarga aún no está completa."</string>
+  <string name="ui_aab571222f39" formatted="false">"No hay audio MP4/AAC disponible para descargar."</string>
+  <string name="ui_9c9d2b207644" formatted="false">"No hay ningún vídeo MP4 adecuado disponible para descargar."</string>
+  <string name="ui_95f6e0cb834b" formatted="false">"Descargue un formato multimedia interrumpido o no compatible. Reanudar de nuevo."</string>
+  <string name="ui_c6a9492da7d7" formatted="false">"No se pudo poner en cola la descarga. Rever."</string>
+  <string name="ui_60e57f5bc018" formatted="false">"Opciones de descarga"</string>
+  <string name="ui_ca24bd4987ac" formatted="false">"No se pudieron obtener las opciones de descarga."</string>
+  <string name="ui_ad912fd7a876" formatted="false">"Sin opciones de descarga"</string>
+  <string name="ui_b9877453125b" formatted="false">"¿Eliminar descarga?"</string>
+  <string name="ui_c2aad9627d26" formatted="false">"Descarga fallida"</string>
+  <string name="ui_c9e648f55f46" formatted="false">"No se pudieron guardar las preferencias de descarga."</string>
+  <string name="ui_46ba9f8ecad9" formatted="false">"Sin descargas"</string>
+  <string name="ui_f802a1378ecb" formatted="false">"Descargas"</string>
+  <string name="ui_8807a78242e9" formatted="false">"Eliminar descarga"</string>
+  <string name="ui_3b73f1327b60" formatted="false">"configuración de internet"</string>
+  <string name="ui_931f4d6f1ca5" formatted="false">"Sin conexión a Internet. Puedes ver videos descargados."</string>
+  <string name="ui_d76885613591" formatted="false">"Verifique su conexión a Internet y vuelva a intentarlo. Reinicie su teléfono si el servicio sigue sin estar disponible."</string>
+  <string name="ui_85e2d0874200" formatted="false">"Cancelar"</string>
+  <string name="ui_192abb051b7f" formatted="false">"Cancelar"</string>
+  <string name="ui_d2abd1ed8be7" formatted="false">"Nombre"</string>
+  <string name="ui_ce3c3fc19e0b" formatted="false">"Su nombre y foto se almacenan en este dispositivo."</string>
+  <string name="ui_3e565469ded1" formatted="false">"Los vídeos que ves aparecen aquí."</string>
+  <string name="ui_80decb5d7859" formatted="false">"Actividad de vigilancia informada; Aún no se ha confirmado su aparición en la historia de YouTube."</string>
+  <string name="ui_3542142f887c" formatted="false">"Ver historial"</string>
+  <string name="ui_36c377c75e4f" formatted="false">"Pausar el historial de reproducciones"</string>
+  <string name="ui_8b84f2935c29" formatted="false">"visto"</string>
+  <string name="ui_12f60adcb186" formatted="false">"No se pudo eliminar el video visto de Ver más tarde. Vuelve a intentarlo más tarde."</string>
+  <string name="ui_051d132e4dfd" formatted="false">"Encuentra algo para mirar"</string>
+  <string name="ui_e726272e3580" formatted="false">"Importar"</string>
+  <string name="ui_24dcb0f2a2ee" formatted="false">"El contenido no está disponible o se ha eliminado."</string>
+  <string name="ui_e62b497696ce" formatted="false">"El propietario restringió el acceso a cuentas específicas. Consulta la página oficial con una cuenta autorizada."</string>
+  <string name="ui_08b9bcb4260e" formatted="false">"El contenido no está disponible en este momento. Verifique su conexión y vuelva a intentarlo."</string>
+  <string name="ui_149f860ecd34" formatted="false">"Saltar segmentos de patrocinadores marcados."</string>
+  <string name="ui_43ae0014eb2b" formatted="false">"Saltar los segmentos de introducción y cierre marcados."</string>
+  <string name="ui_6707d3ba4b32" formatted="false">"La cola de operaciones está llena. Vuelve a intentarlo en breve."</string>
+  <string name="ui_6ff95d8bd976" formatted="false">"No se pudo completar la operación."</string>
+  <string name="ui_d969496955e4" formatted="false">"Buscar una canción o artista"</string>
+  <string name="ui_dc8e5d8dd06a" formatted="false">"Canciones"</string>
+  <string name="ui_1017e01c06ec" formatted="false">"No se admiten muestras de medios cifrados."</string>
+  <string name="ui_da360fb5f799" formatted="false">"No se admiten muestras de audio cifradas."</string>
+  <string name="ui_88cedbc53a9b" formatted="false">"Ahora no"</string>
+  <string name="ui_23da1ad49b1a" formatted="false">"Juega ahora"</string>
+  <string name="ui_7068865da538" formatted="false">"No se pudo actualizar en este momento. Mostrando contenido guardado."</string>
+  <string name="ui_d43fd6372d74" formatted="false">" · Acerca de %1$s min %2$s seg"</string>
+  <string name="ui_787308d213a0" formatted="false">"Suscripciones %1$s · Listas de reproducción %2$s"</string>
+  <string name="ui_7ebb2bbbc585" formatted="false">"Los subtítulos %1$s están listos para su uso sin conexión."</string>
+  <string name="ui_14604c0c6383" formatted="false">"Llevas minutos viendo Shorts de %1$s."</string>
+  <string name="ui_b450e5116fa7" formatted="false">"Vistas %1$s"</string>
+  <string name="ui_9118a0d38533" formatted="false">"Descargar %1$s"</string>
+  <string name="ui_455d569a6481" formatted="false">"Registros de vigilancia %1$s procesados."</string>
+  <string name="ui_ac61e7eb1c95" formatted="false">"La copia sin conexión de %1$s se eliminará de este dispositivo."</string>
+  <string name="ui_2ce5d0a4a2be" formatted="false">"Opciones de lista de reproducción %1$s"</string>
+  <string name="ui_ec8837b81a1e" formatted="false">"%1$s también se eliminará de su cuenta de YouTube. Sus vídeos se conservan."</string>
+  <string name="ui_ec0bf3ff59bb" formatted="false">"Ponga en cola las canciones de %2$s de %1$s como MP3. Se omiten los elementos completados y en cola."</string>
+  <string name="ui_661d3d099077" formatted="false">"Jugar %1$s"</string>
+  <string name="ui_335841045456" formatted="false">"%1$s segundos"</string>
+  <string name="ui_c3705539f753" formatted="false">"Opciones de %1$s"</string>
+  <string name="ui_48a15ac16353" formatted="false">"Sigue %1$s · Listas de reproducción %2$s"</string>
+  <string name="ui_376d655e6714" formatted="false">"Vídeos de %1$s"</string>
+  <string name="ui_527407acf521" formatted="false">"%1$s · Lista de reproducción"</string>
+  <string name="ui_ea3f7c1df0cf" formatted="false">"Canciones de %1$s en cola · %2$s omitidas"</string>
+  <string name="ui_a7edeb513502" formatted="false">"La opción de descarga %1$sp ya no está disponible."</string>
+  <string name="ui_c6343398a1dd" formatted="false">"%1$sp seleccionado · jugando %2$sp"</string>
+  <string name="ui_504b5f17ba68" formatted="false">"Suscripciones"</string>
+  <string name="ui_6f98bb3c701e" formatted="false">"Inicio"</string>
+  <string name="ui_b07bcee1b971" formatted="false">"Buscar"</string>
+  <string name="ui_872568a2c611" formatted="false">"Opacidad del fondo · %1$s%%"</string>
+  <string name="ui_e3258c515ad0" formatted="false">"Configuración"</string>
+  <string name="ui_ef68bc829cbc" formatted="false">"Notificaciones"</string>
+  <string name="ui_37859c3a549f" formatted="false">"EN VIVO"</string>
+  <string name="ui_3e1662fd9338" formatted="false">"En vivo · −%1$s"</string>
+  <string name="ui_8f887bef6ec4" formatted="false">"Volver a vivir · −%1$s"</string>
+  <string name="ui_acc8c9e36f29" formatted="false">"Detener"</string>
+  <string name="ui_350b4bab1e83" formatted="false">"GPL-3.0 • NewPipeExtractor • AndroidX Media3\nUusa datos de la comunidad SponsorBlock."</string>
+  <string name="ui_4928cfc92f64" formatted="false">"Atrás"</string>
+  <string name="ui_7db89ca4b8d2" formatted="false">"Privado"</string>
+  <string name="ui_493c80d6aebc" formatted="false">"Incógnito"</string>
+  <string name="ui_134dcfa0f5d8" formatted="false">"El servicio de cuentas rechazó la operación (%1$s)."</string>
+  <string name="ui_5ccfb11288bd" formatted="false">"canal"</string>
+  <string name="ui_9e6ecd59558f" formatted="false">"Cerrar"</string>
+  <string name="ui_b809440772a6" formatted="false">"Guardar"</string>
+  <string name="ui_ff0b311ffb0c" formatted="false">"Instalado · Cuenta visible: %1$s"</string>
+  <string name="ui_b03c096b09bd" formatted="false">"Listas de reproducción"</string>
+  <string name="ui_c9fa5f3320f9" formatted="false">"El servidor de medios rechazó la solicitud (%1$s)."</string>
+  <string name="ui_d13ec380628a" formatted="false">"Confirmar"</string>
+  <string name="ui_6025c18889fc" formatted="false">"Jugar"</string>
+  <string name="ui_f422ba85db54" formatted="false">"tu"</string>
+  <string name="ui_353ad5e3937a" formatted="false">"Eliminar"</string>
+  <string name="ui_1e13055a8cb7" formatted="false">"Siguiente vídeo · %1$s"</string>
+  <string name="ui_c92cc824ee72" formatted="false">"Bloque de patrocinadores"</string>
+  <string name="ui_43055fe9aa1c" formatted="false">"El servidor no admite la descarga (%1$s)."</string>
+  <string name="ui_617cee8607e1" formatted="false">"Pantalla completa"</string>
+  <string name="ui_f671b4a05a67" formatted="false">"Todas las suscripciones (canales %1$s)"</string>
+  <string name="ui_a0c92de7999c" formatted="false">"Responder a %1$s"</string>
+  <string name="ui_036888411415" formatted="false">"Mostrar respuestas (%1$s)"</string>
+  <string name="ui_7a86bc46275a" formatted="false">"Publicado: %1$s"</string>
+  <string name="ui_344453ee9ad1" formatted="false">"Tamaño del texto · %1$s"</string>
+  <string name="ui_255b90eda4ce" formatted="false">"Actualizar"</string>
+  <string name="ui_0360f900b2d8" formatted="false">"red"</string>
+  <string name="ui_6a24bfe3d373" formatted="false">"No se pudo sincronizar la actividad del reloj: %1$s"</string>
+  <string name="ui_9d6dda839dec" formatted="false">"Ver progreso: %1$s por ciento"</string>
+  <string name="ui_a53468ed64a8" formatted="false">"Reproduciendo ahora · %1$s"</string>
+  <string name="ui_246ef60891a0" formatted="false">"Juegos"</string>
+  <string name="ui_e194b235675d" formatted="false">"Idioma"</string>
+  <string name="ui_699c3720ceae" formatted="false">"Idioma del dispositivo"</string>
+  <string name="ui_efaad145ca77" formatted="false">"turco"</string>
+  <string name="ui_9550c2db312f" formatted="false">"ingles"</string>
+  <string name="ui_649df08a448e" formatted="false">"ingles"</string>
+  <string name="ui_78c134bfa427" formatted="false">"Idioma de la aplicación"</string>
+  <string name="ui_c4f6c94c1264" formatted="false">"Utilice el idioma de su dispositivo o seleccione un idioma diferente para esta aplicación."</string>
+  <string name="ui_26a411b0b5a8" formatted="false">"Tus listas de reproducción"</string>
+  <string name="ui_4c287b4cf04e" formatted="false">"Actualizar datos"</string>
+  <string name="ui_a92c8ed978c6" formatted="false">"hacer copia de seguridad"</string>
+  <string name="ui_ca2f77a3a651" formatted="false">"comprobar de nuevo"</string>
+  <string name="ui_39827b8e4f46" formatted="false">"Verifique la configuración nuevamente"</string>
+  <string name="ui_34f30fe2ab73" formatted="false">"Barra de herramientas superior"</string>
+  <string name="ui_e725336ca7a5" formatted="false">"Buscar"</string>
+  <string name="ui_9fbbaa090c41" formatted="false">"Acciones de vídeo"</string>
+  <string name="ui_511be455a84e" formatted="false">"Reproducción"</string>
+  <string name="ui_eefc4f093dc7" formatted="false">"Barra de herramientas del reproductor"</string>
+  <string name="ui_1cc13d57a4e1" formatted="false">"Navegación inferior"</string>
+  <string name="ui_6986069e946a" formatted="false">"Modo de visualización"</string>
+  <string name="ui_22ee62964c14" formatted="false">"paleta de colores"</string>
+  <string name="ui_167ea57f8619" formatted="false">"acento"</string>
+  <string name="ui_353e8f4b07e7" formatted="false">"Antecedentes"</string>
+  <string name="ui_3dcd206b1876" formatted="false">"Aplicar"</string>
+  <string name="ui_78f0bc80e2b8" formatted="false">"Deshacer"</string>
+  <string name="ui_f45ca7193ec9" formatted="false">"Sesión de incógnito"</string>
+  <string name="ui_7ba41f54b2fe" formatted="false">"Inténtalo de nuevo"</string>
+  <string name="ui_6231fcb9a05a" formatted="false">"suscrito"</string>
+  <string name="ui_be0af096d497" formatted="false">"Suscríbete"</string>
+  <string name="ui_9c3e0af68fed" formatted="false">"Vídeos"</string>
+  <string name="ui_9e1bd9726070" formatted="false">"Canales"</string>
+  <string name="ui_d4c0de2d9200" formatted="false">"Comentarios"</string>
+  <string name="ui_7de1741be993" formatted="false">"Siguiente"</string>
+  <string name="ui_49626b5fc95a" formatted="false">"Predeterminado"</string>
+  <string name="ui_a5c78a86fab1" formatted="false">"Serifa"</string>
+  <string name="ui_2bc792f288b7" formatted="false">"Color de fondo"</string>
+  <string name="ui_d0ea5dd4ad8a" formatted="false">"blanco"</string>
+  <string name="ui_b95ff2a195cb" formatted="false">"negro"</string>
+  <string name="ui_646118440068" formatted="false">"azul"</string>
+  <string name="ui_d75314803fc0" formatted="false">"Púrpura"</string>
+  <string name="ui_5153cf9136ca" formatted="false">"naranja"</string>
+  <string name="ui_37568733f25e" formatted="false">"Pausa"</string>
+  <string name="ui_ee5b318477ce" formatted="false">"En este dispositivo"</string>
+  <string name="ui_ba789d8b04af" formatted="false">"Currículum"</string>
+  <string name="ui_98c9c310cc4b" formatted="false">"Tus notificaciones"</string>
+  <string name="ui_95f091674454" formatted="false">"búsqueda precisa"</string>
+  <string name="ui_d3d6944512d5" formatted="false">"Guardado"</string>
+  <string name="ui_9d07dd0f991e" formatted="false">"Habilitado"</string>
+  <string name="ui_78aae24cf2c6" formatted="false">"repetir"</string>
+  <string name="ui_cbadd343b9d2" formatted="false">"Lo más nuevo"</string>
+  <string name="ui_0cdfd7112d9f" formatted="false">"Copia de seguridad"</string>
+  <string name="ui_021e6221a5d4" formatted="false">"Borrar"</string>
+  <string name="ui_805efe394709" formatted="false">"Colapso"</string>
+  <string name="ui_66f6ad41ffb2" formatted="false">"Permitir notificaciones"</string>
+  <string name="ui_60dc9cf63ed6" formatted="false">"silencioso"</string>
+  <string name="ui_67c8c5496672" formatted="false">"Transcripción"</string>
+  <string name="ui_b13a76d53b65" formatted="false">"dejar de seguir"</string>
+  <string name="ui_d3cb5b777f6e" formatted="false">"¿Tomar un descanso?"</string>
+  <string name="ui_24249eef42fa" formatted="false">"Vuelve a intentarlo a 720p"</string>
+  <string name="ui_64b2d350ce46" formatted="false">"+ Agregar"</string>
+  <string name="ui_e98282ae02a0" formatted="false">"%1$s nuevos mensajes ↓"</string>
+  <string name="ui_6e18fe5260c0" formatted="false">"Canales %1$s · Notificaciones WeTube"</string>
+  <string name="ui_c88d57db936e" formatted="false">"%.1fMB/s"</string>
+  <string name="ui_5345e9de2189" formatted="false">"4 a 20 minutos"</string>
+  <string name="ui_0695086a5739" formatted="false">"Más de 20 minutos"</string>
+  <string name="ui_2b7ced2726d2" formatted="false">"Luz"</string>
+  <string name="ui_44ce6e68fefd" formatted="false">"oscuro"</string>
+  <string name="ui_625c882b9fbc" formatted="false">"Configuración del dispositivo"</string>
+  <string name="ui_1c04cbe3a641" formatted="false">"violeta"</string>
+  <string name="ui_876c23f798b7" formatted="false">"Grafito"</string>
+  <string name="ui_9ad0d0b8fa28" formatted="false">"océano"</string>
+  <string name="ui_cbaeb8d8503a" formatted="false">"sabio"</string>
+  <string name="ui_5e4a594360e3" formatted="false">"ciruela"</string>
+  <string name="ui_cf3b20578087" formatted="false">"rosa"</string>
+  <string name="ui_1954efbda60f" formatted="false">"fucsia"</string>
+  <string name="ui_d82f31cbf57e" formatted="false">"cereza"</string>
+  <string name="ui_9de586325f9c" formatted="false">"Terracota"</string>
+  <string name="ui_671f26e7dec8" formatted="false">"Cobre"</string>
+  <string name="ui_71ee8f85d526" formatted="false">"arena"</string>
+  <string name="ui_86e674e40387" formatted="false">"limon"</string>
+  <string name="ui_27fd41f85024" formatted="false">"pistacho"</string>
+  <string name="ui_a17ea0b75815" formatted="false">"Esmeralda"</string>
+  <string name="ui_98e786ad9ecf" formatted="false">"turquesa"</string>
+  <string name="ui_a7332a78ad72" formatted="false">"Hielo"</string>
+  <string name="ui_6a15c9b06272" formatted="false">"cobalto"</string>
+  <string name="ui_691a1d0305a1" formatted="false">"Añadir a la cola"</string>
+  <string name="ui_273fdcd69921" formatted="false">"Eliminar de esta lista de reproducción"</string>
+  <string name="ui_087b79dde7e6" formatted="false">"No interesado"</string>
+  <string name="ui_46069433e9a3" formatted="false">"No recomendar canal"</string>
+  <string name="ui_4be05dc4e2d9" formatted="false">"Vídeo"</string>
+  <string name="ui_db09e1243ba7" formatted="false">"Códec de vídeo"</string>
+  <string name="ui_48bf3d29f3f0" formatted="false">"Códec de audio"</string>
+  <string name="ui_ed1e7c952f6a" formatted="false">"Marcos renderizados"</string>
+  <string name="ui_50617f12b374" formatted="false">"Ancho de banda estimado"</string>
+  <string name="ui_34f47721fc0f" formatted="false">"Tiempo hasta el primer fotograma"</string>
+  <string name="community_tab">"Comunidad"</string>
+  <string name="community_empty">"No hay publicaciones públicas de la comunidad para mostrar."</string>
+  <string name="community_poll_readonly">"Encuesta · sólo lectura"</string>
+  <string name="channel_tab_videos">"Vídeos"</string>
+  <string name="channel_tab_shorts">"Vídeos cortos"</string>
+  <string name="channel_tab_live">"transmisiones en vivo"</string>
+  <string name="community_like">"Me gusta"</string>
+  <string name="community_comments">"Comentarios"</string>
+  <string name="community_connect_required">"Conecte su cuenta en línea para dar me gusta o votar."</string>
+  <string name="community_connect">"Conectar cuenta"</string>
+  <string name="community_action_done">"Guardado en su cuenta."</string>
+  <string name="subscriber_count">"Suscriptores de %1$s"</string>
+  <string name="comment_options">"Opciones de comentarios"</string>
+  <string name="comment_copy">"Copiar texto"</string>
+  <string name="comment_share">"Compartir enlace de comentario"</string>
+  <string name="comment_translate">"Traducir"</string>
+  <string name="comment_edit">"Editar comentario"</string>
+  <string name="comment_delete">"Eliminar comentario"</string>
+  <string name="comment_delete_confirm">"¿Eliminar permanentemente este comentario de tu cuenta?"</string>
+  <string name="comment_save">"Guardar cambios"</string>
+  <string name="external_link_title">"Abrir enlace"</string>
+  <string name="external_link_message">"Este enlace se abrirá en otra aplicación. ¿Quieres continuar?"</string>
+  <string name="external_link_open">"Continuar"</string>
+  <string name="comment_add">"Añade un comentario…"</string>
+  <string name="comment_show_more">"Leer más"</string>
+  <string name="comment_show_less">"Mostrar menos"</string>
+  <string name="download_options">"Opciones de descarga"</string>
+  <string name="download_audio">"Audio"</string>
+  <string name="roulette_empty_title">"No hay nuevos vídeos disponibles"</string>
+  <string name="roulette_empty_body">"Gira nuevamente para buscar otro grupo de videos."</string>
+  <string name="captions_auto" formatted="false">"Automático (idioma de la aplicación)"</string>
+  <string name="offline_home_title" formatted="false">"Estás desconectado"</string>
+  <string name="offline_home_body" formatted="false">"Mira tus videos descargados sin internet. Tu feed volverá cuando te vuelvas a conectar."</string>
+  <string name="offline_home_downloads" formatted="false">"Abrir descargas"</string>
+  <string name="offline_home_settings" formatted="false">"Configuración de conexión"</string>
+</resources>

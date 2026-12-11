@@ -1,0 +1,902 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_fd2025583874" formatted="false">"  Bildirimleri aç"</string>
+    <string name="ui_131f4cbacb1a" formatted="false">"  Oluşturuluyor…"</string>
+    <string name="ui_4032a6bd7c5a" formatted="false">" }} liste"</string>
+    <string name="ui_542dfe20e392" formatted="false">" · cihaz desteği yok"</string>
+    <string name="ui_66b3a569392d" formatted="false">" · Önerilen"</string>
+    <string name="ui_ea962e76dd58" formatted="false">"%,d görüntüleme"</string>
+    <string name="ui_c098c539a6d0" formatted="false">"%.1f B görüntüleme"</string>
+    <string name="ui_4cb9301588ac" formatted="false">"%.1f Mn görüntüleme"</string>
+    <string name="ui_95c5dc2e6f70" formatted="false">"10 saniye geri"</string>
+    <string name="ui_9cd79729d0ba" formatted="false">"10 saniye ileri"</string>
+    <string name="ui_e11d9b3d772f" formatted="false">"5 saniyelik sonraki video sayacı"</string>
+    <string name="ui_35395f343e1f" formatted="false">"4 dakikadan kısa"</string>
+    <string name="ui_36b86b9a93f3" formatted="false">"Abone oldukların"</string>
+    <string name="ui_de9a2833c1d2" formatted="false">"Abone olduğun kanallar ve yeni videoları burada görünür."</string>
+    <string name="ui_62e7160f7368" formatted="false">"Abonelik akışı yüklenemedi. Yeniden dene."</string>
+    <string name="ui_d28001801251" formatted="false">"Abonelik dosyasını içe aktar"</string>
+    <string name="ui_59550d876a55" formatted="false">"Abonelik dosyasının biçimi geçersiz."</string>
+    <string name="ui_ee14d53a179e" formatted="false">"Abonelik hesabından kaldırıldı."</string>
+    <string name="ui_3a4340b0ef25" formatted="false">"Abonelikten çık"</string>
+    <string name="ui_bb2b90c93fea" formatted="false">"Abonelikten çıkılsın mı?"</string>
+    <string name="ui_25dda46377cb" formatted="false">"Aboneliğin bu cihazda saklanır."</string>
+    <string name="ui_cb1fee91c731" formatted="false">"Altyazı arka plan opaklığı"</string>
+    <string name="ui_134686ca8333" formatted="false">"Altyazı yazı boyutu"</string>
+    <string name="ui_bda3a2ed1457" formatted="false">"Altyazılar"</string>
+    <string name="ui_f75f72a6818c" formatted="false">"Altyazılar böyle görünecek"</string>
+    <string name="ui_bee20183ce63" formatted="false">"Altyazıları aç"</string>
+    <string name="ui_32a54828da5e" formatted="false">"Altyazıları da indir"</string>
+    <string name="ui_01f4c39c1036" formatted="false">"Altyazıları indir"</string>
+    <string name="ui_aafee0d12986" formatted="false">"Altyazıları kapat"</string>
+    <string name="ui_272f420f0862" formatted="false">"Altyazıları yönet"</string>
+    <string name="ui_9fcbc83cb85e" formatted="false">"Arama geçmişi temizlensin mi?"</string>
+    <string name="ui_4a1aab5a7338" formatted="false">"Arama geçmişini duraklat"</string>
+    <string name="ui_c2864eadbfed" formatted="false">"Arama geçmişini temizle"</string>
+    <string name="ui_e32d5a47ee9e" formatted="false">"Arama süresi doldu. Aramayı yeniden başlat."</string>
+    <string name="ui_62d9d9378527" formatted="false">"Arama ve izleme etkinliğini bu oturumda kaydetme"</string>
+    <string name="ui_bff4ec6d951a" formatted="false">"Arama veya kütüphaneden bir video açabilirsin."</string>
+    <string name="ui_0323a9e8302f" formatted="false">"Arama, izleme ve öneri tercihleri"</string>
+    <string name="ui_10b67649efb4" formatted="false">"Aramayı geçmişten sil"</string>
+    <string name="ui_484ea3e53e5f" formatted="false">"Aramayı temizle"</string>
+    <string name="ui_c3c2962dcdff" formatted="false">"Arka plan güncellemeleri"</string>
+    <string name="ui_897ab280be1b" formatted="false">"Arka plan, otomatik oynatma ve sponsor atlama"</string>
+    <string name="ui_187c7c0b5176" formatted="false">"Arka planda oynat"</string>
+    <string name="ui_27134157917b" formatted="false">"Arkaya taşı"</string>
+    <string name="ui_e57875cbe1e5" formatted="false">"Arşiv 128 MB sınırını aşıyor. İçindeki abonelik CSV dosyasını seç."</string>
+    <string name="ui_e5c4b5c7de38" formatted="false">"Arşivde abonelik CSV dosyası bulunamadı."</string>
+    <string name="ui_ef1a8331f8f8" formatted="false">"Ayarlara dön"</string>
+    <string name="ui_dcecde777809" formatted="false">"Ayrıntılar"</string>
+    <string name="ui_df65739f4926" formatted="false">"Ayrıntıları daralt"</string>
+    <string name="ui_4ea3aef68186" formatted="false">"Ayrıntıları göster"</string>
+    <string name="ui_7715220b0e18" formatted="false">"Ağ bağlantısı kesildi. Bağlantını kontrol edip yeniden dene."</string>
+    <string name="ui_93776f6d308e" formatted="false">"Aşağı taşı"</string>
+    <string name="ui_617e1d1a67c6" formatted="false">"Bağlantı açılamadı."</string>
+    <string name="ui_d869ae43c9e4" formatted="false">"Bağlantı durdu"</string>
+    <string name="ui_d94756cd53de" formatted="false">"Bağlantı kurulamadı"</string>
+    <string name="ui_a38d7bb1f42e" formatted="false">"Bağlantı kurulamadı. İnternetini kontrol edip yeniden dene."</string>
+    <string name="ui_99cece6c5748" formatted="false">"Bağlantı seçenekleri"</string>
+    <string name="ui_2efd5294cb8b" formatted="false">"Bağlantı seçeneklerinden bildirim iznini aç; Android pil ayarlarında arka planda çalışmasına izin ver."</string>
+    <string name="ui_abfa27364f09" formatted="false">"Bağlantı seçeneklerinden resmi ReVanced microG sürümünü indir ve kur."</string>
+    <string name="ui_9015363d967c" formatted="false">"Bağlantı süresi doldu. Hesabını yeniden seç."</string>
+    <string name="ui_3a7e1a0bce52" formatted="false">"Bağlantı tamamlanamadı."</string>
+    <string name="ui_34cf81aa9686" formatted="false">"Bağlantı şu anda tamamlanamadı."</string>
+    <string name="ui_eb6d2276b64e" formatted="false">"Bağlantı, tampon ve kareler"</string>
+    <string name="ui_b61592269be7" formatted="false">"Bağlantını kontrol edip yeniden dene. İzleme konumun korunur."</string>
+    <string name="ui_76d9a3941f53" formatted="false">"Bağlantıyı kaldır"</string>
+    <string name="ui_f6e851c8ad93" formatted="false">"Bağlanıyor…"</string>
+    <string name="ui_47cf3dd429d1" formatted="false">"Bağlı kitaplığın"</string>
+    <string name="ui_d3c0161e203e" formatted="false">"Başka bir altyazı dili seçebilirsin."</string>
+    <string name="ui_c256282421e0" formatted="false">"Başka bir video seçebilirsin."</string>
+    <string name="ui_92178968bc4e" formatted="false">"Başka bir şarkı veya sanatçı adı dene."</string>
+    <string name="ui_abc062c63ac1" formatted="false">"Başka hesap ekle veya seç"</string>
+    <string name="ui_00a505a3968f" formatted="false">"Bellek ve indirmeler"</string>
+    <string name="ui_577056f2d9d8" formatted="false">"Beyaz vurguyu istediğin renkle değiştir."</string>
+    <string name="ui_bb82d181902e" formatted="false">"Beğen"</string>
+    <string name="ui_86145fbd1098" formatted="false">"Beğen veya beğeniyi kaldır"</string>
+    <string name="ui_5d5a27043d90" formatted="false">"Beğendiğin videolar burada görünür."</string>
+    <string name="ui_d032d23b9a27" formatted="false">"Beğeni hesabına kaydedilemedi. Yeniden dene."</string>
+    <string name="ui_663e89567675" formatted="false">"Beğeni kaldırıldı"</string>
+    <string name="ui_173dda8fd93c" formatted="false">"Beğenildi"</string>
+    <string name="ui_4c817a6ad88a" formatted="false">"Beğenilen video yok"</string>
+    <string name="ui_8e10a122ad8c" formatted="false">"Beğenilen videolar"</string>
+    <string name="ui_d3287ad9dafe" formatted="false">"Beğenilenler"</string>
+    <string name="ui_5fe59210eb18" formatted="false">"Beğeniler, kaydedilenler, listeler ve takiplerin bu cihazda saklanır. Yorum ve yanıt göndermek için çevrimiçi hesap bağlantısı gerekir."</string>
+    <string name="ui_89a1e104f764" formatted="false">"Beğenilerini, aboneliklerini ve listelerini hesabınla kullan."</string>
+    <string name="ui_0190532b0f40" formatted="false">"Beğeniyi değiştir"</string>
+    <string name="ui_8fb3959baec1" formatted="false">"Beğeniyi kaldır"</string>
+    <string name="ui_944f4ad3abe9" formatted="false">"Beğenmek için hesabını bağla."</string>
+    <string name="ui_f1458a3c05ad" formatted="false">"Beğenmek için hesap iznini yenile."</string>
+    <string name="ui_fead6c27f1d6" formatted="false">"Bildirim ayarları"</string>
+    <string name="ui_bb0ef1c9a958" formatted="false">"Bildirim ayarlarını aç"</string>
+    <string name="ui_5066a2c99db9" formatted="false">"Bildirim izinlerini aç"</string>
+    <string name="ui_7005e3c32433" formatted="false">"Bildirim izni kapalı. Hesap doğrulama bildirimlerini görebilmek için izin verebilirsin."</string>
+    <string name="ui_b131a174340c" formatted="false">"Bildirim sesi"</string>
+    <string name="ui_96ce43c32e21" formatted="false">"Bildirim sesi seç"</string>
+    <string name="ui_3ebdee914742" formatted="false">"Bildirim seçenekleri"</string>
+    <string name="ui_b6f7b8ae3ea8" formatted="false">"Bildirimler kapalı"</string>
+    <string name="ui_4e1676a1e71e" formatted="false">"Bir kanalın Shorts sekmesini deneyebilirsin."</string>
+    <string name="ui_1c7d46e5e587" formatted="false">"Bir konu, kanal veya video ara."</string>
+    <string name="ui_a0029f302f48" formatted="false">"Bir süre bekleyip tekrar dene, farklı bir bağlantı kullan veya doğrulama durumunu resmi sayfada kontrol et."</string>
+    <string name="ui_5ad0439dcb55" formatted="false">"Bir şarkı ara ve dinle; dinlediklerinle benzerleri burada görünsün."</string>
+    <string name="ui_bd445aecb246" formatted="false">"Bu andan paylaş"</string>
+    <string name="ui_7b86c911680d" formatted="false">"Bu bağlantı liste düzenlemeyi desteklemiyor."</string>
+    <string name="ui_a05479cd5ae9" formatted="false">"Bu bağlantıda Daha Sonra İzle eşitlemesi desteklenmiyor."</string>
+    <string name="ui_835e2c81bdb8" formatted="false">"Bu bağlantıda yorum yanıtı için gerekli izin parametresi henüz desteklenmiyor."</string>
+    <string name="ui_01608537c636" formatted="false">"Bu bağlantıyı açabilecek uygulama bulunamadı."</string>
+    <string name="ui_728ae62ee1b2" formatted="false">"Bu cihazda sesli arama kullanılamıyor."</string>
+    <string name="ui_712216621366" formatted="false">"Bu hata uygulama kaydı veya hesap hizmeti desteğiyle ilgilidir; tekrar giriş yapmak tek başına çözmeyebilir."</string>
+    <string name="ui_00380227a9a5" formatted="false">"Bu hesapla devam et"</string>
+    <string name="ui_50a22864c76a" formatted="false">"Bu hesapta etkin bir kanal bulunamadı."</string>
+    <string name="ui_dcf6d9b14709" formatted="false">"Bu içerik şu anda açılamıyor. Başka bir video deneyebilirsin."</string>
+    <string name="ui_3b29fe311a68" formatted="false">"Bu içeriğin oynatma biçimi desteklenmiyor."</string>
+    <string name="ui_37b7c0251759" formatted="false">"Bu kalite cihazda oynatılamadı. Yeniden deneyebilir veya farklı bir video açabilirsin."</string>
+    <string name="ui_ff12bbf5f4a5" formatted="false">"Bu kalitede video bulunamadı."</string>
+    <string name="ui_e49e45fd6be6" formatted="false">"Bu kanalı ara"</string>
+    <string name="ui_21ff553e7d93" formatted="false">"Bu kanalın yeni video bildirimleri"</string>
+    <string name="ui_2b666b7fbe9f" formatted="false">"Bu listede oynatılabilir şarkı yok."</string>
+    <string name="ui_84bc8bd64933" formatted="false">"Bu listeyi yalnızca sen görebilirsin."</string>
+    <string name="ui_33447a30ff02" formatted="false">"Bu noktadan oynat"</string>
+    <string name="ui_398843452ecc" formatted="false">"Bu oturumda mesaj yazılamıyor"</string>
+    <string name="ui_1acb1a2db939" formatted="false">"Bu oynatma biçimi desteklenmiyor"</string>
+    <string name="ui_7573b9180ac0" formatted="false">"Bu ses örnekleme hızı MP3 için desteklenmiyor."</string>
+    <string name="ui_17ad22d80fee" formatted="false">"Bu süreye uyan video bulunamadı"</string>
+    <string name="ui_a967ef425266" formatted="false">"Bu sırayı sıfırla"</string>
+    <string name="ui_3b3188cff009" formatted="false">"Bu video"</string>
+    <string name="ui_e1daaa89bdeb" formatted="false">"Bu video bitince"</string>
+    <string name="ui_c9819a919cc4" formatted="false">"Bu video bulunduğun bölgede kullanılamıyor."</string>
+    <string name="ui_30a1a9629843" formatted="false">"Bu video için uyumlu ses veya video akışı bulunamadı."</string>
+    <string name="ui_df2e56040a4c" formatted="false">"Bu video için üyelik veya satın alma gerekiyor."</string>
+    <string name="ui_d223e901b71b" formatted="false">"Bu video yaş kısıtlamalı (18+); kaynak yaş doğrulaması istiyor."</string>
+    <string name="ui_14c133acde16" formatted="false">"Bu video özel"</string>
+    <string name="ui_6c4c8688ab42" formatted="false">"Bu video özel. Erişim izni olan bir hesap gerekiyor."</string>
+    <string name="ui_00e8d4811735" formatted="false">"Bu video/ses biçimi MP4 birleştirme için desteklenmiyor."</string>
+    <string name="ui_801e95afcb4d" formatted="false">"Bu videoda yorumlar kapalı olabilir."</string>
+    <string name="ui_a97910e63131" formatted="false">"Bu videonun beğenisi bağlı hesabında değiştirilir."</string>
+    <string name="ui_3469552cbb4b" formatted="false">"Bu videoya erişilemiyor"</string>
+    <string name="ui_57f958e66668" formatted="false">"Bu yayında canlı sohbet kapalı veya erişim sınırlandırılmış."</string>
+    <string name="ui_ea3bb1cfa7fb" formatted="false">"Bölgesel erişim kısıtlaması"</string>
+    <string name="ui_bf5b6c26e611" formatted="false">"Bölüm atlandı · Geri al"</string>
+    <string name="ui_8a55c431e68f" formatted="false">"Bölümler"</string>
+    <string name="ui_72ae697d10cc" formatted="false">"Bölümleri aç"</string>
+    <string name="ui_4bdbc2a805e8" formatted="false">"Canlı"</string>
+    <string name="ui_fd1ae02c4803" formatted="false">"Canlı sohbet"</string>
+    <string name="ui_6b453c29ebbb" formatted="false">"Canlı sohbet bağlantısı kabul edilmedi. Yeniden deneyebilir veya yayını resmi sayfada açabilirsin."</string>
+    <string name="ui_a4d321393ee9" formatted="false">"Canlı yayın"</string>
+    <string name="ui_ec91e73f95d0" formatted="false">"Canlı yayınlar indirilemiyor."</string>
+    <string name="ui_643432e12c2c" formatted="false">"Canlı · otomatik güncelleniyor"</string>
+    <string name="ui_7272dabb0f86" formatted="false">"Canlıya dön"</string>
+    <string name="ui_46c926c42d1d" formatted="false">"Cihazda kaydedilenler"</string>
+    <string name="ui_c4975897e448" formatted="false">"Cihazda profil oluştur"</string>
+    <string name="ui_6f3175c37074" formatted="false">"Cihazdaki beğeniler"</string>
+    <string name="ui_4be185ad39d1" formatted="false">"Cihazdaki favorilere ekle veya çıkar"</string>
+    <string name="ui_d85413d9f380" formatted="false">"Cihazdaki geçmişi temizle"</string>
+    <string name="ui_8653814c92a2" formatted="false">"Cihazdaki listeler"</string>
+    <string name="ui_c2de910e94da" formatted="false">"Cihazdaki profil"</string>
+    <string name="ui_2718312e9a77" formatted="false">"Cihazındaki kitaplık"</string>
+    <string name="ui_275d98ceca01" formatted="false">"Cihazındaki liste"</string>
+    <string name="ui_f0946e47ce91" formatted="false">"Daha Sonra İzle"</string>
+    <string name="ui_93a71d43a7d3" formatted="false">"Daha Sonra İzle’den kaldır"</string>
+    <string name="ui_05fa4daffc06" formatted="false">"Daha Sonra İzle’ye ekle"</string>
+    <string name="ui_4a97783ed441" formatted="false">"Daha fazla göster"</string>
+    <string name="ui_e5b991b13053" formatted="false">"Daha fazla liste"</string>
+    <string name="ui_20c9145987bf" formatted="false">"Daha fazla sonuç yükleyebilir veya süreyi değiştirebilirsin."</string>
+    <string name="ui_f1ec7829e8e8" formatted="false">"Daha sonra izle"</string>
+    <string name="ui_cf057d7c83fd" formatted="false">"Desteklenmeyen yedek alanı."</string>
+    <string name="ui_26dbef273b74" formatted="false">"Desteklenmeyen yedek sürümü."</string>
+    <string name="ui_028b14119ff6" formatted="false">"Dinlediklerin ve onlara benzer öneriler"</string>
+    <string name="ui_8bcaf6b297ca" formatted="false">"Dinlemeye başla"</string>
+    <string name="ui_50b9af1d11d3" formatted="false">"Diğer ayarlar"</string>
+    <string name="ui_d1fe6a4ef0ad" formatted="false">"Diğer işlemler"</string>
+    <string name="ui_b89fb00c97cc" formatted="false">"Diğer video işlemleri"</string>
+    <string name="ui_a45be9812aa9" formatted="false">"Dosya 4 MB sınırını aşıyor."</string>
+    <string name="ui_4ace5360e013" formatted="false">"Dosya 5.000 kanal sınırını aşıyor."</string>
+    <string name="ui_984df466e147" formatted="false">"Dosya aralığı uyuşmuyor."</string>
+    <string name="ui_0957dc8daf45" formatted="false">"Dosya açılamadı."</string>
+    <string name="ui_2ffa02e2f881" formatted="false">"Dosya boyutu doğrulanamıyor veya çok büyük."</string>
+    <string name="ui_29cbed498d8c" formatted="false">"Dosya boyutu uyuşmuyor."</string>
+    <string name="ui_46f4af23723b" formatted="false">"Dosya değişti; indirmeyi silip yeniden başlat."</string>
+    <string name="ui_7b0c9900735b" formatted="false">"Dosya hazırlanıyor"</string>
+    <string name="ui_ddc673ef2c20" formatted="false">"Dosya kaydedilemedi."</string>
+    <string name="ui_f85c47f0e5b3" formatted="false">"Dosya silinmiş veya eksik olabilir. İndirilenler bölümünden kontrol edip gerekirse tekrar indir."</string>
+    <string name="ui_1313281414d6" formatted="false">"Dosyada geçerli abonelik kaydı bulunamadı."</string>
+    <string name="ui_db63f870824f" formatted="false">"Dosyada ses verisi bulunamadı."</string>
+    <string name="ui_3b2506b02b99" formatted="false">"Dosyadaki kanallar zaten takip ediliyor."</string>
+    <string name="ui_934a2b45f341" formatted="false">"Dosyaya kaydet"</string>
+    <string name="ui_32042e79ba4b" formatted="false">"Dublaj / Ses dili"</string>
+    <string name="ui_0cf0c04e4f84" formatted="false">"Duraklatıldı"</string>
+    <string name="ui_69da33de898a" formatted="false">"Düğme düzeni"</string>
+    <string name="ui_622306c85958" formatted="false">"Düğme vurgu rengi"</string>
+    <string name="ui_47b547af5a37" formatted="false">"Düğme vurgu rengini değiştir"</string>
+    <string name="ui_50e1ec7ea16c" formatted="false">"Düğmeleri sürükleyerek sırala."</string>
+    <string name="ui_33b86cb079b1" formatted="false">"Dışa aktar"</string>
+    <string name="ui_5897dcd04998" formatted="false">"Ekran kapalıyken de ses devam eder."</string>
+    <string name="ui_732a9a493553" formatted="false">"Ekran kilidini aç"</string>
+    <string name="ui_6e9758fd33f0" formatted="false">"Ekrana sığdır"</string>
+    <string name="ui_69f5483821f4" formatted="false">"Ekranı doldur"</string>
+    <string name="ui_b80e770cae21" formatted="false">"Ekranı kilitle"</string>
+    <string name="ui_fdb2dfe736fd" formatted="false">"Eksik liste videoları"</string>
+    <string name="ui_255862bb8e98" formatted="false">"El yazısı"</string>
+    <string name="ui_aa11cd35a374" formatted="false">"En alta taşı"</string>
+    <string name="ui_983b3ac51993" formatted="false">"En üste taşı"</string>
+    <string name="ui_ebe71438aae4" formatted="false">"Eş aralıklı"</string>
+    <string name="ui_51aec61e247a" formatted="false">"Farklı bir arama veya filtre deneyebilirsin."</string>
+    <string name="ui_fc6d9f2d5a61" formatted="false">"Favoriler listesi dolu."</string>
+    <string name="ui_86303bd0f710" formatted="false">"Fotoğraf açılamadı. Başka bir fotoğraf seç."</string>
+    <string name="ui_54a85e337ffd" formatted="false">"Fotoğraf seç"</string>
+    <string name="ui_77f6bf38fd45" formatted="false">"Fotoğrafı sürükle, iki parmakla yakınlaştır"</string>
+    <string name="ui_13aabc6bb7d7" formatted="false">"Genişlet"</string>
+    <string name="ui_dc011ebdf6e2" formatted="false">"Geçerli izleme kaydı bulunamadı. İzleme geçmişi JSON dosyasını seç."</string>
+    <string name="ui_3f988774b0a9" formatted="false">"Geçersiz MP4 dosyası."</string>
+    <string name="ui_6c6e2ccfcc15" formatted="false">"Geçersiz bağlantı"</string>
+    <string name="ui_cbc40f4d9c1a" formatted="false">"Geçersiz konum"</string>
+    <string name="ui_8321fc84a92c" formatted="false">"Geçersiz kısmi yanıt."</string>
+    <string name="ui_af85a297871d" formatted="false">"Geçersiz yedek."</string>
+    <string name="ui_04f5ebfd8105" formatted="false">"Geçişten önce 5 saniye göster; istersen iptal et."</string>
+    <string name="ui_be3bbb54e5af" formatted="false">"Geçmiş"</string>
+    <string name="ui_a8fe986d53b5" formatted="false">"Geçmiş dosyasını içe aktar"</string>
+    <string name="ui_e60208ffcc36" formatted="false">"Geçmiş temizlensin mi?"</string>
+    <string name="ui_aa1bf6cb5976" formatted="false">"Geçmiş ve öneriler"</string>
+    <string name="ui_8f61bb187601" formatted="false">"Geçmişi temizle"</string>
+    <string name="ui_6860c784ad43" formatted="false">"Geçmişin boş"</string>
+    <string name="ui_d06716df913e" formatted="false">"Giriş ve kapanışı atla"</string>
+    <string name="ui_7c95c1306012" formatted="false">"Gizlediğin video ve kanallar ana sayfada ve video önerilerinde yeniden görünebilir."</string>
+    <string name="ui_581c316eb126" formatted="false">"Gizlenen video ve kanalları yeniden öner."</string>
+    <string name="ui_33bdf89df966" formatted="false">"Gizli ara · Geçmiş kaydedilmez"</string>
+    <string name="ui_5696f8c55d72" formatted="false">"GmsCore geçerli bir yetkilendirme yanıtı veremedi. Hesap seçimi tamamlanmış olsa da erişim izni alınamadı."</string>
+    <string name="ui_3d1e6cc075d2" formatted="false">"GmsCore hesap hizmetine ulaşılamadı. Bağlantını kontrol edip yeniden dene."</string>
+    <string name="ui_56e701b389c4" formatted="false">"GmsCore hesap isteğini tamamlamadı. Hesap doğrulaması, bağlantı veya uygulama kaydının reddedilmesi buna neden olabilir."</string>
+    <string name="ui_fcce9bd54e03" formatted="false">"GmsCore izin verdi, ancak hesap API’si WeTube için etkin değil. Yeniden giriş yapmak bu uygulama kaydı sorununu çözmez."</string>
+    <string name="ui_750d79e88dd4" formatted="false">"GmsCore izni tamamlanmadı. Hesabı tekrar seçip izin ekranını tamamla."</string>
+    <string name="ui_c88c9331defc" formatted="false">"GmsCore zamanında yanıt vermedi. Yeniden dene."</string>
+    <string name="ui_df7489afa350" formatted="false">"GmsCore, WeTube’a hesap izni veremedi. Hesap hizmeti uygulama kimliğini kabul etmelidir."</string>
+    <string name="ui_6a23eb2b9de8" formatted="false">"Gönder"</string>
+    <string name="ui_b687659777a6" formatted="false">"Gönderim doğrulanamadı. Tekrar göndermeden sohbeti kontrol et."</string>
+    <string name="ui_6576b1721a04" formatted="false">"Görüntülenme"</string>
+    <string name="ui_3a3b14f75d7b" formatted="false">"Görünüm"</string>
+    <string name="ui_d8d79d95d2cb" formatted="false">"Görünüm ve alt menü"</string>
+    <string name="ui_c2f83e1693a1" formatted="false">"Görünümü özelleştir"</string>
+    <string name="ui_70ef597fd4ad" formatted="false">"Güvenli medya bağlantısı bulunamadı."</string>
+    <string name="ui_4499eb3f5522" formatted="false">"Henüz bildirim yok"</string>
+    <string name="ui_ca676c9be673" formatted="false">"Henüz liste yok. Çalma listelerin bölümünden bir liste oluşturabilirsin."</string>
+    <string name="ui_6b557e63241f" formatted="false">"Herkes bu listeyi bulabilir ve açabilir."</string>
+    <string name="ui_6608583de414" formatted="false">"Herkese açık"</string>
+    <string name="ui_0be5b50b1493" formatted="false">"Hesabı yeniden seç; açılan izin ekranını telefonda tamamla."</string>
+    <string name="ui_e0784beee229" formatted="false">"Hesabın önerileri alınamadı."</string>
+    <string name="ui_3867b82141b9" formatted="false">"Hesabına eklediğin videolar burada görünür."</string>
+    <string name="ui_4293446f6874" formatted="false">"Hesabındaki Daha Sonra İzle’den kaldırıldı."</string>
+    <string name="ui_b6cdd11f73c6" formatted="false">"Hesabındaki Daha Sonra İzle’ye eklendi."</string>
+    <string name="ui_1834add3ee42" formatted="false">"Hesabındaki liste"</string>
+    <string name="ui_adf2ebba7efb" formatted="false">"Hesabındaki liste yüklenemedi. Yeniden dene."</string>
+    <string name="ui_6faf8f845a08" formatted="false">"Hesabındaki listeler"</string>
+    <string name="ui_2d883be0c661" formatted="false">"Hesabındaki ve cihazındaki listeler"</string>
+    <string name="ui_df92ad954ae9" formatted="false">"Hesabınla abone oldun."</string>
+    <string name="ui_be0b552ca7cf" formatted="false">"Hesabını yeniden bağla."</string>
+    <string name="ui_43a3d4f5150f" formatted="false">"Hesap"</string>
+    <string name="ui_9e7dc70dd1bb" formatted="false">"Hesap bağla"</string>
+    <string name="ui_0d7c287f8905" formatted="false">"Hesap bağlandı"</string>
+    <string name="ui_36ad97dd7024" formatted="false">"Hesap bağlandı."</string>
+    <string name="ui_f9221db7c48d" formatted="false">"Hesap bağlandı. Abonelikler yenilenemedi, yeniden deneyebilirsin."</string>
+    <string name="ui_dfe6e781c6aa" formatted="false">"Hesap bağlantısı iptal edildi."</string>
+    <string name="ui_066dd92a7fad" formatted="false">"Hesap bağlantısı kaldırıldı."</string>
+    <string name="ui_71c9bd014aa2" formatted="false">"Hesap bağlantısı kaldırılsın mı?"</string>
+    <string name="ui_e954fbc89eaa" formatted="false">"Hesap bağlantısı kurulamadı."</string>
+    <string name="ui_0923b2ec2fcb" formatted="false">"Hesap bağlantısı tamamlanıyor…"</string>
+    <string name="ui_6bb4cb218880" formatted="false">"Hesap bağlantısını kontrol et. Gerekirse hesap menüsünden izni yenile."</string>
+    <string name="ui_a709f3dbe9c0" formatted="false">"Hesap değişti. İşlemi yeniden başlat."</string>
+    <string name="ui_e5ff514cffcf" formatted="false">"Hesap değiştir"</string>
+    <string name="ui_422b7b9545f6" formatted="false">"Hesap erişimi reddedildi"</string>
+    <string name="ui_bb1644ab9067" formatted="false">"Hesap hizmeti Android’de ayrı kurulur. WeTube bağlantıyı buradan yönetir; hizmetin kendi ayarları ayrı ekranda açılır."</string>
+    <string name="ui_403ef21f2b5b" formatted="false">"Hesap hizmeti WeTube’un paket ve imza kaydını kabul etmedi. Bu uygulama kaydı sorunu microG’yi yeniden kurarak çözülmez."</string>
+    <string name="ui_8bb7a5ddb6ac" formatted="false">"Hesap hizmeti bu uygulama için etkin değil."</string>
+    <string name="ui_6703112aff31" formatted="false">"Hesap hizmeti bulunamadı"</string>
+    <string name="ui_536411804bc2" formatted="false">"Hesap hizmeti etkin profili doğrulamadı. Hesap bağlanmadı."</string>
+    <string name="ui_1ffb5a30b0b2" formatted="false">"Hesap hizmeti hazırlanıyor. Kurulumu yeniden kontrol et."</string>
+    <string name="ui_81c46fc1901f" formatted="false">"Hesap hizmeti kurulu"</string>
+    <string name="ui_e65a17b6cc4a" formatted="false">"Hesap hizmeti oturumu kabul etmedi. Hesabını yeniden bağla."</string>
+    <string name="ui_dcf2a37cdfb2" formatted="false">"Hesap hizmetinin kullanım sınırı doldu. Daha sonra yeniden dene."</string>
+    <string name="ui_44444961b897" formatted="false">"Hesap izni geçersiz. Hesap menüsünden izni yeniden ver."</string>
+    <string name="ui_82a6a6e55d08" formatted="false">"Hesap izni tamamlanmadı"</string>
+    <string name="ui_968c57a74646" formatted="false">"Hesap izni yenileniyor…"</string>
+    <string name="ui_7868317dc39e" formatted="false">"Hesap iznini yenile"</string>
+    <string name="ui_9e925a795c2e" formatted="false">"Hesap işlemi sunucu tarafından reddedildi."</string>
+    <string name="ui_051273f5d566" formatted="false">"Hesap işlemi tamamlanamadı. Yeniden dene."</string>
+    <string name="ui_722f9180d2b1" formatted="false">"Hesap listeleri okunamadı."</string>
+    <string name="ui_22b85117efd5" formatted="false">"Hesap listeleri yüklenemedi. Yeniden dene."</string>
+    <string name="ui_3f8dc059666f" formatted="false">"Hesap listelerini yenile"</string>
+    <string name="ui_cf54773853a7" formatted="false">"Hesap listesi alınamadı."</string>
+    <string name="ui_5a2a71d0bfe1" formatted="false">"Hesap listesi okunamadı; mevcut liste korunuyor."</string>
+    <string name="ui_8f39d487bda6" formatted="false">"Hesap listesi tamamlanamadı. Yeniden dene."</string>
+    <string name="ui_8297a2e03df4" formatted="false">"Hesap menüsünden izni yeniden ver."</string>
+    <string name="ui_ed54b03049b1" formatted="false">"Hesap sayfası yönlendirmesi tamamlanamadı."</string>
+    <string name="ui_22166bda1d43" formatted="false">"Hesap seç"</string>
+    <string name="ui_e24ef86ae314" formatted="false">"Hesap seç veya ekle"</string>
+    <string name="ui_bb5c0d0fadd9" formatted="false">"Hesap seçicisi açılamadı. GmsCore kurulumunu kontrol et."</string>
+    <string name="ui_5ff617134fd3" formatted="false">"Hesap ve ayarlar"</string>
+    <string name="ui_a650604cd777" formatted="false">"Hesap verileri yenilenemedi. Mevcut veriler korundu."</string>
+    <string name="ui_94907fb430bd" formatted="false">"Hesap verileri şu anda yenilenemedi."</string>
+    <string name="ui_b593f9e62209" formatted="false">"Hizmet ayarları açılamadı. Kurulumu kontrol et."</string>
+    <string name="ui_ed52da8de655" formatted="false">"Hizmet ayarlarına erişim izni verilmedi."</string>
+    <string name="ui_7f1fd21dee8a" formatted="false">"Hiçbir videoyu kaçırma"</string>
+    <string name="ui_d38bc7b3ddd2" formatted="false">"Kaldır"</string>
+    <string name="ui_98f0f4623659" formatted="false">"Kaldığın yerden"</string>
+    <string name="ui_8337e7bcc7fa" formatted="false">"Kalite ve biçim · değiştirmek için dokun"</string>
+    <string name="ui_2026bbf1d823" formatted="false">"Kalıcı oturum izni alınamadı. Yeniden bağlan."</string>
+    <string name="ui_f495f0befe68" formatted="false">"Kanal doğrulanıyor…"</string>
+    <string name="ui_03070d93b2e7" formatted="false">"Kanal fotoğrafları: %.1f MB / 16 MB"</string>
+    <string name="ui_36afc8d6786f" formatted="false">"Kanal fotoğrafı önbelleğini temizle"</string>
+    <string name="ui_df72945452a4" formatted="false">"Kanal güncellemeleri"</string>
+    <string name="ui_152de56baabb" formatted="false">"Kanal önerilerden gizlendi."</string>
+    <string name="ui_262597e915b3" formatted="false">"Kanallar Wi-Fi ile yaklaşık iki saatte bir kontrol edilir."</string>
+    <string name="ui_56d0ec1f40fc" formatted="false">"Kanalları takip et"</string>
+    <string name="ui_061822a9c487" formatted="false">"Kapakların RAM kullanımı: %.1f MB"</string>
+    <string name="ui_67866966974e" formatted="false">"Kapalı"</string>
+    <string name="ui_5bb7aae0a356" formatted="false">"Karıştırarak oynat"</string>
+    <string name="ui_f6578f1a4097" formatted="false">"Karışık oynat"</string>
+    <string name="ui_9227194cdc35" formatted="false">"Kaydedilmiş video yok"</string>
+    <string name="ui_fde5ae259046" formatted="false">"Kaydetme işlemi tamamlanamadı. Yeniden deneyebilirsin."</string>
+    <string name="ui_3cfca6958e41" formatted="false">"Kaydı kaldır"</string>
+    <string name="ui_e96838433ba1" formatted="false">"Kaynak bu içeriği ücretli erişimle sunuyor. Resmi sayfada hesabının erişimini kontrol et."</string>
+    <string name="ui_acf7674359bc" formatted="false">"Kaynak bu videoyu bulunduğun bölgede sunmuyor. Resmi sayfada erişim durumunu kontrol edebilirsin."</string>
+    <string name="ui_58cfcb5a4c2c" formatted="false">"Kaynak doğrulama istiyor"</string>
+    <string name="ui_b06e9ddb1455" formatted="false">"Kaynak sırası"</string>
+    <string name="ui_68a807e881c0" formatted="false">"Kaynak yanıtı beklenen biçimde değil. Yeniden deneyebilirsin; sorun sürüyorsa WeTube’un içerik okuma desteğinin güncellenmesi gerekebilir."</string>
+    <string name="ui_ab58ab9de5d2" formatted="false">"Kaynak yaş doğrulaması istiyor. WeTube bu doğrulamayı otomatik tamamlayamaz. Resmi sayfada uygun hesabınla kontrol edebilirsin."</string>
+    <string name="ui_73a19a5a7302" formatted="false">"Kaynağın sunduğu akış bu sürümde açılamadı. Resmi sayfada deneyebilirsin."</string>
+    <string name="ui_716b4ccd7570" formatted="false">"Kilit sabit kalır, üç nokta her zaman en sağdadır. Diğer kısayolları buradan seçebilirsin."</string>
+    <string name="ui_ba48ceb5abd8" formatted="false">"Kimler görebilir?"</string>
+    <string name="ui_d8dd0d08f17d" formatted="false">"Konuşma satırı bulunamadı"</string>
+    <string name="ui_50d7e64c659b" formatted="false">"Korumalı içerik indirilemiyor."</string>
+    <string name="ui_d765287345d5" formatted="false">"Kurulum ve hesap bağlantısı"</string>
+    <string name="ui_5e1208cfa78c" formatted="false">"Kütüphane ve hesap"</string>
+    <string name="ui_befba6c4540a" formatted="false">"Kütüphanen"</string>
+    <string name="ui_b67215286211" formatted="false">"Kütüphaneyi içe veya dışa aktar"</string>
+    <string name="ui_adb164c7d4ec" formatted="false">"Küçük oynatıcıyı göster"</string>
+    <string name="ui_b277684431e4" formatted="false">"Kırmızı"</string>
+    <string name="ui_ff6cc9577155" formatted="false">"Kısayolları düzenle"</string>
+    <string name="ui_5541b91e3633" formatted="false">"Kısayolların"</string>
+    <string name="ui_9d2e20af9e76" formatted="false">"Kısayolu kaldır"</string>
+    <string name="ui_85b010ccd37b" formatted="false">"Liste YouTube hesabından silindi."</string>
+    <string name="ui_48d9bb0b14be" formatted="false">"Liste adı"</string>
+    <string name="ui_c045e3e4f608" formatted="false">"Liste adı gerekli."</string>
+    <string name="ui_35412f4b9a28" formatted="false">"Liste boş"</string>
+    <string name="ui_9536e8822667" formatted="false">"Liste bulunamadı."</string>
+    <string name="ui_66ffab382e3e" formatted="false">"Liste dolu."</string>
+    <string name="ui_2a3d75a99663" formatted="false">"Liste dışı"</string>
+    <string name="ui_38ceee66b899" formatted="false">"Liste güncellenemedi. Listeyi düzenleme iznin olduğundan emin ol."</string>
+    <string name="ui_ca2b7c8231e6" formatted="false">"Liste henüz yüklenemedi. Yeniden dene."</string>
+    <string name="ui_c2b8b38f841d" formatted="false">"Liste hesabında oluşturuldu."</string>
+    <string name="ui_21d550f13195" formatted="false">"Liste indirme kuyruğuna ekleniyor…"</string>
+    <string name="ui_356cdef10613" formatted="false">"Liste için hesabını bağla."</string>
+    <string name="ui_99e031714fa9" formatted="false">"Liste kısayolu ekle"</string>
+    <string name="ui_a547d722e04b" formatted="false">"Liste oluştur"</string>
+    <string name="ui_32c922d4b06b" formatted="false">"Liste oluşturma işlemi tamamlanamadı."</string>
+    <string name="ui_d1c9d759ab9f" formatted="false">"Liste oluşturuldu; sırası kaydedilemedi."</string>
+    <string name="ui_ea40fccc3f78" formatted="false">"Liste sayfası tekrarlanıyor. Listeyi yenileyip tekrar dene."</string>
+    <string name="ui_563766b8deed" formatted="false">"Liste silinsin mi?"</string>
+    <string name="ui_8f6c77c7d8cb" formatted="false">"Liste tek işlem için çok büyük. Daha küçük listeler halinde indir."</string>
+    <string name="ui_9290d28fd5a9" formatted="false">"Liste yüklenemedi. Yeniden dene."</string>
+    <string name="ui_83c94c38c22d" formatted="false">"Liste zamanında yüklenemedi. Yeniden dene."</string>
+    <string name="ui_c3010f766199" formatted="false">"Listeden kaldır"</string>
+    <string name="ui_df19de30a5ee" formatted="false">"Listeler yükleniyor…"</string>
+    <string name="ui_70efc26144cd" formatted="false">"Listeleri düzenle"</string>
+    <string name="ui_6de133b1eb28" formatted="false">"Listelerin ve kaydedilen videoların korunur."</string>
+    <string name="ui_5c52ee3fc6f7" formatted="false">"Listelerin yükleniyor…"</string>
+    <string name="ui_38e996f0ecfa" formatted="false">"Listene bir ad ver"</string>
+    <string name="ui_b366ba147cb6" formatted="false">"Listeye ekle"</string>
+    <string name="ui_2bee546fbc9c" formatted="false">"Listeye eklendi"</string>
+    <string name="ui_0fff153ad2a7" formatted="false">"Listeyi MP3 indir"</string>
+    <string name="ui_e26cd7235753" formatted="false">"Listeyi indir"</string>
+    <string name="ui_91ef0e5ba376" formatted="false">"Listeyi oluştur"</string>
+    <string name="ui_cc17b507a590" formatted="false">"Listeyi sil"</string>
+    <string name="ui_9586d96a8187" formatted="false">"Listeyi yeniden adlandır"</string>
+    <string name="ui_3a45eca928ae" formatted="false">"MP3 dönüştürülüyor"</string>
+    <string name="ui_a58ec76786b1" formatted="false">"MP3 için uygun ses akışı bulunamadı."</string>
+    <string name="ui_8b945f777d90" formatted="false">"MP3 için uyumlu AAC ses bulunamadı."</string>
+    <string name="ui_41a2b5d607ab" formatted="false">"MP3 yalnızca mono veya stereo sesi destekliyor."</string>
+    <string name="ui_2bad484589ec" formatted="false">"MP3 çıktısı doğrulanamadı."</string>
+    <string name="ui_9e7222b6945a" formatted="false">"MP4 video boyutu desteklenmiyor."</string>
+    <string name="ui_5e338fd095be" formatted="false">"Medya dosyası eksik."</string>
+    <string name="ui_618934a12567" formatted="false">"Medya dosyası tamamlanmadı."</string>
+    <string name="ui_1b59cca33790" formatted="false">"Medya dosyasında veri eksik."</string>
+    <string name="ui_4b2f6e8ce504" formatted="false">"Medya sunucusu geçersiz bir dosya aralığı gönderdi."</string>
+    <string name="ui_2d9747aeeb02" formatted="false">"Medya zamanlaması desteklenmiyor."</string>
+    <string name="ui_a79b44477525" formatted="false">"Medya örneği çok büyük."</string>
+    <string name="ui_7083b5c51325" formatted="false">"Mesaj göndermek için çevrimiçi hesabını bağla."</string>
+    <string name="ui_963e9a514480" formatted="false">"Mesaj kabul edilmedi. Yayın abone/üye kısıtlaması uyguluyor veya hesap doğrulaması istiyor olabilir. Mesajın taslakta korundu."</string>
+    <string name="ui_092bd91bdfc9" formatted="false">"Mesaj yazmak için hesap bağla"</string>
+    <string name="ui_12a9c6438eb8" formatted="false">"Mesajın gönderildiği doğrulanamadı. Tekrar göndermeden sohbeti kontrol et."</string>
+    <string name="ui_54e97aa63599" formatted="false">"Mevcut kütüphaneye birleştirilir."</string>
+    <string name="ui_867b291d28c3" formatted="false">"Müzik"</string>
+    <string name="ui_73187581c335" formatted="false">"Müzik ara"</string>
+    <string name="ui_b557fd1b5229" formatted="false">"Müzik bulunamadı"</string>
+    <string name="ui_2a4159dd5a94" formatted="false">"Müzik önerileri alınamadı."</string>
+    <string name="ui_0d46943f77f5" formatted="false">"Müzik önerileri şu anda alınamıyor."</string>
+    <string name="ui_45e118d0563e" formatted="false">"Normal"</string>
+    <string name="ui_73bf96ece092" formatted="false">"Otomatik"</string>
+    <string name="ui_8829919ba2e9" formatted="false">"Otomatik oynat"</string>
+    <string name="ui_8f62f543ca54" formatted="false">"Otomatik oynatma"</string>
+    <string name="ui_04a02d1e9541" formatted="false">"Oturum cihazdan silindi. Uzaktaki izin doğrulanamadı."</string>
+    <string name="ui_e8d68c76c825" formatted="false">"Oturum cihazdan silindi. Uzaktaki izin kaldırılamadı."</string>
+    <string name="ui_0d65cf909d86" formatted="false">"Oynat veya duraklat"</string>
+    <string name="ui_257255282842" formatted="false">"Oynatma akışı yenilenemedi."</string>
+    <string name="ui_b3a17664aab9" formatted="false">"Oynatma ayarları"</string>
+    <string name="ui_6249d908a81b" formatted="false">"Oynatma ayarlarını kapat"</string>
+    <string name="ui_167b5efe07b2" formatted="false">"Oynatma hızı"</string>
+    <string name="ui_ca961d39e1fc" formatted="false">"Oynatma istatistikleri"</string>
+    <string name="ui_8ff62408759c" formatted="false">"Oynatma komutu uygulanamadı."</string>
+    <string name="ui_a7f88b4a386d" formatted="false">"Oynatma konumu"</string>
+    <string name="ui_872c1fda9c39" formatted="false">"Oynatma listeleri"</string>
+    <string name="ui_16cf970540a4" formatted="false">"Oynatma listesi"</string>
+    <string name="ui_f42ee0b2d3eb" formatted="false">"Oynatma listesine kaydet"</string>
+    <string name="ui_4f1a207de0e6" formatted="false">"Oynatma sırası"</string>
+    <string name="ui_454afdaf61ec" formatted="false">"Oynatma tamamlanamadı. Yeniden deneyebilir veya başka bir video seçebilirsin."</string>
+    <string name="ui_8fc7c197ec70" formatted="false">"Oynatma verisi bekleniyor…"</string>
+    <string name="ui_20861cc8eb56" formatted="false">"Oynatmayı bitir"</string>
+    <string name="ui_ee0dc8144db8" formatted="false">"Oynatmayı takip et"</string>
+    <string name="ui_ae1d0c7f49d2" formatted="false">"Oynatıcı bağlantısı kapandı. Yeniden deneyin."</string>
+    <string name="ui_1f47bd2dad2f" formatted="false">"Oynatıcı kısayolları"</string>
+    <string name="ui_38770a5287ed" formatted="false">"Oynatıcının üstündeki tuşları seç"</string>
+    <string name="ui_28e4aa701d69" formatted="false">"Parlaklık"</string>
+    <string name="ui_474eee76d12b" formatted="false">"Paylaş"</string>
+    <string name="ui_669fe25a324e" formatted="false">"Profil"</string>
+    <string name="ui_fd00bf3fb970" formatted="false">"Profil adı ve fotoğrafı silinir. Cihazdaki kütüphanen ve indirmelerin korunur."</string>
+    <string name="ui_aec14b6b4eb6" formatted="false">"Profil fotoğrafı"</string>
+    <string name="ui_1a47704ede7e" formatted="false">"Profil kaydedilemedi. Yeniden dene."</string>
+    <string name="ui_76fbbbcd298e" formatted="false">"Profil oluştur"</string>
+    <string name="ui_86a53cdf02de" formatted="false">"Profil silinemedi. Yeniden dene."</string>
+    <string name="ui_5223c8b39270" formatted="false">"Profil ve hesap bağlantısı"</string>
+    <string name="ui_ce55a8772e87" formatted="false">"Profil, beğeniler, takipler, listeler ve izleme ilerlemesi"</string>
+    <string name="ui_f22314af2726" formatted="false">"Profili düzenle"</string>
+    <string name="ui_e8c33abad269" formatted="false">"Profilini düzenle"</string>
+    <string name="ui_872202f0a19a" formatted="false">"RAM kullanımı ve indirme bağlantısı"</string>
+    <string name="ui_0b6b93259724" formatted="false">"RAM önbelleğini temizle"</string>
+    <string name="ui_38cf38d18959" formatted="false">"ReVanced microG bu Android profilinde bulunamadı. Resmi sürümü kurup WeTube’a dön."</string>
+    <string name="ui_b36ac55de374" formatted="false">"Renk çemberi"</string>
+    <string name="ui_946207e1b667" formatted="false">"Resmi indirme sayfası"</string>
+    <string name="ui_78408d175dbb" formatted="false">"Resmi sayfada aç"</string>
+    <string name="ui_b42274960c4b" formatted="false">"Sana ait bir isim ve fotoğraf seç."</string>
+    <string name="ui_e436489db9f8" formatted="false">"Sarı"</string>
+    <string name="ui_28d6dded5305" formatted="false">"Sağa taşı"</string>
+    <string name="ui_3b08901dbe63" formatted="false">"Servis doğrulama istedi. Bir süre sonra yeniden dene."</string>
+    <string name="ui_e8bff35eaed7" formatted="false">"Ses"</string>
+    <string name="ui_56d3f128304b" formatted="false">"Ses MP3 biçimine dönüştürülemedi."</string>
+    <string name="ui_95f329cf338d" formatted="false">"Ses MP3 olarak dönüştürülüyor"</string>
+    <string name="ui_4c67e22f8466" formatted="false">"Ses dili"</string>
+    <string name="ui_e7ef51b04899" formatted="false">"Ses çözücüsü uyumlu PCM vermedi."</string>
+    <string name="ui_470e3807fd75" formatted="false">"Ses çözümleme zaman aşımına uğradı."</string>
+    <string name="ui_892ab04add64" formatted="false">"Ses, görünüm ve oynatma tercihleri"</string>
+    <string name="ui_a216f6d425c4" formatted="false">"Sesli ara"</string>
+    <string name="ui_eb5c10edf622" formatted="false">"Sesli arama"</string>
+    <string name="ui_680e1c6a55b2" formatted="false">"Sesli indir"</string>
+    <string name="ui_79014e85d791" formatted="false">"Sessiz video önizlemesi"</string>
+    <string name="ui_71959a403083" formatted="false">"Seçili düğme rengi"</string>
+    <string name="ui_d528ff133ae4" formatted="false">"Seçili düğme önizlemesi"</string>
+    <string name="ui_e78bea5f895c" formatted="false">"Shorts bulunamadı"</string>
+    <string name="ui_98ccbd1b4582" formatted="false">"Silme işlemi doğrulanamadı. Listeyi yenileyerek kontrol et; yalnızca kendi listelerini silebilirsin."</string>
+    <string name="ui_b41414cd41b2" formatted="false">"Sohbet hazırlanıyor…"</string>
+    <string name="ui_bcf99b3b1808" formatted="false">"Sohbet oturumu başlatılamadı. Yeniden deneyebilirsin."</string>
+    <string name="ui_7b67cae11d25" formatted="false">"Sohbet yenilenemedi. İnternet bağlantını kontrol et."</string>
+    <string name="ui_8043a5ca61b6" formatted="false">"Sohbeti yeniden bağla"</string>
+    <string name="ui_3b653c60bac9" formatted="false">"Sola taşı"</string>
+    <string name="ui_4e654c0c34d1" formatted="false">"Sonraki video"</string>
+    <string name="ui_79546ae30738" formatted="false">"Sonraki video sayacı"</string>
+    <string name="ui_cdf964e758d0" formatted="false">"Sonuç bulunamadı"</string>
+    <string name="ui_8d939634449b" formatted="false">"SponsorBlock’a yalnızca video hash öneki gönderilir. Bölüm bulunamazsa oynatma normal sürer."</string>
+    <string name="ui_e1dcca94456c" formatted="false">"Sunucu desteklenen MP4 dosyası döndürmedi."</string>
+    <string name="ui_84795cd6d935" formatted="false">"Sunucu paralel dosya aralıklarını desteklemiyor."</string>
+    <string name="ui_3ee7a710f9d7" formatted="false">"Süre / sıralama"</string>
+    <string name="ui_f32ae8114b19" formatted="false">"Süre: kısadan uzuna"</string>
+    <string name="ui_6603a0f24f52" formatted="false">"Sürükle · İki parmakla yakınlaştır"</string>
+    <string name="ui_8fb7f0b25ed6" formatted="false">"Sıfırla"</string>
+    <string name="ui_cf53d6531579" formatted="false">"Sık dinlediğin listeleri buraya sabitle."</string>
+    <string name="ui_e667b7ab0cd6" formatted="false">"Sırada"</string>
+    <string name="ui_bc5a0322436b" formatted="false">"Sırada aşağı taşı"</string>
+    <string name="ui_e64a76928040" formatted="false">"Sırada yukarı taşı"</string>
+    <string name="ui_2b7ce7ba4788" formatted="false">"Sıradaki video açılamadı. Yeniden deneyin."</string>
+    <string name="ui_ab50de14a03e" formatted="false">"Sıradaki videolar"</string>
+    <string name="ui_727667589e76" formatted="false">"Sıradan kaldır"</string>
+    <string name="ui_7f1ffd97be9e" formatted="false">"Sıralama bütün videoları bir kez içermeli."</string>
+    <string name="ui_bad5683602eb" formatted="false">"Sıralamayı kilitle"</string>
+    <string name="ui_8d502ed72e38" formatted="false">"Sığdır"</string>
+    <string name="ui_a7e98d086b6c" formatted="false">"Takip ettiğin kanaldan yeni video"</string>
+    <string name="ui_68145722534f" formatted="false">"Takip ettiğin kanallardaki yeni videolar için bildirimlere izin ver."</string>
+    <string name="ui_fb60947a0870" formatted="false">"Takip ettiğin kanalları kontrol et"</string>
+    <string name="ui_75e4f1ced61d" formatted="false">"Takip ettiğin kanalların yeni videoları burada görünür."</string>
+    <string name="ui_462db94dd2b6" formatted="false">"Takipleri şimdi güncelle"</string>
+    <string name="ui_5c1fca99cfda" formatted="false">"Tam ekrandan çık"</string>
+    <string name="ui_4907da92ebb5" formatted="false">"Tam video ve ses dosyası doğrulanamadı."</string>
+    <string name="ui_fa59e8d4f6e2" formatted="false">"Tamamladığın videolar bu listeden otomatik kaldırılır."</string>
+    <string name="ui_ae447a40bd72" formatted="false">"Tarayıcı açılamadı."</string>
+    <string name="ui_167b44773418" formatted="false">"Tema, renkler ve düğme düzeni"</string>
+    <string name="ui_1b39cdb57714" formatted="false">"Transkript yüklenemedi."</string>
+    <string name="ui_b6ed01bfe63d" formatted="false">"Transkripti göster"</string>
+    <string name="ui_439f1e672573" formatted="false">"Tüm abonelikler"</string>
+    <string name="ui_8e6f59514b39" formatted="false">"Tüm bildirimler"</string>
+    <string name="ui_97c00a654d04" formatted="false">"Tüm indirmelere devam et"</string>
+    <string name="ui_f275477f71bc" formatted="false">"Tüm indirmeleri duraklat"</string>
+    <string name="ui_6edd167fea20" formatted="false">"Tüm süreler"</string>
+    <string name="ui_7e07d1c309d0" formatted="false">"Tüm sıra"</string>
+    <string name="ui_8daf748e7123" formatted="false">"Tümü"</string>
+    <string name="ui_ad97ef4b1143" formatted="false">"Türkçe müzik"</string>
+    <string name="ui_eaba0850c049" formatted="false">"Uygulama hakkında"</string>
+    <string name="ui_7dd1783b2e50" formatted="false">"Uyku zamanlayıcısı"</string>
+    <string name="ui_d6c79520c9fa" formatted="false">"Varsayılan"</string>
+    <string name="ui_e4f736ad32ce" formatted="false">"Varsayılana döndür"</string>
+    <string name="ui_03e3511cf822" formatted="false">"Varsayılanlara dön"</string>
+    <string name="ui_14d2482077ea" formatted="false">"Vazgeç"</string>
+    <string name="ui_0e08bcb6209f" formatted="false">"Verilen hesap izni bu işlem için yetersiz."</string>
+    <string name="ui_bc17c1f0179a" formatted="false">"Video"</string>
+    <string name="ui_3c63a43f95b6" formatted="false">"Video and audio transfer"</string>
+    <string name="ui_609c4f5916f2" formatted="false">"Video açılamadı"</string>
+    <string name="ui_b6b21ab5470d" formatted="false">"Video bağlantısı"</string>
+    <string name="ui_3e0f4d891b6e" formatted="false">"Video bağlantısı tamamlanamadı. Yeniden deneyebilirsin."</string>
+    <string name="ui_e624a35b38d0" formatted="false">"Video bağlantısı yenilenemedi. Yeniden deneyebilirsin."</string>
+    <string name="ui_d6ec65d099b1" formatted="false">"Video beğenisi"</string>
+    <string name="ui_a8ed70833bc4" formatted="false">"Video bilgileri okunamadı"</string>
+    <string name="ui_5de88ccc95fb" formatted="false">"Video bilgileri okunamadı. Kaynak biçimi değişmiş olabilir; uygulama güncellemesi gerekebilir."</string>
+    <string name="ui_6303046cfdb6" formatted="false">"Video bilgisi bulunamadı."</string>
+    <string name="ui_3a76af38fa4e" formatted="false">"Video bitince"</string>
+    <string name="ui_cfeba36f9a30" formatted="false">"Video bitince ilgili videoya devam et."</string>
+    <string name="ui_1eae19f07508" formatted="false">"Video bulunamadı."</string>
+    <string name="ui_25ba8db77230" formatted="false">"Video hesabındaki listeden kaldırıldı."</string>
+    <string name="ui_57790b071e20" formatted="false">"Video hesabındaki listeye eklendi."</string>
+    <string name="ui_305ebd3e6392" formatted="false">"Video kaldırılmış, gizli veya bu oturumda erişilemiyor olabilir."</string>
+    <string name="ui_f11a64653f2c" formatted="false">"Video kalitesi"</string>
+    <string name="ui_156084410e4f" formatted="false">"Video kaydediliyor"</string>
+    <string name="ui_aaf2b53f22bc" formatted="false">"Video kaydı bulunamadı."</string>
+    <string name="ui_f7b39830b592" formatted="false">"Video listede bulunamadı. Listeyi yenileyip tekrar dene."</string>
+    <string name="ui_291128c1c584" formatted="false">"Video menüsünden Daha sonra izle seçeneğini kullan."</string>
+    <string name="ui_d1ce5b0dd71b" formatted="false">"Video menüsünden desteklenen videoları çevrimdışı kaydedebilirsin."</string>
+    <string name="ui_5165a3a064e6" formatted="false">"Video seç"</string>
+    <string name="ui_35fd9dc7cafe" formatted="false">"Video seçenekleri"</string>
+    <string name="ui_008d555ece45" formatted="false">"Video transfer"</string>
+    <string name="ui_914e4b6b4540" formatted="false">"Video ve ses birleştiriliyor"</string>
+    <string name="ui_4a6c55a59b7a" formatted="false">"Video veya ses verisi eksik."</string>
+    <string name="ui_1eaf77de68d5" formatted="false">"Video yükleniyor"</string>
+    <string name="ui_a98b94fbbf9f" formatted="false">"Video önerilerden gizlendi."</string>
+    <string name="ui_a87c5ddf5ae6" formatted="false">"Video, kanal veya oynatma listesi bul."</string>
+    <string name="ui_731ba6082eaa" formatted="false">"Videolar geçmişinden silinmez."</string>
+    <string name="ui_5aa74579f4d3" formatted="false">"Videolar yükleniyor"</string>
+    <string name="ui_47fccf299d4a" formatted="false">"Videoyu paylaş"</string>
+    <string name="ui_ddc403a76ecf" formatted="false">"WeTube indirmesi"</string>
+    <string name="ui_198b73dca92e" formatted="false">"Yalnızca HTTPS YouTube bağlantıları destekleniyor."</string>
+    <string name="ui_3b07684a9c63" formatted="false">"Yalnızca Wi-Fi ile indir"</string>
+    <string name="ui_ea444c82d3d9" formatted="false">"Yalnızca bağlantıyı paylaştığın kişiler görebilir."</string>
+    <string name="ui_6862069aade6" formatted="false">"Yanıt gönderildi."</string>
+    <string name="ui_154946555e24" formatted="false">"Yanıtla"</string>
+    <string name="ui_efa9d6076178" formatted="false">"Yanıtlar"</string>
+    <string name="ui_dd29a980cacb" formatted="false">"Yanıtı iptal et"</string>
+    <string name="ui_85e49e2ffac1" formatted="false">"Yayın sona ermiş. Canlı sohbet yerine video yorumlarını kullanabilirsin."</string>
+    <string name="ui_1d089d0dd437" formatted="false">"Yazı rengi"</string>
+    <string name="ui_47bc88d3ef6d" formatted="false">"Yazı tipi"</string>
+    <string name="ui_a3dea6d6fdb2" formatted="false">"Yaş kısıtlamalı video (18+)"</string>
+    <string name="ui_4de88c0808c7" formatted="false">"Yedek dışa aktarıldı"</string>
+    <string name="ui_909593f6908b" formatted="false">"Yedek içe aktarıldı"</string>
+    <string name="ui_1cde9eaa3562" formatted="false">"Yedek çok büyük."</string>
+    <string name="ui_2e2cee9dbee3" formatted="false">"Yedekteki fotoğraf geçersiz."</string>
+    <string name="ui_941a0f2dd9e1" formatted="false">"Yedekteki fotoğraf çok büyük."</string>
+    <string name="ui_7a0032c4bb76" formatted="false">"Yedekteki profil adı geçersiz."</string>
+    <string name="ui_1051addaca83" formatted="false">"Yedeği içe aktar"</string>
+    <string name="ui_74112cd34c88" formatted="false">"Yeni liste"</string>
+    <string name="ui_ced0a0713fc7" formatted="false">"Yeni liste oluştur"</string>
+    <string name="ui_38200c57c7f9" formatted="false">"Yeni oynatma listesi"</string>
+    <string name="ui_01d801a96aaf" formatted="false">"Yeni video bildirimleri"</string>
+    <string name="ui_ddc7a2260e85" formatted="false">"Yeni videolar"</string>
+    <string name="ui_641025d87062" formatted="false">"Yeni videolar ve izleme ilerlemesi geçmişe eklenmez."</string>
+    <string name="ui_3a01db22088e" formatted="false">"Yeni videolar · Sessiz"</string>
+    <string name="ui_ea62ecf072a8" formatted="false">"Yeni videolardan haberdar ol."</string>
+    <string name="ui_0efbde1da005" formatted="false">"Yeni çevrimdışı profil"</string>
+    <string name="ui_274b8d358776" formatted="false">"Yeni öneriler için yenile"</string>
+    <string name="ui_b1e46a03d9db" formatted="false">"Yeniden adlandır"</string>
+    <string name="ui_fc1374ee8bc4" formatted="false">"Yeniden aç"</string>
+    <string name="ui_d9637448ce4d" formatted="false">"Yeniden bağlanılıyor"</string>
+    <string name="ui_d96318a53b01" formatted="false">"Yeniden deneyebilir veya ayrıntılara bakabilirsin."</string>
+    <string name="ui_fcaa0c2d547b" formatted="false">"Yetkilendirme süresi doldu. Hesabını yeniden bağla."</string>
+    <string name="ui_8b21daebf1ca" formatted="false">"Yeşil"</string>
+    <string name="ui_e79f8781b230" formatted="false">"Yorum bulunamadı"</string>
+    <string name="ui_f9caa866d7f2" formatted="false">"Yorum gönderildi."</string>
+    <string name="ui_e92b89252a2a" formatted="false">"Yorum için hesap iznini yenile"</string>
+    <string name="ui_87104e456c7e" formatted="false">"Yorum yazmak için hesap bağla"</string>
+    <string name="ui_0edfb9e14730" formatted="false">"Yorumlara dön"</string>
+    <string name="ui_524b9438c944" formatted="false">"Yorumu gönder"</string>
+    <string name="ui_d305fcb0fa99" formatted="false">"YouTube abonelikleri boş veya bu oturumda erişilemiyor."</string>
+    <string name="ui_4bb14b747d7e" formatted="false">"YouTube abonelikleri yüklenemedi."</string>
+    <string name="ui_6e18b0b71dc8" formatted="false">"YouTube bu hesap işlemini kabul etmedi."</string>
+    <string name="ui_c49efa72e340" formatted="false">"YouTube geçmişi ve abonelikleri yüklenecek. WeTube yeniden açılsın mı?"</string>
+    <string name="ui_00a35916b5b8" formatted="false">"YouTube hesabı"</string>
+    <string name="ui_5698f0aa3d3b" formatted="false">"YouTube hesabındaki veriler silinmez. Cihazdaki profilin ve indirmelerin korunur."</string>
+    <string name="ui_98ed775bf982" formatted="false">"YouTube hesabını bağla"</string>
+    <string name="ui_05564b4b4d34" formatted="false">"YouTube izleme geçmişi boş veya bu oturumda erişilemiyor."</string>
+    <string name="ui_36c2767b75a6" formatted="false">"YouTube izleme geçmişi yüklenemedi."</string>
+    <string name="ui_e979daa86a4c" formatted="false">"YouTube izleme kayıt adresi vermedi."</string>
+    <string name="ui_5dee9d224f99" formatted="false">"YouTube kaydetme işlemini doğrulamadı."</string>
+    <string name="ui_d36de83b4f31" formatted="false">"YouTube kitaplığın"</string>
+    <string name="ui_9a7a923cfa36" formatted="false">"YouTube liste oluşturmayı doğrulamadı. Hesabını yenileyerek kontrol et."</string>
+    <string name="ui_770dc1037320" formatted="false">"YouTube listeye eklemeyi doğrulamadı. Hesabındaki listeyi kontrol et."</string>
+    <string name="ui_59e47510761c" formatted="false">"Yukarı taşı"</string>
+    <string name="ui_92f7b859ad67" formatted="false">"Yüklenen sonuçlarda"</string>
+    <string name="ui_1c91ec8fd045" formatted="false">"bağlantı"</string>
+    <string name="ui_f5d205c1dce6" formatted="false">"bulunamadı"</string>
+    <string name="ui_599864895ff0" formatted="false">"devre dışı"</string>
+    <string name="ui_51dcc6423914" formatted="false">"etkin değil"</string>
+    <string name="ui_c02537e8ab29" formatted="false">"görünmüyor"</string>
+    <string name="ui_852eb744f320" formatted="false">"hazır değil"</string>
+    <string name="ui_39b96b488ade" formatted="false">"kurulamadı"</string>
+    <string name="ui_3d720beb81b0" formatted="false">"microG ayarlarını aç"</string>
+    <string name="ui_72761bf31070" formatted="false">"microG bağlantısı"</string>
+    <string name="ui_eac0383206c4" formatted="false">"microG bağlantısı ve ayarları"</string>
+    <string name="ui_8cd83d947184" formatted="false">"microG bağlantısını kontrol et"</string>
+    <string name="ui_815af108a5e4" formatted="false">"microG bildirimlerini kontrol et; ek doğrulama istenmiş olabilir."</string>
+    <string name="ui_f76e48b690b8" formatted="false">"microG devre dışı. Android uygulama ayarlarından etkinleştirip tekrar kontrol et."</string>
+    <string name="ui_a70d8cabeeb3" formatted="false">"microG hesabında yeniden doğrulama gerekiyor. Doğrulamayı microG içinde tamamla."</string>
+    <string name="ui_1063903f04ae" formatted="false">"microG hesap hizmeti hazır değil. Bağlantı seçeneklerini kontrol et."</string>
+    <string name="ui_efba7e8e11b2" formatted="false">"microG ile yorum yanıtı gönderilemiyor."</string>
+    <string name="ui_05fdde7c0e71" formatted="false">"microG içinde hesabını ekleyip WeTube’a dön; kurulumu yeniden kontrol et."</string>
+    <string name="ui_6b016d17e9f7" formatted="false">"microG kurulu, ancak hesap hizmeti Android’de görünmüyor. microG’yi bir kez aç, güncelliğini kontrol et; gerekirse telefonu yeniden başlat."</string>
+    <string name="ui_b0efd52df6ca" formatted="false">"microG’nin güncel ve WeTube ile uyumlu sürümünü kontrol et."</string>
+    <string name="ui_a56baf70e878" formatted="false">"microG’yi açıp hesabının hazır olduğunu ve bekleyen doğrulama olmadığını kontrol et."</string>
+    <string name="ui_ec539b177537" formatted="false">"profile action"</string>
+    <string name="ui_77a7894a268f" formatted="false">"tamamlamadı"</string>
+    <string name="ui_c910c2ec7fc4" formatted="false">"tamamlanamadı"</string>
+    <string name="ui_ce635f602341" formatted="false">"tamamlanmadı"</string>
+    <string name="ui_1c3994004174" formatted="false">"tamamlayamadı"</string>
+    <string name="ui_945da7b75d6f" formatted="false">"ulaşılamadı"</string>
+    <string name="ui_ab8311d370f5" formatted="false">"uygulama kaydı"</string>
+    <string name="ui_0e7ffd1a7ca9" formatted="false">"uygulama kimliği"</string>
+    <string name="ui_2b8dd8d216cb" formatted="false">"yanıt"</string>
+    <string name="ui_33da1aaf91c4" formatted="false">"yüklenemedi"</string>
+    <string name="ui_1b237bb3a964" formatted="false">"zaman aşımı"</string>
+    <string name="ui_e5af6811a64e" formatted="false">"} için cihazdaki çevrimdışı kopya kaldırılır."</string>
+    <string name="ui_8d5c8b91fad1" formatted="false">"Çalma listelerin"</string>
+    <string name="ui_cf6cb23c8c18" formatted="false">"Çevrimdışı"</string>
+    <string name="ui_1168a74b78b2" formatted="false">"Çevrimdışı dosya"</string>
+    <string name="ui_7029841baf30" formatted="false">"Çevrimdışı dosya uygulamanın indirme klasöründe bulunamadı."</string>
+    <string name="ui_29a6290cbbb6" formatted="false">"Çevrimdışı oynat"</string>
+    <string name="ui_531b28d9d88a" formatted="false">"Çevrimdışı profil silinsin mi?"</string>
+    <string name="ui_d61f17a6fbff" formatted="false">"Çevrimdışı profili sil"</string>
+    <string name="ui_cb0df19f4e4f" formatted="false">"Çevrimdışı video bulunamadı."</string>
+    <string name="ui_06c59df07e09" formatted="false">"Çift dokunarak sarma"</string>
+    <string name="ui_eeee6fe9bd5f" formatted="false">"Çok fazla yönlendirme."</string>
+    <string name="ui_ba2c2eaaf36b" formatted="false">"Ölçümlü mobil bağlantıda indirmeler bekler."</string>
+    <string name="ui_cbdd13a92f3a" formatted="false">"Önceki"</string>
+    <string name="ui_d24654414297" formatted="false">"Önceki video"</string>
+    <string name="ui_226acb583ad6" formatted="false">"Öne taşı"</string>
+    <string name="ui_ce40287d572a" formatted="false">"Öneri tercihleri sıfırlansın mı?"</string>
+    <string name="ui_6a412a12a51d" formatted="false">"Öneri tercihlerini sıfırla"</string>
+    <string name="ui_d992e40237c1" formatted="false">"Önerilen · değiştirmek için dokun"</string>
+    <string name="ui_3ca5bbd5e898" formatted="false">"Önerilenler"</string>
+    <string name="ui_d235cb2047b6" formatted="false">"Öneriler yenilenemedi."</string>
+    <string name="ui_17a92e342c15" formatted="false">"Önerilerini oluşturalım"</string>
+    <string name="ui_4aaa9f3d328d" formatted="false">"Özel"</string>
+    <string name="ui_7f900525af36" formatted="false">"Özel renk paleti"</string>
+    <string name="ui_af3acc8066b3" formatted="false">"Özel renk paleti oluştur"</string>
+    <string name="ui_7ad6df38b8f1" formatted="false">"Üyelik veya satın alma gerekiyor"</string>
+    <string name="ui_37998e523d05" formatted="false">"İleriye hazırlanan kapaklar RAM’de tutulur. Sistem gerektiğinde belleği boşaltabilir."</string>
+    <string name="ui_70c79ed9e48f" formatted="false">"İndir"</string>
+    <string name="ui_f9c5262f71da" formatted="false">"İndirildi"</string>
+    <string name="ui_10e8d35e0d0d" formatted="false">"İndirilebilir altyazı bulunamadı."</string>
+    <string name="ui_bef4e5dee9c5" formatted="false">"İndirilen dosya okunamadı"</string>
+    <string name="ui_8982373cf47b" formatted="false">"İndirilen dosyalar: %.1f MB"</string>
+    <string name="ui_aedef1a1961a" formatted="false">"İndirilenler"</string>
+    <string name="ui_205e281d5163" formatted="false">"İndiriliyor"</string>
+    <string name="ui_147ff86fb6b7" formatted="false">"İndirme ağı güncellenemedi. Yeniden devam ettir."</string>
+    <string name="ui_03ff63c5d6be" formatted="false">"İndirme başlatılamadı. Yeniden dene."</string>
+    <string name="ui_c835f74ab64d" formatted="false">"İndirme boyutu şu anda okunamadı."</string>
+    <string name="ui_866b834048ca" formatted="false">"İndirme dosyaya kaydedildi."</string>
+    <string name="ui_53d816895f5c" formatted="false">"İndirme durdu. Kaldığı yerden devam ettirebilirsin."</string>
+    <string name="ui_c04bcbd3612c" formatted="false">"İndirme durumu"</string>
+    <string name="ui_8f998eaa8630" formatted="false">"İndirme hazırlanıyor"</string>
+    <string name="ui_21a1b74bcd15" formatted="false">"İndirme henüz tamamlanmadı."</string>
+    <string name="ui_aab571222f39" formatted="false">"İndirme için MP4/AAC ses bulunamadı."</string>
+    <string name="ui_9c9d2b207644" formatted="false">"İndirme için uygun MP4 video bulunamadı."</string>
+    <string name="ui_95f6e0cb834b" formatted="false">"İndirme kesildi veya medya biçimi desteklenmiyor. Yeniden devam ettir."</string>
+    <string name="ui_c6a9492da7d7" formatted="false">"İndirme kuyruğa eklenemedi. Yeniden dene."</string>
+    <string name="ui_60e57f5bc018" formatted="false">"İndirme seçenekleri"</string>
+    <string name="ui_ca24bd4987ac" formatted="false">"İndirme seçenekleri alınamadı."</string>
+    <string name="ui_ad912fd7a876" formatted="false">"İndirme seçeneği yok"</string>
+    <string name="ui_b9877453125b" formatted="false">"İndirme silinsin mi?"</string>
+    <string name="ui_c2aad9627d26" formatted="false">"İndirme tamamlanamadı"</string>
+    <string name="ui_c9e648f55f46" formatted="false">"İndirme tercihleri kaydedilemedi."</string>
+    <string name="ui_46ba9f8ecad9" formatted="false">"İndirme yok"</string>
+    <string name="ui_f802a1378ecb" formatted="false">"İndirmeler"</string>
+    <string name="ui_8807a78242e9" formatted="false">"İndirmeyi sil"</string>
+    <string name="ui_3b73f1327b60" formatted="false">"İnternet ayarları"</string>
+    <string name="ui_931f4d6f1ca5" formatted="false">"İnternet bağlantısı yok. İndirilen videolarını izleyebilirsin."</string>
+    <string name="ui_d76885613591" formatted="false">"İnternet bağlantısını kontrol edip yeniden dene. Hizmet görünmüyorsa telefonu yeniden başlat."</string>
+    <string name="ui_85e2d0874200" formatted="false">"İptal"</string>
+    <string name="ui_192abb051b7f" formatted="false">"İptal et"</string>
+    <string name="ui_d2abd1ed8be7" formatted="false">"İsim"</string>
+    <string name="ui_ce3c3fc19e0b" formatted="false">"İsim ve fotoğraf bu cihazda saklanır."</string>
+    <string name="ui_3e565469ded1" formatted="false">"İzlediğin videolar burada görünür."</string>
+    <string name="ui_80decb5d7859" formatted="false">"İzleme bildirildi; YouTube geçmişinde görünmesi henüz doğrulanmadı."</string>
+    <string name="ui_3542142f887c" formatted="false">"İzleme geçmişi"</string>
+    <string name="ui_36c377c75e4f" formatted="false">"İzleme geçmişini duraklat"</string>
+    <string name="ui_8b84f2935c29" formatted="false">"İzlendi"</string>
+    <string name="ui_12f60adcb186" formatted="false">"İzlenen video Daha Sonra İzle’den kaldırılamadı. Daha sonra yeniden deneyebilirsin."</string>
+    <string name="ui_051d132e4dfd" formatted="false">"İzleyecek bir şey bul"</string>
+    <string name="ui_e726272e3580" formatted="false">"İçe aktar"</string>
+    <string name="ui_24dcb0f2a2ee" formatted="false">"İçerik kullanılamıyor veya kaldırılmış."</string>
+    <string name="ui_e62b497696ce" formatted="false">"İçerik sahibi erişimi belirli hesaplarla sınırlamış. Resmi sayfada erişim izni olan hesabınla kontrol et."</string>
+    <string name="ui_08b9bcb4260e" formatted="false">"İçeriğe şu anda ulaşılamıyor. Bağlantını kontrol edip yeniden dene."</string>
+    <string name="ui_149f860ecd34" formatted="false">"İşaretlenen sponsor bölümlerini atla."</string>
+    <string name="ui_43ae0014eb2b" formatted="false">"İşaretlenmiş giriş ve kapanış bölümlerini atla."</string>
+    <string name="ui_6707d3ba4b32" formatted="false">"İşlem sırası dolu. Biraz sonra yeniden dene."</string>
+    <string name="ui_6ff95d8bd976" formatted="false">"İşlem tamamlanamadı."</string>
+    <string name="ui_d969496955e4" formatted="false">"Şarkı veya sanatçı ara"</string>
+    <string name="ui_dc8e5d8dd06a" formatted="false">"Şarkılar"</string>
+    <string name="ui_1017e01c06ec" formatted="false">"Şifreli medya örnekleri desteklenmiyor."</string>
+    <string name="ui_da360fb5f799" formatted="false">"Şifreli ses örnekleri desteklenmiyor."</string>
+    <string name="ui_88cedbc53a9b" formatted="false">"Şimdi değil"</string>
+    <string name="ui_23da1ad49b1a" formatted="false">"Şimdi oynat"</string>
+    <string name="ui_7068865da538" formatted="false">"Şu anda yenilenemedi. Kayıtlı içerik gösteriliyor."</string>
+    <string name="ui_d43fd6372d74" formatted="false">" · Yaklaşık %1$s dk %2$s sn"</string>
+    <string name="ui_787308d213a0" formatted="false">"%1$s abonelik · %2$s liste"</string>
+    <string name="ui_7ebb2bbbc585" formatted="false">"%1$s altyazı çevrimdışı kullanım için hazır."</string>
+    <string name="ui_14604c0c6383" formatted="false">"%1$s dakikadır Shorts izliyorsun."</string>
+    <string name="ui_b450e5116fa7" formatted="false">"%1$s görüntüleme"</string>
+    <string name="ui_9118a0d38533" formatted="false">"%1$s indir"</string>
+    <string name="ui_455d569a6481" formatted="false">"%1$s izleme kaydı işlendi."</string>
+    <string name="ui_ac61e7eb1c95" formatted="false">"%1$s için cihazdaki çevrimdışı kopya kaldırılır."</string>
+    <string name="ui_2ce5d0a4a2be" formatted="false">"%1$s liste seçenekleri"</string>
+    <string name="ui_ec8837b81a1e" formatted="false">"%1$s listesi YouTube hesabından da silinir. Listedeki videolar korunur."</string>
+    <string name="ui_ec0bf3ff59bb" formatted="false">"%1$s listesindeki %2$s şarkı MP3 olarak indirme kuyruğuna eklenecek. Hazır veya kuyrukta olanlar atlanır."</string>
+    <string name="ui_661d3d099077" formatted="false">"%1$s listesini oynat"</string>
+    <string name="ui_335841045456" formatted="false">"%1$s saniye"</string>
+    <string name="ui_c3705539f753" formatted="false">"%1$s seçenekleri"</string>
+    <string name="ui_48a15ac16353" formatted="false">"%1$s takip · %2$s liste"</string>
+    <string name="ui_376d655e6714" formatted="false">"%1$s video"</string>
+    <string name="ui_527407acf521" formatted="false">"%1$s · Oynatma listesi"</string>
+    <string name="ui_ea3f7c1df0cf" formatted="false">"%1$s şarkı kuyruğa eklendi · %2$s atlandı"</string>
+    <string name="ui_a7edeb513502" formatted="false">"%1$sp indirme seçeneği artık kullanılamıyor."</string>
+    <string name="ui_c6343398a1dd" formatted="false">"%1$sp seçildi · %2$sp oynatılıyor"</string>
+    <string name="ui_504b5f17ba68" formatted="false">"Abonelikler"</string>
+    <string name="ui_6f98bb3c701e" formatted="false">"Ana Sayfa"</string>
+    <string name="ui_b07bcee1b971" formatted="false">"Ara"</string>
+    <string name="ui_872568a2c611" formatted="false">"Arka plan opaklığı · %%%1$s"</string>
+    <string name="ui_e3258c515ad0" formatted="false">"Ayarlar"</string>
+    <string name="ui_ef68bc829cbc" formatted="false">"Bildirimler"</string>
+    <string name="ui_37859c3a549f" formatted="false">"CANLI"</string>
+    <string name="ui_3e1662fd9338" formatted="false">"Canlı · −%1$s"</string>
+    <string name="ui_8f887bef6ec4" formatted="false">"Canlıya dön · −%1$s"</string>
+    <string name="ui_acc8c9e36f29" formatted="false">"Durdur"</string>
+    <string name="ui_350b4bab1e83" formatted="false">"GPL-3.0 • NewPipeExtractor • AndroidX Media3\nSponsorBlock topluluk verileri kullanılır."</string>
+    <string name="ui_4928cfc92f64" formatted="false">"Geri"</string>
+    <string name="ui_7db89ca4b8d2" formatted="false">"Gizli"</string>
+    <string name="ui_493c80d6aebc" formatted="false">"Gizli mod"</string>
+    <string name="ui_134dcfa0f5d8" formatted="false">"Hesap hizmeti işlemi kabul etmedi (%1$s)."</string>
+    <string name="ui_5ccfb11288bd" formatted="false">"Kanal"</string>
+    <string name="ui_9e6ecd59558f" formatted="false">"Kapat"</string>
+    <string name="ui_b809440772a6" formatted="false">"Kaydet"</string>
+    <string name="ui_ff0b311ffb0c" formatted="false">"Kurulu · Görünen hesap: %1$s"</string>
+    <string name="ui_b03c096b09bd" formatted="false">"Listeler"</string>
+    <string name="ui_c9fa5f3320f9" formatted="false">"Medya sunucusu isteği reddetti (%1$s)."</string>
+    <string name="ui_d13ec380628a" formatted="false">"Onayla"</string>
+    <string name="ui_6025c18889fc" formatted="false">"Oynat"</string>
+    <string name="ui_f422ba85db54" formatted="false">"Sen"</string>
+    <string name="ui_353ad5e3937a" formatted="false">"Sil"</string>
+    <string name="ui_1e13055a8cb7" formatted="false">"Sonraki video · %1$s"</string>
+    <string name="ui_c92cc824ee72" formatted="false">"SponsorBlock"</string>
+    <string name="ui_43055fe9aa1c" formatted="false">"Sunucu indirmeyi desteklemiyor (%1$s)."</string>
+    <string name="ui_617cee8607e1" formatted="false">"Tam ekran"</string>
+    <string name="ui_f671b4a05a67" formatted="false">"Tüm abonelikler (%1$s kanal)"</string>
+    <string name="ui_a0c92de7999c" formatted="false">"Yanıtla · %1$s"</string>
+    <string name="ui_036888411415" formatted="false">"Yanıtları göster (%1$s)"</string>
+    <string name="ui_7a86bc46275a" formatted="false">"Yayınlanma: %1$s"</string>
+    <string name="ui_344453ee9ad1" formatted="false">"Yazı boyutu · %1$s"</string>
+    <string name="ui_255b90eda4ce" formatted="false">"Yenile"</string>
+    <string name="ui_0360f900b2d8" formatted="false">"ağ"</string>
+    <string name="ui_6a24bfe3d373" formatted="false">"İzleme eşitlenemedi: %1$s"</string>
+    <string name="ui_9d6dda839dec" formatted="false">"İzleme ilerlemesi yüzde %1$s"</string>
+    <string name="ui_a53468ed64a8" formatted="false">"Şimdi oynatılıyor · %1$s"</string>
+    <string name="ui_246ef60891a0" formatted="false">"Oyun"</string>
+    <string name="ui_e194b235675d" formatted="false">"Dil"</string>
+    <string name="ui_699c3720ceae" formatted="false">"Cihaz dili"</string>
+    <string name="ui_efaad145ca77" formatted="false">"Türkçe"</string>
+    <string name="ui_9550c2db312f" formatted="false">"İngilizce"</string>
+    <string name="ui_649df08a448e" formatted="false">"English"</string>
+    <string name="ui_78c134bfa427" formatted="false">"Uygulama dili"</string>
+    <string name="ui_c4f6c94c1264" formatted="false">"Cihaz dilini kullan veya uygulama için başka bir dil seç."</string>
+    <string name="ui_26a411b0b5a8" formatted="false">"Listelerin"</string>
+    <string name="ui_4c287b4cf04e" formatted="false">"Verileri yenile"</string>
+    <string name="ui_a92c8ed978c6" formatted="false">"Yedekle"</string>
+    <string name="ui_ca2f77a3a651" formatted="false">"Yeniden kontrol et"</string>
+    <string name="ui_39827b8e4f46" formatted="false">"Kurulumu yeniden kontrol et"</string>
+    <string name="ui_34f30fe2ab73" formatted="false">"Üst menü"</string>
+    <string name="ui_e725336ca7a5" formatted="false">"Arama"</string>
+    <string name="ui_9fbbaa090c41" formatted="false">"Video işlemleri"</string>
+    <string name="ui_511be455a84e" formatted="false">"Oynatma"</string>
+    <string name="ui_eefc4f093dc7" formatted="false">"Oynatıcı üst menüsü"</string>
+    <string name="ui_1cc13d57a4e1" formatted="false">"Alt menü"</string>
+    <string name="ui_6986069e946a" formatted="false">"Ekran modu"</string>
+    <string name="ui_22ee62964c14" formatted="false">"Renk paleti"</string>
+    <string name="ui_167ea57f8619" formatted="false">"Vurgu"</string>
+    <string name="ui_353e8f4b07e7" formatted="false">"Arka plan"</string>
+    <string name="ui_3dcd206b1876" formatted="false">"Uygula"</string>
+    <string name="ui_78f0bc80e2b8" formatted="false">"Geri al"</string>
+    <string name="ui_f45ca7193ec9" formatted="false">"Gizli oturum"</string>
+    <string name="ui_7ba41f54b2fe" formatted="false">"Yeniden dene"</string>
+    <string name="ui_6231fcb9a05a" formatted="false">"Abone olundu"</string>
+    <string name="ui_be0af096d497" formatted="false">"Abone ol"</string>
+    <string name="ui_9c3e0af68fed" formatted="false">"Videolar"</string>
+    <string name="ui_9e1bd9726070" formatted="false">"Kanallar"</string>
+    <string name="ui_d4c0de2d9200" formatted="false">"Yorumlar"</string>
+    <string name="ui_7de1741be993" formatted="false">"Sonraki"</string>
+    <string name="ui_49626b5fc95a" formatted="false">"Sade"</string>
+    <string name="ui_a5c78a86fab1" formatted="false">"Serif"</string>
+    <string name="ui_2bc792f288b7" formatted="false">"Arka plan rengi"</string>
+    <string name="ui_d0ea5dd4ad8a" formatted="false">"Beyaz"</string>
+    <string name="ui_b95ff2a195cb" formatted="false">"Siyah"</string>
+    <string name="ui_646118440068" formatted="false">"Mavi"</string>
+    <string name="ui_d75314803fc0" formatted="false">"Mor"</string>
+    <string name="ui_5153cf9136ca" formatted="false">"Turuncu"</string>
+    <string name="ui_37568733f25e" formatted="false">"Duraklat"</string>
+    <string name="ui_ee5b318477ce" formatted="false">"Bu cihazda"</string>
+    <string name="ui_ba789d8b04af" formatted="false">"Devam et"</string>
+    <string name="ui_98c9c310cc4b" formatted="false">"Bildirimlerin"</string>
+    <string name="ui_95f091674454" formatted="false">"Hassas sarma"</string>
+    <string name="ui_d3d6944512d5" formatted="false">"Kaydedildi"</string>
+    <string name="ui_9d07dd0f991e" formatted="false">"Etkin"</string>
+    <string name="ui_78aae24cf2c6" formatted="false">"Tekrar"</string>
+    <string name="ui_cbadd343b9d2" formatted="false">"En yeni"</string>
+    <string name="ui_0cdfd7112d9f" formatted="false">"Yedekleme"</string>
+    <string name="ui_021e6221a5d4" formatted="false">"Temizle"</string>
+    <string name="ui_805efe394709" formatted="false">"Daralt"</string>
+    <string name="ui_66f6ad41ffb2" formatted="false">"Bildirimlere izin ver"</string>
+    <string name="ui_60dc9cf63ed6" formatted="false">"Sessiz"</string>
+    <string name="ui_67c8c5496672" formatted="false">"Transkript"</string>
+    <string name="ui_b13a76d53b65" formatted="false">"Takibi durdur"</string>
+    <string name="ui_d3cb5b777f6e" formatted="false">"Bir mola verelim mi?"</string>
+    <string name="ui_24249eef42fa" formatted="false">"720p ile yeniden dene"</string>
+    <string name="ui_64b2d350ce46" formatted="false">"+ Ekle"</string>
+    <string name="ui_e98282ae02a0" formatted="false">"%1$s yeni mesaj ↓"</string>
+    <string name="ui_6e18fe5260c0" formatted="false">"%1$s kanal · WeTube bildirimleri"</string>
+    <string name="ui_c88d57db936e" formatted="false">"%.1f MB/sn"</string>
+    <string name="ui_5345e9de2189" formatted="false">"4–20 dakika"</string>
+    <string name="ui_0695086a5739" formatted="false">"20 dakikadan uzun"</string>
+    <string name="ui_2b7ced2726d2" formatted="false">"Açık"</string>
+    <string name="ui_44ce6e68fefd" formatted="false">"Koyu"</string>
+    <string name="ui_625c882b9fbc" formatted="false">"Cihaz ayarı"</string>
+    <string name="ui_1c04cbe3a641" formatted="false">"Viyole"</string>
+    <string name="ui_876c23f798b7" formatted="false">"Grafit"</string>
+    <string name="ui_9ad0d0b8fa28" formatted="false">"Okyanus"</string>
+    <string name="ui_cbaeb8d8503a" formatted="false">"Adaçayı"</string>
+    <string name="ui_5e4a594360e3" formatted="false">"Erik"</string>
+    <string name="ui_cf3b20578087" formatted="false">"Pembe"</string>
+    <string name="ui_1954efbda60f" formatted="false">"Fuşya"</string>
+    <string name="ui_d82f31cbf57e" formatted="false">"Kiraz"</string>
+    <string name="ui_9de586325f9c" formatted="false">"Kiremit"</string>
+    <string name="ui_671f26e7dec8" formatted="false">"Bakır"</string>
+    <string name="ui_71ee8f85d526" formatted="false">"Kum"</string>
+    <string name="ui_86e674e40387" formatted="false">"Limon"</string>
+    <string name="ui_27fd41f85024" formatted="false">"Fıstık"</string>
+    <string name="ui_a17ea0b75815" formatted="false">"Zümrüt"</string>
+    <string name="ui_98e786ad9ecf" formatted="false">"Turkuaz"</string>
+    <string name="ui_a7332a78ad72" formatted="false">"Buz"</string>
+    <string name="ui_6a15c9b06272" formatted="false">"Kobalt"</string>
+    <string name="ui_691a1d0305a1" formatted="false">"Sıraya ekle"</string>
+    <string name="ui_273fdcd69921" formatted="false">"Bu listeden kaldır"</string>
+    <string name="ui_087b79dde7e6" formatted="false">"İlgilenmiyorum"</string>
+    <string name="ui_46069433e9a3" formatted="false">"Kanalı önerme"</string>
+    <string name="ui_4be05dc4e2d9" formatted="false">"Görüntü"</string>
+    <string name="ui_db09e1243ba7" formatted="false">"Video kodeği"</string>
+    <string name="ui_48bf3d29f3f0" formatted="false">"Ses kodeği"</string>
+    <string name="ui_ed1e7c952f6a" formatted="false">"Gösterilen kareler"</string>
+    <string name="ui_50617f12b374" formatted="false">"Tahmini bant genişliği"</string>
+    <string name="ui_34f47721fc0f" formatted="false">"İlk kareye kadar"</string>
+    <string name="community_tab">Topluluk</string>
+    <string name="community_empty">Görüntülenebilir herkese açık topluluk gönderisi yok.</string>
+    <string name="community_poll_readonly">Anket · salt okunur</string>
+    <string name="channel_tab_videos">Videolar</string>
+    <string name="channel_tab_shorts">Kısa videolar</string>
+    <string name="channel_tab_live">Canlı yayınlar</string>
+    <string name="community_like">Beğen</string>
+    <string name="community_comments">Yorumlar</string>
+    <string name="community_connect_required">Beğenmek veya oy vermek için çevrim içi hesabını bağla.</string>
+    <string name="community_connect">Hesabı bağla</string>
+    <string name="community_action_done">İşlem hesabına kaydedildi.</string>
+    <string name="subscriber_count">%1$s abone</string>
+    <string name="comment_options">Yorum seçenekleri</string>
+    <string name="comment_copy">Metni kopyala</string>
+    <string name="comment_share">Yorum bağlantısını paylaş</string>
+    <string name="comment_translate">Çevir</string>
+    <string name="comment_edit">Yorumu düzenle</string>
+    <string name="comment_delete">Yorumu sil</string>
+    <string name="comment_delete_confirm">Bu yorum hesabından kalıcı olarak silinsin mi?</string>
+    <string name="comment_save">Değişiklikleri kaydet</string>
+    <string name="external_link_title">Bağlantıyı aç</string>
+    <string name="external_link_message">Bu bağlantı için farklı bir uygulamaya yönlendirileceksin. Devam etmek istiyor musun?</string>
+    <string name="external_link_open">Devam et</string>
+    <string name="comment_add">Yorum ekle…</string>
+    <string name="comment_show_more">Devamını oku</string>
+    <string name="comment_show_less">Daha az göster</string>
+    <string name="download_options">İndirme seçenekleri</string>
+    <string name="download_audio">Ses</string>
+    <string name="roulette_empty_title">Yeni video bulunamadı</string>
+    <string name="roulette_empty_body">Başka bir video grubu bulmak için yeniden çevir.</string>
+    <string name="captions_auto" formatted="false">"Otomatik (uygulama dili)"</string>
+    <string name="offline_home_title" formatted="false">"Çevrimdışısın"</string>
+    <string name="offline_home_body" formatted="false">"İndirdiğin videoları internet olmadan izleyebilirsin. Bağlantı geldiğinde keşfet yeniden kullanılabilir."</string>
+    <string name="offline_home_downloads" formatted="false">"İndirilenleri aç"</string>
+    <string name="offline_home_settings" formatted="false">"Bağlantı ayarları"</string>
+</resources>

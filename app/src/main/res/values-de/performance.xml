@@ -1,0 +1,18 @@
+<resources>
+  <string name="performance_title">"Leistung"</string>
+  <string name="potato_title">Leistungsmodus</string>
+  <string name="potato_summary">"Schnittstellenanimationen deaktivieren. Neustart erforderlich."</string>
+  <string name="restart_title">"Starten Sie jetzt neu"</string>
+  <string name="restart_message">"Die App wird neu gestartet, um diese Änderung zu übernehmen."</string>
+  <string name="restart_cancel">Abbrechen</string>
+  <string name="weak_connection">Schwache Verbindung. Das Laden kann länger dauern.</string>
+  <string name="restart_failed">Die Einstellung konnte nicht gespeichert werden. Bitte erneut versuchen.</string>
+  <string name="network_switched_mobile">Auf mobile Daten umgestellt.</string>
+  <string name="network_switched_wifi">Mit WLAN verbunden.</string>
+  <string name="preview_sound">Vorschauton</string>
+  <string name="preview_sound_summary">Ton beim Gedrückthalten einer Videovorschau abspielen.</string>
+  <string name="preview_mute">Vorschau stummschalten</string>
+  <string name="preview_unmute">Vorschauton einschalten</string>
+  <string name="legacy_quality_warning">Auf dieser älteren Android-Version kann die Wiedergabe in hoher Qualität ruckeln.</string>
+  <string name="preview_loading">Vorschau wird geladen</string>
+</resources>

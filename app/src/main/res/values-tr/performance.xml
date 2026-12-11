@@ -1,0 +1,18 @@
+<resources>
+  <string name="performance_title">Performans</string>
+  <string name="potato_title">Performans modu</string>
+  <string name="potato_summary">Arayüz animasyonlarını kapatır. Yeniden başlatma gerekir.</string>
+  <string name="restart_title">Şimdi yeniden başlat</string>
+  <string name="restart_message">Değişikliği uygulamak için uygulama yeniden başlatılacak.</string>
+  <string name="restart_cancel">Vazgeç</string>
+  <string name="weak_connection">Bağlantı zayıf. Yükleme daha uzun sürebilir.</string>
+  <string name="restart_failed">Ayar kaydedilemedi. Lütfen yeniden dene.</string>
+  <string name="network_switched_mobile">Mobil veriye geçildi.</string>
+  <string name="network_switched_wifi">Wi-Fi bağlantısına geçildi.</string>
+  <string name="preview_sound">Önizleme sesi</string>
+  <string name="preview_sound_summary">Videoya basılı tutarken önizleme sesini çal.</string>
+  <string name="preview_mute">Önizlemeyi sessize al</string>
+  <string name="preview_unmute">Önizlemenin sesini aç</string>
+  <string name="legacy_quality_warning">Bu eski Android sürümünde yüksek kalitede takılmalar yaşayabilirsiniz.</string>
+  <string name="preview_loading">Önizleme yükleniyor</string>
+</resources>

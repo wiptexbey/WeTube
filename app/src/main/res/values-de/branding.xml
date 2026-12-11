@@ -1,0 +1,14 @@
+<resources>
+  <string name="branding_title">"Logo und Einführung"</string>
+  <string name="branding_animation">"Animation starten"</string>
+  <string name="branding_logo">Startlogo</string>
+  <string name="branding_backdrop">"Hintergrund starten"</string>
+  <string name="branding_follow_theme">Originalviolett verwenden</string>
+  <string name="branding_original">"Original"</string>
+  <string name="branding_play">"Spielen"</string>
+  <string name="branding_wave">"Welle"</string>
+  <string name="branding_export">"Logo als SVG speichern"</string>
+  <string name="branding_export_error">"Das SVG konnte nicht gespeichert werden. Wählen Sie einen anderen Standort."</string>
+  <string name="branding_preview">Startanimation ansehen</string>
+  <string name="branding_theme_option">Ausgewähltes Design beim Start verwenden</string>
+</resources>

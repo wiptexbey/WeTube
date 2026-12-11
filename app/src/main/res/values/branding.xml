@@ -1,0 +1,14 @@
+<resources>
+  <string name="branding_title">Logo and launch</string>
+  <string name="branding_animation">Launch animation</string>
+  <string name="branding_logo">Launch logo</string>
+  <string name="branding_backdrop">Launch background</string>
+  <string name="branding_follow_theme">Use original purple</string>
+  <string name="branding_original">Original</string>
+  <string name="branding_play">Play</string>
+  <string name="branding_wave">Wave</string>
+  <string name="branding_export">Save logo as SVG</string>
+  <string name="branding_export_error">The SVG could not be saved. Choose another location.</string>
+  <string name="branding_preview">Preview launch animation</string>
+  <string name="branding_theme_option">Use selected theme for launch</string>
+</resources>

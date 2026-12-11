@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UiText resolves string resources by name, including channel/community/comment keys. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/*" />
