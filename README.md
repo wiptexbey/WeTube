@@ -1,161 +1,164 @@
-# WeTube
+<div align="center">
+  <img src="docs/assets/wetube-logo.svg" width="112" height="112" alt="WeTube logo" />
+  <h1>WeTube</h1>
+  <p>A free, open-source video client for Android.</p>
+  <p>Watch videos, listen in the background, save content offline, and make the experience your own.</p>
+  <p>
+    <a href="https://github.com/wiptexbey/WeTube/releases/latest/download/WeTube-1.0.apk"><img src="docs/assets/download-apk.svg" width="248" height="68" alt="Download WeTube APK" /></a>
+    <a href="https://github.com/ReVanced/GmsCore/releases/latest"><img src="docs/assets/get-gmscore.svg" width="248" height="68" alt="Get ReVanced GmsCore for optional account sign-in" /></a>
+  </p>
+  <p>
+    <a href="https://github.com/wiptexbey/WeTube/releases">All releases</a> ·
+    <a href="#getting-started">Getting started</a> ·
+    <a href="#features">Features</a> ·
+    <a href="#privacy-and-security">Privacy</a> ·
+    <a href="LICENSE">GPL-3.0-only</a>
+  </p>
+</div>
 
-[APK indir](https://github.com/wiptexbey/WeTube/releases/latest) ·
-[Kaynak kodu](https://github.com/wiptexbey/WeTube) ·
-[Gizlilik](docs/PRIVACY.md)
+## Features
 
-GPL-3.0-only lisanslı, Kotlin ve Jetpack Compose ile geliştirilmiş Android video
-istemcisi (Android 8.0 ve üzeri). Ana Sayfa, Abonelikler ve Sen bölümlerini; arama, kanal ve liste
-sayfalarını, yerel profilleri, geçmişi, beğenilenleri, indirmeleri ve arka planda
-oynatmayı içerir. Ana sayfada Tümü, Müzik, Oyun ve Rulet filtreleri bulunur.
-Çevrim içi hesap bağlantısı isteğe bağlıdır ve ayrı kurulan GmsCore kullanır.
+| Area | What you can do |
+| --- | --- |
+| **Video playback** | Choose available quality up to 1080p, change playback speed, use fullscreen or picture-in-picture, and continue listening in the background. |
+| **Discover** | Browse recommendations, search videos and channels, explore music and gaming filters, or spin Roulette to discover something to watch. |
+| **Your library** | Keep watch history, resume videos, manage liked videos, save Watch Later items, and organize playlists. |
+| **Downloads** | Select video quality, choose video or audio downloads, manage download progress, and use supported subtitles offline. |
+| **Subtitles** | Choose a language and customize the font, size, colors, background, and opacity. |
+| **Sponsor skipping** | Skip community-marked sponsor segments with SponsorBlock. A short notice includes a separate undo button. |
+| **Profiles** | Create a local profile with a name and picture, or optionally connect an online account through GmsCore. |
+| **Appearance** | Choose themes, create a custom background color, use AMOLED mode, and adjust supported navigation preferences. |
+| **Playback tools** | Manage the queue, use a sleep timer, control playback from notifications, and inspect your local viewing analytics. |
 
-Uygulama geliştirici sunucusu gerektirmez. Keşfet, kaynak hizmetin sunduğu
-sonuçları yerel tercihlerle sıralar; kaynak hizmetin özel öneri algoritmasının
-aynısı olduğu iddia edilmez. Desteklenmeyen hesap işlemleri başarıyla yapılmış
-gibi sunulmaz. Topluluk gönderileri ve yanıtlar okunabilir; topluluk beğenisi,
-oy verme ve yorumlara beğeni/yanıt gönderme etkin değildir.
+No advertising SDK, banner ads, developer-operated playback server, or paid subscription is built into WeTube. SponsorBlock depends on community submissions; not every sponsored segment is marked.
 
-[Yayın durumu ve kontroller](docs/RELEASE.md) · [Veri kullanımı](docs/PRIVACY.md)
+## Getting started
 
-Bu proje Google/YouTube ile bağlantılı değildir.
+1. Use **Download APK** above, or choose an APK from the [releases page](https://github.com/wiptexbey/WeTube/releases).
+2. Open the downloaded file. If Android asks, allow installation from the app you used to download it.
+3. Launch WeTube and start watching. You can use a local profile without connecting an online account.
+4. For optional online sign-in, install [ReVanced GmsCore](https://github.com/ReVanced/GmsCore/releases/latest) and connect your account from WeTube's account section.
 
-## Gereksinimler
+**Updating:** install a newer official release over your existing installation. Official updates use the same signing certificate. Keep the app installed to retain its local data; a differently signed APK cannot replace the official build directly.
 
-- JDK 21 ve JAVA_HOME (Gradle daemon toolchain); uygulama JVM 17 hedefiyle derlenir.
-- Android Studio veya Android SDK command-line tools.
-- Katalogdaki compileSdk/compileSdkMinor değerlerine karşılık gelen SDK Platform
-  (mevcut seçim android-37.0), SDK Build Tools ve platform-tools.
-- Bağımlılıkları indirmek için internet erişimi.
+The release page includes a **SHA-256 checksum** alongside the APK so you can check the downloaded file's integrity.
 
-SDK yolunu ANDROID_HOME ortam değişkeni veya izlenmeyen local.properties içindeki
-sdk.dir ile tanımlayın. Windows yollarında ters eğik çizgileri kaçırın veya `/`
-kullanın. SDK Manager üzerinden gerekli lisansları kabul edin.
+## Accounts and GmsCore
 
-## Derleme
+GmsCore is an **optional, separately installed component** for online account access. It is not bundled into the WeTube APK.
 
-Windows PowerShell:
+| Local profile | Connected online account |
+| --- | --- |
+| Choose a name and profile picture. | Select an account through GmsCore. |
+| Keep local history, likes, saved items, and playlists. | Access supported account-backed subscriptions, library items, and interactions. |
+| Local actions remain inside WeTube. | Supported actions are sent to the source service when the session has permission. |
 
-```powershell
-.\gradlew.bat assembleDebug
-.\gradlew.bat :app:assembleOptimized
-.\gradlew.bat :core:innertube:build
-```
+To connect:
 
-Linux/macOS:
+1. Download GmsCore from the [official ReVanced repository](https://github.com/ReVanced/GmsCore/releases/latest).
+2. Install it and complete account setup on your device.
+3. Return to WeTube, open the account section, and choose the GmsCore sign-in option.
+4. Complete any permission or additional verification requested on the device.
+
+Account access depends on the provider, session permissions, and changes made by the source service. GmsCore installation does not guarantee that every account operation will be available.
+
+## Player and everyday controls
+
+- Use fullscreen, the floating player, or picture-in-picture to keep watching while navigating.
+- Use playback notifications for play/pause and previous/next controls when a queue is available.
+- Select subtitles with the player shortcut and adjust their appearance in settings.
+- Save a video or add it to a playlist without leaving the player.
+- Use the download menu to choose the format and available quality.
+- When a sponsor segment is skipped, **Sponsor segment skipped** appears briefly with a dedicated **Undo** button. The notice stays visible for three seconds.
+
+## Recommendations and supported interactions
+
+WeTube combines content returned by the source service with local preferences and viewing signals. It does not reproduce or claim access to YouTube's proprietary recommendation algorithm. Available suggestions depend on the account, network, and content sources.
+
+Video comments and community posts can be browsed. Supported video comment posting depends on the connected session. Community-post likes, poll voting, and posting likes or replies to other comments are currently disabled. Unsupported operations are not presented as successful account actions.
+
+Streams and quality choices depend on the video and the formats available from the source. DRM-protected, restricted, removed, or otherwise unavailable content may not play. Changes in upstream services can affect playback and account features.
+
+## Privacy and security
+
+- **No developer backend:** content requests go from your device to the relevant content services and CDNs.
+- **Local storage:** local profiles, preferences, history, and offline files are stored on the device.
+- **Optional sign-in:** use the app without linking an online account.
+- **Incognito mode:** browsing and watching in this mode are not added to the app's local history. This does not hide network requests from content providers.
+- **SponsorBlock privacy:** lookups use a video-ID hash prefix rather than sending the full ID in the request path.
+- **Private build material stays private:** `.env` files, local configuration, account exports, signing keystores, and private keys are excluded from the source release.
+
+Never attach passwords, cookies, session tokens, API keys, or signing files to a public issue. See the [privacy document](docs/PRIVACY.md) for the current data-handling details.
+
+## Build from source
+
+The project uses **Kotlin**, **Jetpack Compose**, **Media3**, **Room**, and **Hilt**, with an on-device [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) integration.
+
+### Tools
+
+- JDK 21 with `JAVA_HOME` configured. Application bytecode targets JVM 17.
+- Android Studio or the Android SDK command-line tools.
+- The SDK platform and build tools matching the checked-in version catalog and build configuration.
+- Internet access to resolve dependencies on a fresh checkout.
+
+Set the SDK location with `ANDROID_HOME` or an untracked `local.properties` file. All dependency and plugin versions are recorded in [`gradle/libs.versions.toml`](gradle/libs.versions.toml); check any `VERIFY` notes before changing the toolchain.
+
+### Debug build
 
 ```bash
-chmod +x gradlew
-./gradlew assembleDebug
-./gradlew :core:innertube:build
+git clone https://github.com/wiptexbey/WeTube.git
+cd WeTube
+./gradlew :app:assembleDebug
 ```
 
-İkinci komut Android SDK olmadan çalışacak şekilde yalnızca JVM modüllerini seçer.
-Birden fazla görev verilirse hepsinin tam `:core:common:`, `:core:model:` veya
-`:core:innertube:` yoluyla belirtilmesi gerekir. Genel `build`/`assembleDebug`
-komutları ve IDE senkronizasyonu tüm Android modüllerini içerir. Gerekirse açıkça
-`-PjvmOnly=true` kullanılabilir; bu modda Android görevleri bulunmaz.
+On Windows, use `gradlew.bat` instead of `./gradlew`. Debug APKs are written to `app/build/outputs/apk/debug/`.
 
-Debug APK'ları app/build/outputs/apk/debug altında oluşturulur. arm64-v8a,
-armeabi-v7a, x86_64 ve universal APK yapılandırılmıştır. Release küçültme açıktır;
-özel imzalama anahtarları kaynak depoya dahil edilmez.
+### Release build
 
-`optimized` varyantı release küçültmesi kullanır ve mevcut deneme kurulumunu
-güncellemek için `.debug` paket kimliğiyle yerel debug imzasını korur. Yalnızca
-yerel cihaz denemesi içindir; üretim imzası değildir. Çıktı:
-`app/build/outputs/apk/optimized/app-universal-optimized.apk`.
+Run debug tests and release generation in separate Gradle invocations:
 
-Genel dağıtım için `:app:assembleRelease` kullanılır. Yayın kimliği
-`dev.wetube.app`, deneme kimliği `dev.PLACEHOLDER.app.debug` olarak ayrıdır.
-İmza dosyası `WETUBE_SIGNING_PROPERTIES` ile belirtilir; Windows'taki varsayılan
-konum `%LOCALAPPDATA%/WeTube/Signing/release.properties` dosyasıdır. Bu dosya ve
-anahtar APK'ya veya kaynak depoya eklenmez. Yapılandırma yoksa derleme imzasızdır;
-`scripts/verify_release.py` imzasız APK'yı dağıtım için kabul etmez.
-
-Testler ile release üretimini ayrı Gradle çağrılarında çalıştırın. Tam komutlar,
-imza ortam değişkenleri ve yapılmayan cihaz kontrolleri [yayın belgesindedir](docs/RELEASE.md).
-
-
-## Modüller
-
-- app: Application, Activity, ekran koordinasyonu ve DI kökü.
-- core/common, core/model, core/innertube: Android SDK kullanmayan JVM modülleri.
-- Diğer core modülleri: ağ/oturum/depolama/veritabanı/medya/UI sınırları.
-- core/extractor: cihaz içi yayın çözümleme adaptörü; NewPipeExtractor bağımlılığı.
-- core/database: Room entity/DAO ve yerel kütüphane.
-- core/media: tek MediaSession/ExoPlayer, birleşik video-ses kaynakları ve cache.
-- feature/search: iptal edilebilir, sayfalı arama durumu ve yarış durumu testleri.
-- Diğer feature modülleri sonraki ekran ayrıştırmaları için hazır sınırlar içerir.
-  Mevcut ekranlar ve tarayıcıya açılan hesap menüsü app içinde birleştirilmiştir.
-- build-logic/convention: yedi Android convention plugin'i.
-- build-logic/jvm-convention: app.jvm.library; Android eklentisi çözümlemez.
-
-Feature modülleri birbirine bağlı değildir. InnerTube katmanı Hilt bilmez;
-DI bağlantısı core/extractor ve core/data modüllerindedir. Room schema export
-yolu core/database/schemas'dır. Pure JVM InnerTube modülü model import etmez.
-
-## Kimlik ve sürümler
-
-applicationId ve tüm Android namespace kökleri gradle.properties içindeki tek
-app.namespace özelliğinden gelir. Uygulama adı yalnızca app_name string kaynağındadır.
-Namespace değişikliği Kotlin paketlerini otomatik yeniden yazmaz. Kaynak paketleri
-de değiştirilecekse IDE'nin Rename Package refactor işlemiyle paketleri ve manifestteki
-tam sınıf adlarını birlikte güncelleyin. Tam sınıf adları sayesinde yalnızca
-applicationId/namespace değiştirmek mevcut sınıf çözümlemesini bozmaz.
-
-Tüm bağımlılık/plugin sürümleri gradle/libs.versions.toml içindedir. Wrapper'ın
-bootstrap properties dosyası zorunlu dağıtım URL'sini ve checksum'u içerir;
-Gradle sürümünü katalogdan değiştirdikten sonra `./gradlew wrapper` çalıştırın
-ve yeni dağıtımın distributionSha256Sum değerini resmî kaynaktan güncelleyin.
-Gradle'ın yerleşik kotlin-dsl eklentisi Wrapper'ın gömülü sürümünü kullanır.
-
-[Sürüm kaynakları](docs/versions.md) ve [gerçek doğrulama sonuçları](docs/verification.md)
-ayrı kaydedilir. Sürümün yayımlanmış olması, tüm araç birleşiminin derlendiği
-anlamına gelmez. VERIFY işaretleri kontrol edilmeden sürüm uyumu varsayılmamalıdır.
-
-## Sunucusuz çalışma ve gizli bilgiler
-
-Geliştirici backend'i, resmi Data API anahtarı veya `.env` gerekmez. İstekler
-kullanıcının telefonundan içerik servisine ve yayın CDN'ine gider. Tamamen cihazda
-çalışma internetsiz video erişimi anlamına gelmez. APK içine veya BuildConfig'e
-gizli değer aktarılmaz. `.env`, imzalama dosyaları, yerel SDK ve analiz çıktıları
-gitignore kapsamındadır. Android APK içine konan bir `.env` gizli kalmaz;
-ileride özel bir servis anahtarı gerekirse sunucusuz istemcide korunamaz.
-
-Kaydedilenler yalnızca metadata ve bağlantı saklar. Geçmiş en fazla 100 kayıt
-tutar; kaydedilen videolar otomatik silinmez. Sayfalı arama 200 sonuçla, çözümleme
-eşzamanlılığı iki görevle, HTTP yanıtı 16 MiB ile sınırlıdır. Yayın cache'i 128 MB,
-HTTP cache'i 32 MB sınırındadır. Kalite seçimi varsayılan 720p tavanı kullanır;
-daha düşük çözünürlük yoksa en küçük mevcut akış seçilir. Bu ölçülmüş bir hız
-veya pil tüketimi üstünlüğü iddiası değildir.
-
-## Açık kaynak yaklaşımı
-
-[NewPipe](https://github.com/TeamNewPipe/NewPipe) cihaz içi çözümleme yaklaşımı,
-[LibreTube](https://github.com/libre-tube/LibreTube) alternatif istemci mimarisi
-için incelendi. Uygulamalarının kaynakları veya özgün APK'dan kod kopyalanmadı.
-[NewPipeExtractor v0.27.1](https://github.com/TeamNewPipe/NewPipeExtractor/releases/tag/v0.27.1)
-GPL uyumlu bir kütüphane bağımlılığı olarak kullanılıyor. Java/Rhino içeren bu
-üçüncü taraf bağımlılık, kendi Kotlin kaynaklarımızdan ayrıdır. Yalnızca ilgili
-artifact grubu için JitPack ve Android NIO desugaring eklendi. Bu seçim önceki
-boş iskeletin JS motoru kullanmama kararını işlevsel video aşamasında değiştirir.
-
-Hesap girişi, kişiselleştirilmiş abonelikler, indirme ve çevrimdışı video,
-yorumlar, PiP, sponsor bölümü atlama ve baseline profile henüz uygulanmadı.
-Servis protokolü değişiklikleri ve doğrulama istemleri erişimi bozabilir.
-İmzalı release ve F-Droid dağıtımı için lisans, bağımlılık ve cihaz testleri gerekir.
-
-## Testler
-
-```powershell
-.\gradlew.bat :core:model:test :core:innertube:test
-.\gradlew.bat :feature:search:testDebugUnitTest
-.\gradlew.bat :core:extractor:testDebugUnitTest -PliveProbe=true
-.\gradlew.bat assembleDebug assembleRelease ktlintCheck
+```bash
+./gradlew :app:kspReleaseKotlin --rerun :app:compileReleaseJavaWithJavac --rerun :app:assembleRelease --max-workers=2 --no-parallel --no-daemon '-Dorg.gradle.jvmargs=-Xmx3g -Dfile.encoding=UTF-8'
 ```
 
-Canlı test ağ kullanır; varsayılan olarak atlanır. İmzalı yayın bağlantılarını
-ve gizli değerleri test loglarına yazmaz. Güncel sonuçlar [Doğrulama](docs/video-verification.md)
-dosyasındadır. Son yayın kontrolleri [yayın doğrulaması](docs/release-verification.md)
-dosyasındadır. `DELIVERY.md` önceki boş iskeletin
-arşiv görüntüsüdür; güncel kaynak dosyaları esas alınmalıdır.
+Release builds use `dev.wetube.app`; development builds use a separate application ID. A release build without private signing configuration produces an unsigned APK. You do not need the maintainer's signing key to build your own version.
+
+Keep signing credentials outside the repository. See [release preparation](docs/RELEASE.md) for signing configuration, verification commands, and device acceptance checks. The [GitHub Actions template](docs/ci/android.yml) is supplied as documentation and is not enabled automatically.
+
+### Tests
+
+```bash
+./gradlew :app:testDebugUnitTest :feature:search:testDebugUnitTest :core:common:test :core:model:test :core:innertube:test :core:data:testDebugUnitTest :core:media:testDebugUnitTest :core:extractor:testDebugUnitTest :core:ui:testDebugUnitTest
+python3 scripts/verify_migrations.py
+```
+
+Optional live-source checks require network access. A successful local build does not establish that every service integration works on every device. Recorded checks and untested areas are listed in [release verification](docs/release-verification.md). Some technical documents are currently maintained in Turkish.
+
+## Project structure
+
+| Directory | Purpose |
+| --- | --- |
+| `app` | Application entry points, navigation, account integration, and assembled screens. |
+| `core/common`, `core/model`, `core/innertube` | Shared JVM code and content protocol boundaries. |
+| `core/extractor` | On-device stream extraction. |
+| `core/data`, `core/database`, `core/datastore` | Repositories, local persistence, and settings. |
+| `core/media` | Playback service, media session, queue, subtitles, and SponsorBlock. |
+| `core/ui` | Shared UI components, artwork handling, and loading states. |
+| `feature` | Feature modules, including search and its state management. |
+| `build-logic` | Gradle convention plugins. |
+
+## Feedback and contributions
+
+[Report an issue](https://github.com/wiptexbey/WeTube/issues) with the app version, device details, steps to reproduce, and the error you see. Remove personal account information from screenshots and logs.
+
+For code changes, open a pull request with a focused description and relevant checks. Keep private credentials out of commits and preserve the project's license and third-party notices.
+
+## License and acknowledgements
+
+**WeTube is licensed under [GNU General Public License v3.0 only](LICENSE) (`GPL-3.0-only`).**
+
+You may use, study, modify, and redistribute it under that license. Redistribution must preserve the applicable license, notices, and corresponding-source obligations.
+
+WeTube uses open-source components including [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor), [AndroidX Media3](https://github.com/androidx/media), and [SponsorBlock](https://github.com/ajayyy/SponsorBlock). Dependencies retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md) and [license texts](LICENSES).
+
+WeTube is an independent project and is not affiliated with or endorsed by Google, YouTube, ReVanced, or the microG project.

@@ -20,8 +20,8 @@ other clients or the proprietary APK.
 
 ## Runtime extractor
 
-NewPipeExtractor v0.26.5 is linked as a GPL-3.0-or-later library dependency:
-https://github.com/TeamNewPipe/NewPipeExtractor/tree/v0.26.5
+NewPipeExtractor v0.27.1 is linked as a GPL-3.0-or-later library dependency:
+https://github.com/TeamNewPipe/NewPipeExtractor/tree/v0.27.1
 Copyright and source notices remain with its upstream authors. Its GPL terms
 are compatible with this project's GPL-3.0-only license; see LICENSE.
 No upstream application UI code was copied. This artifact includes transitive
