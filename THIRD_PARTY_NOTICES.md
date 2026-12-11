@@ -36,3 +36,14 @@ source for the exact artifacts, including any local modifications (none here).
 WeTube uses the unmodified jump3r 1.0.5 LAME port under LGPL-2.1.
 The upstream POM, sources and source artifact are available from Maven Central:
 https://repo.maven.apache.org/maven2/de/sciss/jump3r/1.0.5/
+
+## Optional GmsCore release attachment
+
+The WeTube v1.0 release also offers an unchanged copy of the standard
+ReVanced GmsCore v0.3.13.2.250932 APK as a convenience download. It is a separate
+application, not bundled into WeTube and not maintained by this project.
+Its upstream Apache-2.0 license is attached as GmsCore-LICENSE.txt.
+
+Official release: https://github.com/ReVanced/GmsCore/releases/tag/v0.3.13.2.250932
+Corresponding source and notices: https://github.com/ReVanced/GmsCore/tree/v0.3.13.2.250932
+APK SHA-256: 62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65

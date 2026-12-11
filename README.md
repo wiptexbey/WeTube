@@ -5,8 +5,9 @@
   <p>Watch videos, listen in the background, save content offline, and make the experience your own.</p>
   <p>
     <a href="https://github.com/wiptexbey/WeTube/releases/latest/download/WeTube-1.0.apk"><img src="docs/assets/download-apk.svg" width="248" height="68" alt="Download WeTube APK" /></a>
-    <a href="https://github.com/ReVanced/GmsCore/releases/latest"><img src="docs/assets/get-gmscore.svg" width="248" height="68" alt="Get ReVanced GmsCore for optional account sign-in" /></a>
+    <a href="https://github.com/wiptexbey/WeTube/releases/latest/download/app.revanced.android.gms-250932004-signed.apk"><img src="docs/assets/get-gmscore.svg" width="248" height="68" alt="Get ReVanced GmsCore for optional account sign-in" /></a>
   </p>
+  <p><strong>Start with WeTube.</strong> GmsCore is only needed if you want to connect an online account.</p>
   <p>
     <a href="https://github.com/wiptexbey/WeTube/releases">All releases</a> ·
     <a href="#getting-started">Getting started</a> ·
@@ -34,10 +35,27 @@ No advertising SDK, banner ads, developer-operated playback server, or paid subs
 
 ## Getting started
 
-1. Use **Download APK** above, or choose an APK from the [releases page](https://github.com/wiptexbey/WeTube/releases).
-2. Open the downloaded file. If Android asks, allow installation from the app you used to download it.
-3. Launch WeTube and start watching. You can use a local profile without connecting an online account.
-4. For optional online sign-in, install [ReVanced GmsCore](https://github.com/ReVanced/GmsCore/releases/latest) and connect your account from WeTube's account section.
+### 1. Install WeTube
+
+Choose **Download WeTube** above to download the latest APK directly. Open the file and, if Android asks, allow installation from the app you used to download it. Launch WeTube and start watching; an online account is optional.
+
+### 2. Connect an account, only if you want to
+
+Choose **Download GmsCore**, install it, and complete account setup. Then return to WeTube's account section and connect through GmsCore. You can skip this step and use a local profile instead.
+
+### Prefer the Assets list?
+
+Open the [latest release](https://github.com/wiptexbey/WeTube/releases/latest) and scroll to **Assets** at the bottom. Select the file for the step you need:
+
+| File | What it is for |
+| --- | --- |
+| [`WeTube-1.0.apk`](https://github.com/wiptexbey/WeTube/releases/latest/download/WeTube-1.0.apk) | The WeTube application. Start here. Current release: **1.0, build 33**. |
+| [`app.revanced.android.gms-250932004-signed.apk`](https://github.com/wiptexbey/WeTube/releases/latest/download/app.revanced.android.gms-250932004-signed.apk) | Optional ReVanced GmsCore, standard device build. Install separately for account sign-in. |
+| `*.sha256` | Checksums for checking download integrity; these are not applications. |
+| `GmsCore-LICENSE.txt` | The upstream GmsCore license. |
+| **Source code (zip / tar.gz)** | WeTube source archives; choose the APK above to install the app. |
+
+The GmsCore APK is an unchanged copy of the [official ReVanced release](https://github.com/ReVanced/GmsCore/releases/tag/v0.3.13.2.250932), verified against its upstream SHA-256 digest. Its [source code and notices](https://github.com/ReVanced/GmsCore/tree/v0.3.13.2.250932) remain available upstream. For Huawei devices, use the Huawei variant from the [official downloads](https://github.com/ReVanced/GmsCore/releases/latest).
 
 **Updating:** install a newer official release over your existing installation. Official updates use the same signing certificate. Keep the app installed to retain its local data; a differently signed APK cannot replace the official build directly.
 
@@ -55,7 +73,7 @@ GmsCore is an **optional, separately installed component** for online account ac
 
 To connect:
 
-1. Download GmsCore from the [official ReVanced repository](https://github.com/ReVanced/GmsCore/releases/latest).
+1. Use **Download GmsCore** above or choose it from our [release Assets](https://github.com/wiptexbey/WeTube/releases/latest). The [official upstream download](https://github.com/ReVanced/GmsCore/releases/latest) is also available.
 2. Install it and complete account setup on your device.
 3. Return to WeTube, open the account section, and choose the GmsCore sign-in option.
 4. Complete any permission or additional verification requested on the device.
